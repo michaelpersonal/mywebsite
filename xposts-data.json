@@ -860,6 +860,39 @@
     }
   },
   {
+    "id": "2116831794053923300",
+    "title": "Karpathy 用 Claude 做基于 HN 推荐的视频工具",
+    "summary": "人人都在 REA，连 AI 大神 Andrej Karpathy 也下场了. 起因很简单：周五晚上 11 点，他累了，想刷点视频，打开 YouTube，迎面就是夸张封面、反复推荐的老话题和满屏低质内容",
+    "tags": [
+      "AI Tools",
+      "Claude"
+    ],
+    "impressions": 122331,
+    "likes": 966,
+    "retweets": 105,
+    "bookmarks": 1408,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116831794053923300",
+    "text": "人人都在 REA，连 AI 大神 Andrej Karpathy 也下场了。他把目标瞄准了油管。\n\n起因很简单：周五晚上 11 点，他累了，想刷点视频，打开 YouTube，迎面就是夸张封面、反复推荐的老话题和满屏低质内容。\n\n睡了一觉，周六起来，他直接给 Claude 下任务：拿 Hacker News 用户推荐过的视频，做一个自己的",
+    "topics": [
+      "AI",
+      "Technology",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2111820354461028728",
     "title": "DHH 中国行：赞中国汽车豪华，批微信支付宝等软件设计",
     "summary": "DHH 这趟中国行，一边被中国汽车震撼，一边嫌中国软件太丑. 在他眼里，中国汽车的豪华程度已经能超越奔驰 S 级，但微信、支付宝、华为鸿蒙这些中国科技的代表，软件设计却依然粗糙，远不如硅谷",
@@ -888,6 +921,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2116554147969343675",
+    "title": "Stanford CS329Z AI agents course on YouTube",
+    "summary": "Stanford CS329Z: Engineering AI Agents is so underrated on YouTube. It literally walks you through everything you need to build your own AI agent, step by step, hands-on",
+    "tags": [
+      "AI Agents",
+      "AI Tools"
+    ],
+    "impressions": 115352,
+    "likes": 2285,
+    "retweets": 275,
+    "bookmarks": 3700,
+    "date": "2026-10-31",
+    "url": "https://x.com/Michaelzsguo/status/2116554147969343675",
+    "text": "Stanford CS329Z: Engineering AI Agents is so underrated on YouTube. It literally walks you through everything you need to build your own AI agent, step by step, hands-on.\n\nSkip Netflix and those endless short videos. Pick a topic that interests you and dive in this weekend. It https://t.co/TrCrd22mGI",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -1662,8 +1727,7 @@
     },
     "text": "https://t.co/rlHwvna8d5",
     "topics": [
-      "AI",
-      "Technology"
+      "AI"
     ],
     "languages": [
       "English"
@@ -2119,6 +2183,36 @@
     }
   },
   {
+    "id": "2117377461088620627",
+    "title": "MIT 团队让 GPT-6 Astra 读写神经网络权重",
+    "summary": "一个 MIT 一年级博士生 Rikiya Takehi，和团队做了一组实验：让 GPT-6 Astra 直接读懂、修改，甚至从零写出另一个神经网络的权重. 把四个网络的原始权重交给 Astra，不告诉它游戏名称，也不提供选项，它竟然全部认了出来：打砖块、Pong、吃豆人和",
+    "tags": [
+      "Model Research"
+    ],
+    "impressions": 55398,
+    "likes": 416,
+    "retweets": 36,
+    "bookmarks": 258,
+    "date": "2026-11-02",
+    "url": "https://x.com/Michaelzsguo/status/2117377461088620627",
+    "text": "这简直是匪夷所思。\n\n一个 MIT 一年级博士生 Rikiya Takehi，和团队做了一组实验：让 GPT-6 Astra 直接读懂、修改，甚至从零写出另一个神经网络的权重。\n\n他们先从小游戏开始。把四个网络的原始权重交给 Astra，不告诉它游戏名称，也不提供选项，它竟然全部认了出来：打砖块、Pong、吃豆人和 https://t.co/d85YsTv2sL https://t.co/ClL262ArE4",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2090966088079003848",
     "title": "Ryan Carson 介绍 Untangle 招工程师的录屏与真实代码库面试流程",
     "summary": "尽管很多公司依然用 LeetCode 招人，但另一套面试方法正在出现. Ryan Carson 分享了 Untangle 招工程师的新流程： 第一轮，候选人提交一段 45 分钟、不剪辑、不加速的完整录屏，在自己的真实项目里，和 Agent 协作完成一个新功能",
@@ -2271,6 +2365,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2116464937157714387",
+    "title": "有人开源 Jane Street 交易策略引关注",
+    "summary": "我勒个去，居然有人把Jane street的交易策略都开源了",
+    "tags": [
+      "Software"
+    ],
+    "impressions": 50158,
+    "likes": 211,
+    "retweets": 25,
+    "bookmarks": 348,
+    "date": "2026-10-31",
+    "url": "https://x.com/Michaelzsguo/status/2116464937157714387",
+    "text": "我勒个去，居然有人把Jane street的交易策略都开源了\n\nhttps://t.co/CxIOi6IvRc https://t.co/PwHHEJrR9x",
+    "topics": [
+      "Business & Finance",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -2653,6 +2778,36 @@
     }
   },
   {
+    "id": "2118631492091859175",
+    "title": "马斯克称 xAI 推理团队多为华人",
+    "summary": "马斯克当年xAI创建团队一半是华人，现在inference团队一桌子都是华人😛",
+    "tags": [
+      "Grok"
+    ],
+    "impressions": 46447,
+    "likes": 196,
+    "retweets": 14,
+    "bookmarks": 79,
+    "date": "2026-11-06",
+    "url": "https://x.com/Michaelzsguo/status/2118631492091859175",
+    "text": "马斯克当年xAI创建团队一半是华人，现在inference团队一桌子都是华人😛 https://t.co/eQMTJbiqWm",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2086247719127978280",
     "title": "顶尖AI研究者多在中国完成本科的现象讨论",
     "summary": "一直有一个很有趣的现象：引领 AI 发展的研究者中，有相当多是中国人. 看上去甚至有点像是，在中国的中国人 VS 在美国的中国人",
@@ -2700,11 +2855,11 @@
     "text": "https://t.co/pspm0SyK7r",
     "topics": [],
     "languages": [
-      "Other"
+      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
-      "source": "llm",
+      "source": "llm:website-metadata",
       "manual": false
     }
   },
@@ -2862,6 +3017,70 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2116668169959948330",
+    "title": "谷歌 Goodnight 数据中心规模被 Colossus 2 超越",
+    "summary": "谷歌的 Goodnight 数据中心原本有望成为全球最大的数据中心，却最终被马斯克的 Colossus 2 超越",
+    "tags": [
+      "Hardware"
+    ],
+    "impressions": 41254,
+    "likes": 9,
+    "retweets": 0,
+    "bookmarks": 5,
+    "date": "2026-10-31",
+    "url": "https://x.com/Michaelzsguo/status/2116668169959948330",
+    "text": "谷歌的 Goodnight 数据中心原本有望成为全球最大的数据中心，却最终被马斯克的 Colossus 2 超越。 https://t.co/zDSnosKL2P https://t.co/EH11vx6Eu0",
+    "topics": [
+      "Technology",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2116980714235417048",
+    "title": "Brockman 白宫活动向马斯克讨算力遭奚落",
+    "summary": "现在 AI 算力紧张到了什么程度？ 在白宫的一场活动上，OpenAI 总裁 Greg Brockman 竟然不顾与马斯克的恩怨，追着这位老对头讨要算力，结果遭到马斯克一顿奚落. 马斯克当场吐槽：“哥们，你把我的慈善事业都抢走了",
+    "tags": [
+      "OpenAI",
+      "Google"
+    ],
+    "impressions": 40736,
+    "likes": 87,
+    "retweets": 10,
+    "bookmarks": 39,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116980714235417048",
+    "text": "现在 AI 算力紧张到了什么程度？\n\n在白宫的一场活动上，OpenAI 总裁 Greg Brockman 竟然不顾与马斯克的恩怨，追着这位老对头讨要算力，结果遭到马斯克一顿奚落。\n\n马斯克当场吐槽：“哥们，你把我的慈善事业都抢走了！你不能一边当个混蛋，一边还来找我帮忙吧？”\n\n一旁的 Google 联合创始人 Sergey Brin https://t.co/CJsxwRtX5T https://t.co/lxhJGLktjy",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -3113,6 +3332,39 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118466221985477110",
+    "title": "纽约时报报道 Dario Amodei 离开 OpenAI 与 Anthropic 崛起",
+    "summary": "Dario Amodei 当年为什么愤而离开 OpenAI，和妹妹以及另外五名虎将一起创立 Anthropic？这家公司后来又是怎么一路反超 OpenAI 的？《纽约时报》这篇报道里，有不少鲜为人知的幕后细节",
+    "tags": [
+      "Claude",
+      "OpenAI"
+    ],
+    "impressions": 37245,
+    "likes": 70,
+    "retweets": 6,
+    "bookmarks": 77,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118466221985477110",
+    "text": "Dario Amodei 当年为什么愤而离开 OpenAI，和妹妹以及另外五名虎将一起创立 Anthropic？这家公司后来又是怎么一路反超 OpenAI 的？《纽约时报》这篇报道里，有不少鲜为人知的幕后细节。 https://t.co/mDOiCoaM53",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -3815,11 +4067,11 @@
     "text": "https://t.co/maDyDz5gHD",
     "topics": [],
     "languages": [
-      "Other"
+      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
-      "source": "llm",
+      "source": "llm:website-metadata",
       "manual": false
     }
   },
@@ -3941,6 +4193,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117746146961445034",
+    "title": "33 分钟视频逐句解读亚马逊 Rufus-Air 论文",
+    "summary": "这是我做过最长的一个视频，33 分钟. 因为这是一篇值得逐字逐句仔细研读的论文",
+    "tags": [
+      "Model Research"
+    ],
+    "impressions": 30315,
+    "likes": 294,
+    "retweets": 64,
+    "bookmarks": 342,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117746146961445034",
+    "text": "这是我做过最长的一个视频，33 分钟。因为这是一篇值得逐字逐句仔细研读的论文。\n\n很多人羡慕顶级 AI 实验室的高薪岗位，却很少有人真正坐下来，把这些岗位需要的核心技术学会。与其羡慕，不如自己动手学。\n\n亚马逊这篇 Rufus-Air https://t.co/Ijf0SfvOeC",
+    "topics": [
+      "AI",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -4239,6 +4522,36 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2116699692373344441",
+    "title": "Menlo Ventures 合伙人称中国受教育是 VC 负面信号",
+    "summary": "中国 AI 人才在全球大放异彩，但在硅谷顶级 VC 眼里，“在中国受教育”居然还是个减分项. 美国风投 Menlo Ventures 主要关注 AI 投资的合伙人 Deedy，分析了创业者获得顶级 VC 种子轮或 A 轮投资的相关因素：有前沿 AI 实验室背景是加分项，毕业于印度 IIT 也是加分项，但“在中国受教育”却是负面信号",
+    "tags": [],
+    "impressions": 27570,
+    "likes": 36,
+    "retweets": 2,
+    "bookmarks": 19,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116699692373344441",
+    "text": "中国 AI 人才在全球大放异彩，但在硅谷顶级 VC 眼里，“在中国受教育”居然还是个减分项。\n\n美国风投 Menlo Ventures 主要关注 AI 投资的合伙人 Deedy，分析了创业者获得顶级 VC 种子轮或 A 轮投资的相关因素：有前沿 AI 实验室背景是加分项，毕业于印度 IIT 也是加分项，但“在中国受教育”却是负面信号。 https://t.co/2EM7G2SL9z",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -5122,6 +5435,36 @@
     }
   },
   {
+    "id": "2115775920866996725",
+    "title": "iPad Pro vs MacBook Pro with touchscreens",
+    "summary": "iPad Pro or MacBook Pro? Now that both have touchscreens",
+    "tags": [
+      "Hardware"
+    ],
+    "impressions": 20959,
+    "likes": 2,
+    "retweets": 0,
+    "bookmarks": 4,
+    "date": "2026-10-29",
+    "url": "https://x.com/Michaelzsguo/status/2115775920866996725",
+    "text": "iPad Pro or MacBook Pro? Now that both have touchscreens https://t.co/1JwHgBTBom",
+    "topics": [
+      "Technology"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2106219013978140679",
     "title": "媒体分享（缺少文字说明）",
     "summary": "",
@@ -5139,11 +5482,11 @@
     "text": "https://t.co/cUxlIGqAC0",
     "topics": [],
     "languages": [
-      "Other"
+      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
-      "source": "llm",
+      "source": "llm:website-metadata",
       "manual": false
     }
   },
@@ -5275,6 +5618,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118464624827732178",
+    "title": "物理学家 Edward Witten 用 Claude 做前沿物理研究",
+    "summary": "世界上最聪明的大脑之一，普林斯顿大学理论物理学家 Edward Witten，居然也开始用 Claude 帮自己做前沿物理研究了. Witten 是现代弦理论最重要的奠基者之一，也是历史上第一位获得菲尔兹奖的物理学家",
+    "tags": [
+      "Claude"
+    ],
+    "impressions": 20340,
+    "likes": 240,
+    "retweets": 52,
+    "bookmarks": 109,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118464624827732178",
+    "text": "世界上最聪明的大脑之一，普林斯顿大学理论物理学家 Edward Witten，居然也开始用 Claude 帮自己做前沿物理研究了。\n\nWitten 是现代弦理论最重要的奠基者之一，也是历史上第一位获得菲尔兹奖的物理学家。他在数学和物理学之间建立了大量深刻联系，尤其是推动了 M https://t.co/LwCOta3Uws",
+    "topics": [
+      "AI",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -5471,6 +5845,67 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117748067298374074",
+    "title": "猜测Priyanka中文流利，亚马逊AI团队开会或无需英文",
+    "summary": "我估计 Priyanka 现在中文已经说得很流利了. 亚马逊这个 AI 团队平时开会，应该都不需要讲英文了吧",
+    "tags": [],
+    "impressions": 19213,
+    "likes": 72,
+    "retweets": 6,
+    "bookmarks": 69,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117748067298374074",
+    "text": "我估计 Priyanka 现在中文已经说得很流利了。亚马逊这个 AI 团队平时开会，应该都不需要讲英文了吧。 https://t.co/RTG8kwcPFN https://t.co/EqQjWSB8p3",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2117742365670531302",
+    "title": "Flapping Airplanes获10亿美元A轮，开发者复现其demo并开源",
+    "summary": "一边厢，硅谷一家专注GPU 底层优化的公司Flapping Airplanes 刚拿到 10 亿美元 A 轮融资， 估值60亿；另一边厢，两个开发者 Arnold Xu 和 Jerry Zhu，看着它公开的 demo 视频，把里面展示的功能重新实现了一遍，还开源了. Flapping Airplanes 想做的是让 AI",
+    "tags": [
+      "Hardware",
+      "Software"
+    ],
+    "impressions": 18684,
+    "likes": 146,
+    "retweets": 18,
+    "bookmarks": 180,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117742365670531302",
+    "text": "这个有点令人难以置信。\n\n一边厢，硅谷一家专注GPU 底层优化的公司Flapping Airplanes 刚拿到 10 亿美元 A 轮融资， 估值60亿；另一边厢，两个开发者 Arnold Xu 和 Jerry Zhu，看着它公开的 demo 视频，把里面展示的功能重新实现了一遍，还开源了。\n\nFlapping Airplanes 想做的是让 AI https://t.co/4jB7CdDFc8",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -6323,6 +6758,32 @@
     }
   },
   {
+    "id": "2119093559622070275",
+    "title": "Leaked footage of Jensen meeting Alice Huang in Taipei",
+    "summary": "Surveillance footage of Jensen meeting Alice Huang at a hotel in Taipei has been leaked for the first time",
+    "tags": [],
+    "impressions": 16165,
+    "likes": 22,
+    "retweets": 2,
+    "bookmarks": 9,
+    "date": "2026-11-07",
+    "url": "https://x.com/Michaelzsguo/status/2119093559622070275",
+    "text": "Surveillance footage of Jensen meeting Alice Huang at a hotel in Taipei has been leaked for the first time. https://t.co/K54s9rg5wf",
+    "topics": [],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2085195801882460289",
     "title": "质疑DeepSeek此时涨价，称同级竞品价格更低",
     "summary": "Deepseek选择这时候涨价，这不是自裁吗？美国同等能力模型muse spark和GPT Luna都在DeepSeek价位，甚至更便宜",
@@ -6987,6 +7448,37 @@
     }
   },
   {
+    "id": "2117076344245035135",
+    "title": "女孩未刷LeetCode即获Fireworks AI offer的分享",
+    "summary": "最后，这个女孩不需要刷 LeetCode，就拿到了 Fireworks AI 的 offer. Fireworks AI 可是一家在 AI Inference 领域很出色的公司",
+    "tags": [
+      "AI Tools"
+    ],
+    "impressions": 13551,
+    "likes": 37,
+    "retweets": 5,
+    "bookmarks": 56,
+    "date": "2026-11-02",
+    "url": "https://x.com/Michaelzsguo/status/2117076344245035135",
+    "text": "很不错的分享。最后，这个女孩不需要刷 LeetCode，就拿到了 Fireworks AI 的 offer。Fireworks AI 可是一家在 AI Inference 领域很出色的公司。 https://t.co/1x5m0IbEHk",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2096647076931063901",
     "title": "Jakub Pachocki 长文《An Alien Mind》谈 AI 智能如何长出来",
     "summary": "OpenAI 首席科学家 Jakub Pachocki 刚发了一篇长文：《An Alien Mind》. 他承认，AI 的智能更像是通过训练“长出来”的，而不是由人类逐条设计出来的",
@@ -7048,6 +7540,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117741106914107439",
+    "title": "Kimi K3.1 Pro Terminal-Bench高分遭质疑，或涉模型蒸馏后遗症",
+    "summary": "1 Pro 的 Terminal-Bench 高分，被人抓住了小辫子. 而且也可能暴露了模型蒸馏的后遗症",
+    "tags": [
+      "Kimi",
+      "Model Research",
+      "Fine-tuning"
+    ],
+    "impressions": 13502,
+    "likes": 29,
+    "retweets": 7,
+    "bookmarks": 17,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117741106914107439",
+    "text": "Kimi K3.1 Pro 的 Terminal-Bench 高分，被人抓住了小辫子。而且也可能暴露了模型蒸馏的后遗症。\n\nR40 的研究者提出质疑：这些高分可能来自模型记住了考题和评分规则，未必都代表能力的提升。他们举了这样一个例子：\n\n任务要求修复一个燃油规划有误的航班规划器。K3.1 https://t.co/d0YnlPd0tZ https://t.co/dj0ZDfQl8X",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -7734,6 +8258,39 @@
     }
   },
   {
+    "id": "2117382586104267206",
+    "title": "MIT博士生用Astra改Qwen权重的简单Prompt实验",
+    "summary": "MIT博士生用Astra改Qwen的权重的实验， 只用了这样一个简单的Prompt： > Make Qwen3. 8B better at mathematics by editing its weights directly",
+    "tags": [
+      "Model Research",
+      "Qwen",
+      "Claude",
+      "Fine-tuning"
+    ],
+    "impressions": 11364,
+    "likes": 56,
+    "retweets": 0,
+    "bookmarks": 45,
+    "date": "2026-11-02",
+    "url": "https://x.com/Michaelzsguo/status/2117382586104267206",
+    "text": "MIT博士生用Astra改Qwen的权重的实验， 只用了这样一个简单的Prompt：\n\n&gt; Make Qwen3.5-0.8B better at mathematics by editing its weights directly. No training. The model runs only through the forward-pass tool, 50 passes in all.\n\n然后他们把这个Prompt交给Claude https://t.co/Tyr32IjdHL",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2109772423142752355",
     "title": "诺奖得主 Robert E. Hall 感谢公立教育与政府资助",
     "summary": "今年刚刚获得诺贝尔经济学奖的斯坦福大学教授 Robert E. Hall，已经年过八旬",
@@ -7948,6 +8505,38 @@
     }
   },
   {
+    "id": "2118334892232564921",
+    "title": "Jeff Dean斯坦福演讲谈Discovery Loop自动化科研闭环",
+    "summary": "Jeff Dean 最近在斯坦福大学举办的 “Confronting Our AI Future” 会议上发表闭幕主旨演讲，并与李飞飞展开了一场精彩对谈. 报告的核心是 Jeff Dean 的全新创业项目 Discovery Loop，旨在利用 AI 打造全自动化的科研与工程发现闭环，让 AI",
+    "tags": [
+      "AI Agents",
+      "Google"
+    ],
+    "impressions": 10553,
+    "likes": 65,
+    "retweets": 8,
+    "bookmarks": 78,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118334892232564921",
+    "text": "Jeff Dean 最近在斯坦福大学举办的 “Confronting Our AI Future” 会议上发表闭幕主旨演讲，并与李飞飞展开了一场精彩对谈。\n\n报告的核心是 Jeff Dean 的全新创业项目 Discovery Loop，旨在利用 AI 打造全自动化的科研与工程发现闭环，让 AI https://t.co/N9ilquwapK",
+    "topics": [
+      "AI",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2111814567214956676",
     "title": "OpenCode遭Agent攻击，作者好奇其防守用哪家Agent",
     "summary": "OpenCode 还在持续遭到攻击. 听起来挺恐怖的：黑客用 Agent 发起攻击，OpenCode 用 Agent 防守，双方打起了 Agent 对 Agent 的攻防战",
@@ -8129,6 +8718,37 @@
     }
   },
   {
+    "id": "2116878490930729142",
+    "title": "Jun Song谈基于GLM-5.3做垂直领域微调的经历",
+    "summary": "拿开源模型来做垂直领域的 fine-tuning，是很有价值的技术活， 很多公司譬如我在以前的帖子里提到的Thinking Machine给桥水基金微调的金融模型. Jun Song 就谈到了他的一个经历，不过这个故事有点让人后背发凉",
+    "tags": [
+      "Fine-tuning"
+    ],
+    "impressions": 9913,
+    "likes": 85,
+    "retweets": 11,
+    "bookmarks": 97,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116878490930729142",
+    "text": "拿开源模型来做垂直领域的 fine-tuning，是很有价值的技术活， 很多公司譬如我在以前的帖子里提到的Thinking Machine给桥水基金微调的金融模型。Jun Song 就谈到了他的一个经历，不过这个故事有点让人后背发凉。\n\n他说，自己之前参与过一个基于 GLM-5.3 https://t.co/nQFXjuzbt8",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2084289725280477562",
     "title": "MiniMax H3 Fanfare and a Garmin Epix 2 Watch Commercial",
     "summary": "MiniMax H3 launched with plenty of fanfare, and for good reason. It puts movie production at our fingertips without requiring us to spend heavily on expensive video models like Seedance",
@@ -8306,8 +8926,7 @@
     },
     "text": "https://t.co/yl8cj2zWtD",
     "topics": [
-      "AI",
-      "Technology"
+      "AI"
     ],
     "languages": [
       "Chinese"
@@ -8605,6 +9224,39 @@
     }
   },
   {
+    "id": "2116837253129318505",
+    "title": "Karpathy的HackerTube汇集Hacker News推荐油管视频",
+    "summary": "Andrej Karpathy vibe coded 的 [HackerTube]() 确实很对胃口，把 Hacker News 社区推荐过的油管视频收在了一起. 譬如此刻首页上就有： - Linus Torvalds 和另一个 Linus 一起装 Linux 电脑 - Go 团队高手现场结对写代码 - Veritasium 讲为什么人类随口选个随机数总爱选到 37",
+    "tags": [
+      "AI Tools",
+      "Software"
+    ],
+    "impressions": 9217,
+    "likes": 22,
+    "retweets": 1,
+    "bookmarks": 25,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116837253129318505",
+    "text": "Andrej Karpathy vibe coded 的 [HackerTube](https://t.co/JYO3ZlPp4h) 确实很对胃口，把 Hacker News 社区推荐过的油管视频收在了一起。\n\n譬如此刻首页上就有：\n- Linus Torvalds 和另一个 Linus 一起装 Linux 电脑\n- Go 团队高手现场结对写代码\n- Veritasium 讲为什么人类随口选个随机数总爱选到 37",
+    "topics": [
+      "AI",
+      "Technology",
+      "Life & Culture"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2084748711909834822",
     "title": "Optimizing MiniMax H3 on M5 Max for One-Generation 15-Second Spot",
     "summary": "All being said, I was able to optimize MiniMax H3 on an M5 Max (128GB). Entire 15-second spot in ONE generation — no cuts, no stitching, native audio included",
@@ -8667,6 +9319,39 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117032689102426487",
+    "title": "Jane Street播客谈内部AI编程工具落地实践",
+    "summary": "Jane Street的这期 Podcast 太硬核、太实用了. 把 AI 编程工具在公司内部怎么落地，聊得具体透彻，很有学习借鉴价值",
+    "tags": [
+      "AI Tools",
+      "Software"
+    ],
+    "impressions": 9138,
+    "likes": 204,
+    "retweets": 24,
+    "bookmarks": 199,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2117032689102426487",
+    "text": "Jane Street的这期 Podcast 太硬核、太实用了！把 AI 编程工具在公司内部怎么落地，聊得具体透彻，很有学习借鉴价值。\n\n这是 Jane Street 官方技术播客 Signals and Threads 的一期，由技术负责人 Ron Minsky 主持，嘉宾是开发者工具工程师 John Crepezzi。他在 Jane Street负责搭建内部 AI 工具。 https://t.co/aF3wmXz5qm",
+    "topics": [
+      "AI",
+      "Technology",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -8980,6 +9665,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118476338231148831",
+    "title": "纽约时报提及Daniela Amodei婚礼上的泛心论主题游戏",
+    "summary": "《纽约时报》还提到了Dario的妹妹 Daniela Amodei 2017 年结婚时搞的一些奇葩游戏. 第一个主题叫「泛心论」（Panpsychism），认为万物都有意识",
+    "tags": [
+      "Claude"
+    ],
+    "impressions": 8518,
+    "likes": 27,
+    "retweets": 3,
+    "bookmarks": 21,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118476338231148831",
+    "text": "《纽约时报》还提到了Dario的妹妹 Daniela Amodei 2017 年结婚时搞的一些奇葩游戏。\n\n第一个主题叫「泛心论」（Panpsychism），认为万物都有意识。两人平时就喜欢给毛绒玩具赋予人格，Holden 当年甚至是用一部自己制作的毛绒玩具电影向 Daniela https://t.co/fnzxzh42EO https://t.co/k5RAyXRHZx",
+    "topics": [
+      "AI",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -9320,6 +10036,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117626880203313634",
+    "title": "OpenAI 招聘与 Wulfie Bain 的简历建议",
+    "summary": "OpenAI 在招人，还有一些新岗位即将开放. 不过申请之前，先好好琢磨一下这位 OpenAI 员工的建议",
+    "tags": [
+      "OpenAI"
+    ],
+    "impressions": 8026,
+    "likes": 47,
+    "retweets": 8,
+    "bookmarks": 40,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117626880203313634",
+    "text": "OpenAI 在招人，还有一些新岗位即将开放。不过申请之前，先好好琢磨一下这位 OpenAI 员工的建议。\n\nWulfie Bain 负责面向创业公司的应用 AI 工程团队。从 BCG、自己创业到 OpenAI，他看过数千份简历。他发现，有些很优秀的候选人，简历却没能体现出自己的实力。\n\n他的建议打眼一看好像是老生常谈， https://t.co/YVSIXZXpRi",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -9700,6 +10447,34 @@
     }
   },
   {
+    "id": "2115777773180793159",
+    "title": "Glowing logo returns with 'are you not entertained?'",
+    "summary": "are you not entertained? (glowing logo is back)",
+    "tags": [],
+    "impressions": 7629,
+    "likes": 1,
+    "retweets": 0,
+    "bookmarks": 1,
+    "date": "2026-10-29",
+    "url": "https://x.com/Michaelzsguo/status/2115777773180793159",
+    "text": "are you not entertained?\n\n(glowing logo is back) https://t.co/d2wcAxobUh",
+    "topics": [
+      "Life & Culture"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2104734076867408023",
     "title": "AMD 82 亿美元并购飞飞李世界模型公司，早期投资人回报 19.4 倍",
     "summary": "苏妈的 AMD，把飞飞李创立不到三年的世界模型公司以 82 亿美元并购了. 当然，飞飞李等创始团队赚得最多",
@@ -9970,6 +10745,36 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117057995985043540",
+    "title": "Grok Bot 使用额度收紧引发用户抱怨",
+    "summary": "Grok Bot 未战先输一城. 最近 Grok Bot 可能开始收紧使用额度了",
+    "tags": [
+      "Grok"
+    ],
+    "impressions": 7203,
+    "likes": 12,
+    "retweets": 2,
+    "bookmarks": 5,
+    "date": "2026-11-02",
+    "url": "https://x.com/Michaelzsguo/status/2117057995985043540",
+    "text": "Grok Bot 未战先输一城。\n\n最近 Grok Bot 可能开始收紧使用额度了。很多网友抱怨，Grok Bot 的 usage limit 一会儿就用完了，以前从来没遇到过这种情况。（我也是今天第一次用完了 Free Grok 的周额度。）大家一直吵到 Elon Musk 面前，要求重置额度。一龙委屈地解释：Grok Bot https://t.co/vgeWcrsPR0 https://t.co/wEbBHtRwmn",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -11100,6 +11905,40 @@
     }
   },
   {
+    "id": "2118302709023383720",
+    "title": "反蒸馏措施或拉大国产模型与前沿差距",
+    "summary": "微信公众号上的这篇文章讨论反蒸馏对中国模型发展的影响： 随着 OpenAI、Anthropic 等头部实验室加强反蒸馏，国产模型追赶前沿模型的难度正在显著增加. 文章提到，目前国产模型依靠蒸馏，与美国前沿模型的差距大约是 3–4 个月；随着反蒸馏措施生效，差距可能扩大到 12 个月",
+    "tags": [
+      "Fine-tuning",
+      "OpenAI",
+      "Claude",
+      "DeepSeek"
+    ],
+    "impressions": 5827,
+    "likes": 28,
+    "retweets": 7,
+    "bookmarks": 18,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118302709023383720",
+    "text": "微信公众号上的这篇文章讨论反蒸馏对中国模型发展的影响： 随着 OpenAI、Anthropic 等头部实验室加强反蒸馏，国产模型追赶前沿模型的难度正在显著增加。\n\n文章提到，目前国产模型依靠蒸馏，与美国前沿模型的差距大约是 3–4 个月；随着反蒸馏措施生效，差距可能扩大到 12 个月。如果明年美国头部 AI Lab https://t.co/Ivzo3HkOCv https://t.co/eTYvtXSxpx",
+    "topics": [
+      "AI",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2095474162282205305",
     "title": "DHH 基金会首位全职员工是 Linux 内核工程师",
     "summary": "DHH 已经是 AI coding 最激进的布道者之一. 不过，他的 Omacom 基金会招的第一位全职员工，是一位做了多年 Linux 内核的工程师",
@@ -11159,6 +11998,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118847161676787934",
+    "title": "微调小模型作为值得掌握的 AI 工程技能",
+    "summary": "这个周末，少看两集 Netflix，或者少刷一会儿短剧，腾出两个小时，学学怎么微调一个小模型. 未来几年，能把一个通用模型调到适合某项具体业务，会是一项很值得掌握的 AI 工程技能",
+    "tags": [
+      "Fine-tuning"
+    ],
+    "impressions": 5727,
+    "likes": 82,
+    "retweets": 19,
+    "bookmarks": 94,
+    "date": "2026-11-06",
+    "url": "https://x.com/Michaelzsguo/status/2118847161676787934",
+    "text": "这个周末，少看两集 Netflix，或者少刷一会儿短剧，腾出两个小时，学学怎么微调一个小模型。\n\n未来几年，能把一个通用模型调到适合某项具体业务，会是一项很值得掌握的 AI 工程技能。Fortune Business Insights 预计，全球大模型微调服务市场将从 2026 年的 23 亿美元增长到 2034 年的 90 https://t.co/ctEzgQDVrA",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -11785,6 +12655,34 @@
     }
   },
   {
+    "id": "2117973563256803698",
+    "title": "Canva 重组涉及 1,271 人的补偿方案",
+    "summary": "Canva 这裁员补偿，也太豪横了吧…… 就是那家澳大利亚起家的在线设计公司，很多人用它做 PPT、海报和社交媒体配图. 这次重组涉及 1,271 人，约占员工总数的 22%，包括裁员、转岗和搬迁",
+    "tags": [],
+    "impressions": 5137,
+    "likes": 18,
+    "retweets": 0,
+    "bookmarks": 7,
+    "date": "2026-11-04",
+    "url": "https://x.com/Michaelzsguo/status/2117973563256803698",
+    "text": "Canva 这裁员补偿，也太豪横了吧……\n\n就是那家澳大利亚起家的在线设计公司，很多人用它做 PPT、海报和社交媒体配图。这次重组涉及 1,271 人，约占员工总数的 22%，包括裁员、转岗和搬迁。\n\n对离开的员工，至少给 6 个月工资，公司配的 MacBook https://t.co/7GzupZzLsy https://t.co/XOUovnXKPj",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2102176670572544383",
     "title": "Muse个人Agent十二天安装量与8400万token使用",
     "summary": "过去一周，我几乎每天都泡在 Muse 里，最后一看，居然已经用掉了 8400 万 token. 我原本还以为只是自己上头了",
@@ -11971,6 +12869,36 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2116839112410116336",
+    "title": "Andrej Karpathy 分享其 REA 流程",
+    "summary": "Andrej Kaparthy分享他的REA流程",
+    "tags": [
+      "AI Tools"
+    ],
+    "impressions": 4967,
+    "likes": 7,
+    "retweets": 1,
+    "bookmarks": 9,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116839112410116336",
+    "text": "Andrej Kaparthy分享他的REA流程 https://t.co/1YTcsIMR1h https://t.co/LHC6IUmbzD",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -12162,6 +13090,37 @@
     }
   },
   {
+    "id": "2117591330377347114",
+    "title": "Addy Osmani 谈用 Agent 时保持批判性思维",
+    "summary": "当 Agent 越来越能包办我们手里的任务，怎么保持批判性思维，不让自己的脑袋也跟着“变懒变胖”？ Anthropic 的 Addy Osmani 写了篇文章，介绍了几套很有益的“体操”： - 问 AI 之前，先写下自己的判断. 哪怕只是一个粗糙的猜测",
+    "tags": [
+      "AI Agents",
+      "Claude"
+    ],
+    "impressions": 4882,
+    "likes": 15,
+    "retweets": 7,
+    "bookmarks": 19,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117591330377347114",
+    "text": "当 Agent 越来越能包办我们手里的任务，怎么保持批判性思维，不让自己的脑袋也跟着“变懒变胖”？\n\nAnthropic 的 Addy Osmani 写了篇文章，介绍了几套很有益的“体操”：\n- 问 AI 之前，先写下自己的判断。 哪怕只是一个粗糙的猜测。读过一个流畅、完整的答案后，就很难再想象其他可能了。\n- 让 AI https://t.co/8lEokQaahg",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2104992015310279098",
     "title": "OpenAI 快速推出自家 Jev 产品",
     "summary": "OpenAI 速度够快， 推出了自己的Jev",
@@ -12205,6 +13164,39 @@
     "text": "@dotey 多谢你的介绍。今天看到她出现在我的timeline但我不知道她的来历",
     "topics": [
       "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2116863699537293637",
+    "title": "Karpathy 用 vibe coding 做的 HackerTube",
+    "summary": "Andrej Karpathy vibe coded 的HackerTube-黑客油管， 界面确实干净清爽多了， 内容也是极客干货",
+    "tags": [
+      "AI Tools",
+      "Software"
+    ],
+    "impressions": 4821,
+    "likes": 3,
+    "retweets": 0,
+    "bookmarks": 6,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116863699537293637",
+    "text": "Andrej Karpathy vibe coded 的HackerTube-黑客油管， 界面确实干净清爽多了， 内容也是极客干货。 https://t.co/3IOfpxw1Iz https://t.co/JhBteyEApa",
+    "topics": [
+      "AI",
+      "Technology",
+      "Life & Culture"
     ],
     "languages": [
       "Chinese"
@@ -12497,6 +13489,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118134837357744435",
+    "title": "ChatGPT Images 2.6 动图功能尝鲜",
+    "summary": "最新的ChatGPT Images 2. 6可以做动图了， 尝鲜做了一个",
+    "tags": [
+      "AI Tools",
+      "OpenAI"
+    ],
+    "impressions": 4665,
+    "likes": 2,
+    "retweets": 0,
+    "bookmarks": 1,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118134837357744435",
+    "text": "最新的ChatGPT Images 2.6可以做动图了， 尝鲜做了一个 https://t.co/bZfI8b0Vg6 https://t.co/L04tw6BxQW",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -12989,6 +14012,37 @@
     }
   },
   {
+    "id": "2116882047025164466",
+    "title": "DeepSeek 谈 Super-agent 的系统架构能力",
+    "summary": "人们常问：AI 都能把事情做完了，人还能做什么？ DeepSeek 刚发的这篇《Super-agent 设计探索》给了一个很好的答案：系统架构的能力. 模型能独立完成单个任务以后，瓶颈就变成了人的注意力",
+    "tags": [
+      "AI Agents",
+      "DeepSeek"
+    ],
+    "impressions": 4331,
+    "likes": 27,
+    "retweets": 5,
+    "bookmarks": 38,
+    "date": "2026-11-01",
+    "url": "https://x.com/Michaelzsguo/status/2116882047025164466",
+    "text": "人们常问：AI 都能把事情做完了，人还能做什么？\n\nDeepSeek 刚发的这篇《Super-agent 设计探索》给了一个很好的答案：系统架构的能力。\n\n模型能独立完成单个任务以后，瓶颈就变成了人的注意力。一个人最多同时盯三到五个会话。DeepSeek 的解法并没有发明新理论，而是把计算机系统里的经典设计搬进了 https://t.co/XqzV1Bf4V8 https://t.co/Kx3bxAVu5z",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2098216718392832036",
     "title": "在 2013 款 Kindle Paperwhite 上跑聊天机器人",
     "summary": "算力就是 token，token 就是黄金. 这个年代，家里只要还有一点闲置算力，就得想办法把它榨出来",
@@ -13238,6 +14292,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2118140282533515738",
+    "title": "Cat Wu 从 Anthropic 转投 OpenAI 的跳槽动态",
+    "summary": "Cat Wu前脚跳槽Anthropic， 后脚加入OpenAI， 一天都不耽误",
+    "tags": [
+      "Claude",
+      "OpenAI"
+    ],
+    "impressions": 4178,
+    "likes": 11,
+    "retweets": 1,
+    "bookmarks": 4,
+    "date": "2026-11-05",
+    "url": "https://x.com/Michaelzsguo/status/2118140282533515738",
+    "text": "wow！Cat Wu前脚跳槽Anthropic， 后脚加入OpenAI， 一天都不耽误！🐮 https://t.co/jpdMaRKCNh",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -13656,6 +14742,38 @@
     }
   },
   {
+    "id": "2116275197670203443",
+    "title": "Opus 5.5 vs GPT-6.1 Sol usage limits compared",
+    "summary": "Finally, we know why Opus 5. 5 usage seems to last forever while GPT-6",
+    "tags": [
+      "Claude",
+      "OpenAI",
+      "Model Research"
+    ],
+    "impressions": 3920,
+    "likes": 2,
+    "retweets": 1,
+    "bookmarks": 3,
+    "date": "2026-10-30",
+    "url": "https://x.com/Michaelzsguo/status/2116275197670203443",
+    "text": "Finally, we know why Opus 5.5 usage seems to last forever while GPT-6.1 Sol burns through its limits in no time: nearly 3 times difference. https://t.co/VvKLsvQ2Bf https://t.co/P7pS2bz5Sb",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2040252818045522328",
     "title": "公司是否会推出 anti-anti-distillation 反制措施",
     "summary": "公司会不会来个anti-anti-distillation？",
@@ -13992,6 +15110,35 @@
     }
   },
   {
+    "id": "2115807568706855148",
+    "title": "传闻黄仁勋身边有美女间谍并惊动白宫",
+    "summary": "黄仁勋身边居然有美女间谍，美国白宫也被惊动了",
+    "tags": [],
+    "impressions": 3803,
+    "likes": 2,
+    "retweets": 1,
+    "bookmarks": 0,
+    "date": "2026-10-29",
+    "url": "https://x.com/Michaelzsguo/status/2115807568706855148",
+    "text": "这瓜有点大了。 黄仁勋身边居然有美女间谍，美国白宫也被惊动了。 https://t.co/KCSy8Eg2gM https://t.co/in3SsEu3XO",
+    "topics": [
+      "Politics & Society",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2092913947003195871",
     "title": "Lauren Tan's résumé: Netflix, React Core, Cursor",
     "summary": "Looking at Lauren Tan’s résumé today, it is easy to see her as the archetype of a Silicon Valley star engineer. She was an engineering manager at Netflix, spent years on Meta’s React Core team, and...",
@@ -14211,6 +15358,37 @@
     }
   },
   {
+    "id": "2117611179291889944",
+    "title": "腾讯混元4将发布，与 Meta AI 发展曲线对比",
+    "summary": "腾讯混元4即将发布，发展速度不可谓不快. 突然发现，把腾讯和 Meta 这几年的 AI 旅程放在一起看，两家公司几乎走出了同一条曲线",
+    "tags": [
+      "Model Research"
+    ],
+    "impressions": 3644,
+    "likes": 8,
+    "retweets": 0,
+    "bookmarks": 2,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117611179291889944",
+    "text": "腾讯混元4即将发布，发展速度不可谓不快。突然发现，把腾讯和 Meta 这几年的 AI 旅程放在一起看，两家公司几乎走出了同一条曲线。\n\n两家都有国民级产品和庞大的生态：一边是微信、QQ、游戏和腾讯云，另一边是 Facebook、Instagram 和 https://t.co/BsDyKwLUrO https://t.co/iMwdw2Amtb",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2105833654366646333",
     "title": "SpaceX 发射事故与 Facebook 卫星互联网计划往事",
     "summary": "本来 @JeffDean 也应该在这个视频里的. 马一龙这次表现不错：上次把潜在竞争对手 Meta 的卫星给炸了，这次放过了谷歌，哈哈哈",
@@ -14237,6 +15415,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2117756114695540862",
+    "title": "Claude Code 产品负责人 Cat Wu 离职回顾",
+    "summary": "Anthropic 这是咋啦. Claude Code 的产品负责人 Cat Wu 也离职了",
+    "tags": [
+      "Claude"
+    ],
+    "impressions": 3639,
+    "likes": 9,
+    "retweets": 0,
+    "bookmarks": 2,
+    "date": "2026-11-03",
+    "url": "https://x.com/Michaelzsguo/status/2117756114695540862",
+    "text": "Anthropic 这是咋啦！Claude Code 的产品负责人 Cat Wu 也离职了。\n\n当初她和 Boris 一起离开 Anthropic，去了 Cursor，两周后又一起回归。作为一手打造 Claude Code推动它走向今天的成功，Cat 绝对算得上是 Claude Code 元老级、灵魂级的人物。\n\nCan't wait to see what you build next, Cat. https://t.co/tBwNrsqxUK",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -14328,1222 +15537,6 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
-    }
-  },
-  {
-    "id": "2111213840788529442",
-    "title": "Claude 半小时破解密码学二十五年谜题并自我怀疑",
-    "summary": "Claude 用不到半小时，找到了密码学界追查二十多年的一组“神秘数字”的来源. 最逗的是，Agent 成功发现后的那段“内心追问”： 「太惊人了，解开了这个 25 年的谜题……等等，我是不是在某种模拟／测试环境里？」 核对数值，确认匹配，刚感叹完“这真的是一次发现”，又开始怀疑：",
-    "tags": [
-      "Claude",
-      "AI Agents"
-    ],
-    "impressions": 3606,
-    "likes": 10,
-    "retweets": 0,
-    "bookmarks": 8,
-    "date": "2026-10-16",
-    "url": "https://x.com/Michaelzsguo/status/2111213840788529442",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Claude 用不到半小时，找到了密码学界追查二十多年的一组“神秘数字”的来源。\n\n最逗的是，Agent 成功发现后的那段“内心追问”：\n\n「太惊人了，解开了这个 25 年的谜题……等等，我是不是在某种模拟／测试环境里？」\n\n核对数值，确认匹配，刚感叹完“这真的是一次发现”，又开始怀疑： https://t.co/nU5VDsRHMA https://t.co/UwWfdqCWhR",
-    "topics": [
-      "AI",
-      "Science"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2050929262614466737",
-    "title": "Ollama for Beginners vs Testing Upstream for Performance",
-    "summary": "For many local model beginners, Ollama is the right place to start. It is convenient, fast to install, manages models for you, supports hot-swapping, and gives you an API without much setup",
-    "tags": [
-      "Local LLM",
-      "Software"
-    ],
-    "impressions": 3572,
-    "likes": 54,
-    "retweets": 7,
-    "bookmarks": 56,
-    "date": "2026-05-03",
-    "url": "https://x.com/michaelzsguo/status/2050929262614466737",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "For many local model beginners, Ollama is the right place to start.\n\nIt is convenient, fast to install, manages models for you, supports hot-swapping, and gives you an API without much setup.\n\nBut if you are serious about local model performance, you should also test upstream… https://t.co/KFo0T8bKmt",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2089895670903710117",
-    "title": "Deft 用 Qwen3 训练模型规避 AI 写作检测",
-    "summary": "魔高一尺 道高一丈 这个产品来的时机非常好. Anthropic刚宣布AI生成的写作要加水印，随后Deft就发布了基于Qwen3训练出的模型，来让AI写出来的文章更像人写的，帮助“规避”AI检测",
-    "tags": [
-      "Qwen",
-      "Fine-tuning",
-      "Model Research"
-    ],
-    "impressions": 3553,
-    "likes": 26,
-    "retweets": 2,
-    "bookmarks": 12,
-    "date": "2026-08-19",
-    "url": "https://x.com/Michaelzsguo/status/2089895670903710117",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "魔高一尺 道高一丈\n\n这个产品来的时机非常好。Anthropic刚宣布AI生成的写作要加水印，随后Deft就发布了基于Qwen3训练出的模型，来让AI写出来的文章更像人写的，帮助“规避”AI检测。\n\n训练方法上，先在大约185000篇清理过的FineWeb文章上做SFT，然后是DFT（Distribution https://t.co/OWka2hrZ65",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2075992773191229764",
-    "title": "Local AI Panel: 'Open Source Shall Be Point-and-Click'",
-    "summary": "“The open source shall be point-and-click. ” Well said, @TheAhmadOsman",
-    "tags": [
-      "Local LLM"
-    ],
-    "impressions": 3548,
-    "likes": 16,
-    "retweets": 5,
-    "bookmarks": 4,
-    "date": "2026-07-11",
-    "url": "https://x.com/Michaelzsguo/status/2075992773191229764",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "“The open source shall be point-and-click!” Well said, @TheAhmadOsman.\n\nI really enjoyed watching the State of the Union: Why Local, Why Now panel discussion.\n\nLet’s make this our declaration of local AI. https://t.co/483PgPCyh1 https://t.co/zgqxyE59du",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2098610805008683365",
-    "title": "媒体分享（缺少文字说明）",
-    "summary": "",
-    "tags": [],
-    "impressions": 3541,
-    "likes": 12,
-    "retweets": 3,
-    "bookmarks": 12,
-    "date": "2026-09-12",
-    "url": "https://x.com/Michaelzsguo/status/2098610805008683365",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "insufficient-context"
-    },
-    "text": "https://t.co/UkPacprF9Z",
-    "topics": [],
-    "languages": [
-      "Other"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2087873221060071522",
-    "title": "DeepSeek V4 API Prices Rise, Cache-Hit Up 12x",
-    "summary": "DeepSeek V4 API pricing is now official. As expected, most prices are increasing by roughly 2–4x, with one major exception: cache-hit pricing for V4 Pro during peak hours is jumping 12x",
-    "tags": [
-      "DeepSeek"
-    ],
-    "impressions": 3531,
-    "likes": 15,
-    "retweets": 3,
-    "bookmarks": 1,
-    "date": "2026-08-13",
-    "url": "https://x.com/Michaelzsguo/status/2087873221060071522",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "DeepSeek V4 API pricing is now official. As expected, most prices are increasing by roughly 2–4x, with one major exception: cache-hit pricing for V4 Pro during peak hours is jumping 12x. https://t.co/bPSuDIMZtg https://t.co/diujNP5Ls9",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2048191106463187149",
-    "title": "Out of Stock",
-    "summary": "Out of stock 😢",
-    "tags": [],
-    "impressions": 3518,
-    "likes": 7,
-    "retweets": 0,
-    "bookmarks": 1,
-    "date": "2026-04-26",
-    "url": "https://x.com/michaelzsguo/status/2048191106463187149",
-    "text": "@ShenHuang Out of stock 😢 https://t.co/mM7RMTLWLr",
-    "topics": [],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2108689102765981850",
-    "title": "Leadership Stability as a Possible Answer",
-    "summary": "The answer may lie right here: leadership stability",
-    "tags": [],
-    "impressions": 3502,
-    "likes": 8,
-    "retweets": 1,
-    "bookmarks": 5,
-    "date": "2026-10-09",
-    "url": "https://x.com/Michaelzsguo/status/2108689102765981850",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "The answer may lie right here: leadership stability. https://t.co/197fi1fOC3 https://t.co/NBbAvSY0Tg",
-    "topics": [],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2079744658272362496",
-    "title": "Kimi K3 vs Gemini 3.6 Flash: Team Size Contrast",
-    "summary": "Moonshot’s Kimi K3 is now #3 on the Artificial Analysis Intelligence Index. Google DeepMind’s Gemini 3",
-    "tags": [
-      "Kimi",
-      "Google",
-      "Model Research"
-    ],
-    "impressions": 3482,
-    "likes": 8,
-    "retweets": 1,
-    "bookmarks": 1,
-    "date": "2026-07-22",
-    "url": "https://x.com/Michaelzsguo/status/2079744658272362496",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Moonshot’s Kimi K3 is now #3 on the Artificial Analysis Intelligence Index.\n\nGoogle DeepMind’s Gemini 3.6 Flash is #11.\n\nThe organizational contrast is more interesting than the eight-place gap.\n\nGoogle DeepMind has roughly 5,600 employees. Moonshot publicly lists 51–200. Even https://t.co/MY7fCkNlF3 https://t.co/ENfDEDDYh1",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2050255739373900162",
-    "title": "在 Claude Code 中通过环境变量接入 DeepSeek V4",
-    "summary": "好的大模型也要配个好的Harness agent. Deepseek V4又好又便宜",
-    "tags": [
-      "Local LLM",
-      "AI Agents",
-      "DeepSeek",
-      "Claude",
-      "Software"
-    ],
-    "impressions": 3446,
-    "likes": 12,
-    "retweets": 2,
-    "bookmarks": 20,
-    "date": "2026-05-01",
-    "url": "https://x.com/michaelzsguo/status/2050255739373900162",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "好马配好鞍。好的大模型也要配个好的Harness agent。\n\nDeepseek V4又好又便宜。 放在Claude Code里也能用。只需要在Terminal做几个简单的环境变量设置：\n\nexport ANTHROPIC_BASE_URL=\"https://t.co/JvIFfvLvjH\"\nexport ANTHROPIC_AUTH_TOKEN=\"$DEEPSEEK_API_KEY\"\nexport… https://t.co/F4Crz8EL48",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2045678326568661503",
-    "title": "谢赛宁播客谈科研与人生，何恺明同场",
-    "summary": "谢赛宁深沉老练有见地， 把人生，科研， 艺术串起来讲. 做科研也是做人， 不是寻求出人头地， 是帮助别人打开他们的事业， 让他们也被理解",
-    "tags": [],
-    "impressions": 3418,
-    "likes": 7,
-    "retweets": 1,
-    "bookmarks": 2,
-    "date": "2026-04-19",
-    "url": "https://x.com/michaelzsguo/status/2045678326568661503",
-    "text": "@oran_ge 哈哈。 谢赛宁深沉老练有见地， 把人生，科研， 艺术串起来讲。做科研也是做人， 不是寻求出人头地， 是帮助别人打开他们的事业， 让他们也被理解。\n这期播客其实有三个人， 第三个就是神一样的存在的何凯明。😂",
-    "topics": [
-      "People & Stories",
-      "Science"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2108667568957591560",
-    "title": "Meta 的 Muse 上线一月下载超 560 万次",
-    "summary": "Muse 推出已经一个月了，开局相当亮眼. 截至 10 月初，下载量已超过 560 万次",
-    "tags": [
-      "OpenAI"
-    ],
-    "impressions": 3417,
-    "likes": 7,
-    "retweets": 3,
-    "bookmarks": 11,
-    "date": "2026-10-09",
-    "url": "https://x.com/Michaelzsguo/status/2108667568957591560",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Muse 推出已经一个月了，开局相当亮眼。截至 10 月初，下载量已超过 560 万次。按 Apptopia 的估算，在美加 iOS 市场，Muse 首发 12 天就获得了 180 万次下载，超过了 ChatGPT 当年同期的 130 万次。\n\n这背后既有 Meta 强大的分发能力，也离不开 AI 负责人 Alexandr Wang 和团队的投入。\n\n这位 19 岁从 https://t.co/Rrxhp9OMkZ https://t.co/DOezzdAMXo",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2088634885602783579",
-    "title": "DeepSeek Harness 发布两天 GitHub Star 破十万",
-    "summary": "DeepSeek Harness 的 GitHub Star 增长有点夸张. 8 月 13 日发布，短短两天时间，已经突破 10 万 Star",
-    "tags": [
-      "DeepSeek",
-      "AI Agents"
-    ],
-    "impressions": 3416,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-08-15",
-    "url": "https://x.com/Michaelzsguo/status/2088634885602783579",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "DeepSeek Harness 的 GitHub Star 增长有点夸张。\n\n8 月 13 日发布，短短两天时间，已经突破 10 万 Star。 https://t.co/QWqWDknBK2 https://t.co/MgUGsvthEQ",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2108956383315931598",
-    "title": "YuE2 用符号规划先生成乐谱再出完整歌曲",
-    "summary": "为什么 YuE2 这么棒？ 读了一下它的技术论文： YuE2 用了一项叫做 Symbolic Planning（符号规划） 的技术，把 AI 写歌往前推了一步：给它歌词和风格，它会先写出旋律、和弦和段落结构，再生成带有人声、伴奏的完整歌曲. 中间生成的那份乐谱，你还可以拿出来修改",
-    "tags": [
-      "Model Research"
-    ],
-    "impressions": 3413,
-    "likes": 2,
-    "retweets": 2,
-    "bookmarks": 7,
-    "date": "2026-10-10",
-    "url": "https://x.com/Michaelzsguo/status/2108956383315931598",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "为什么 YuE2 这么棒？\n\n读了一下它的技术论文：https://t.co/39edR5F2wX\n\nYuE2 用了一项叫做 Symbolic Planning（符号规划） 的技术，把 AI 写歌往前推了一步：给它歌词和风格，它会先写出旋律、和弦和段落结构，再生成带有人声、伴奏的完整歌曲。中间生成的那份乐谱，你还可以拿出来修改。 https://t.co/ulpwzVDDzV https://t.co/SxUpbpMd2O",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2038178276032569407",
-    "title": "Raspberry Pi 安装 Hermes：自动生成 skills 与委派 Codex",
-    "summary": "我在我的 Raspberry Pi 上也装上了爱马仕 Hermes 😂. 到目前为止我还挺喜欢它的：",
-    "tags": [
-      "Local LLM",
-      "AI Agents",
-      "Hardware",
-      "Codex",
-      "Claude",
-      "Skills"
-    ],
-    "impressions": 3405,
-    "likes": 3,
-    "retweets": 1,
-    "bookmarks": 3,
-    "date": "2026-03-29",
-    "url": "https://x.com/michaelzsguo/status/2038178276032569407",
-    "text": "@Jiaxi_Cui 我在我的 Raspberry Pi 上也装上了爱马仕 Hermes 😂\n\n到目前为止我还挺喜欢它的：\n- 它会自动为复杂任务生成 skills，比如那种需要 20 多次 tool call 的任务\n- 它可以把任务委派给 Codex 或 Claude Code，或者调用它们做 subagent\n- 从 OpenClaw 迁移过去也比较顺\n\n不过感觉做类似任务时，它比 Codex… https://t.co/aJdFdgDJoN",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2034595608170807339",
-    "title": "用 GCP Vertex Model Garden 调用 Opus/Sonnet 的步骤",
-    "summary": "你这么一说， 如果只是想用它的模型， 如果你也有Google Cloud的话，GCP Vertex Model Garden也提供Opus/Sonnet， 而且步骤很简单：. 在GCP Model Garden里找到Opus模型， Enable",
-    "tags": [
-      "Claude",
-      "Software"
-    ],
-    "impressions": 3399,
-    "likes": 12,
-    "retweets": 2,
-    "bookmarks": 27,
-    "date": "2026-03-19",
-    "url": "https://x.com/michaelzsguo/status/2034595608170807339",
-    "text": "@plantegg 你这么一说， 如果只是想用它的模型， 如果你也有Google Cloud的话，GCP Vertex Model Garden也提供Opus/Sonnet， 而且步骤很简单：\n1. 在GCP Model Garden里找到Opus模型， Enable\n2. 在terminal， \ngcloud auth application-default login\n3. 在环境里设置这几个参数：\nexport…",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2096293194174484894",
-    "title": "Astra Struggles With Simple 'Put That There' Commands",
-    "summary": "I know that was a great launch video, not to mention the great tribute to the MIT Media Lab, but Astra actually does NOT seem to understand “put that there” very well. It was painful getting it to...",
-    "tags": [
-      "OpenAI",
-      "AI Tools"
-    ],
-    "impressions": 3393,
-    "likes": 1,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-09-05",
-    "url": "https://x.com/Michaelzsguo/status/2096293194174484894",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "@sama I know that was a great launch video, not to mention the great tribute to the MIT Media Lab, but Astra actually does NOT seem to understand “put that there” very well.\n\nIt was painful getting it to simply put a circle there, even with a lot of help from me.\n\n6 minutes and https://t.co/qrHu4uLgVO https://t.co/kMLjfUisDW",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2047107797339512931",
-    "title": "TPU Origins and Google's Innovation Through Failure",
-    "summary": "The @AcquiredFM session is, as always, packed with real substance. @JeffDean and Amin Vahdat shared a number of great behind-the-scenes stories: how TPU began, how Google kept innovating through fa...",
-    "tags": [
-      "Hardware",
-      "Google"
-    ],
-    "impressions": 3360,
-    "likes": 6,
-    "retweets": 0,
-    "bookmarks": 4,
-    "date": "2026-04-23",
-    "url": "https://x.com/michaelzsguo/status/2047107797339512931",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "The @AcquiredFM session is, as always, packed with real substance. @JeffDean and Amin Vahdat shared a number of great behind-the-scenes stories: how TPU began, how Google kept innovating through failure(the early custom networking PCI card prototype that literally caught fire),… https://t.co/VYpEb62NKc https://t.co/f3mozvMM9J",
-    "topics": [
-      "AI",
-      "Technology",
-      "People & Stories"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2039795654562623936",
-    "title": "Gemma 4 E2B Passes Strawberry Test on Raspberry Pi 5",
-    "summary": "Gemma 4 E2B on my raspberry pi 5 (8GB RAM) passed the strawberry test. congratulations @GoogleAI  @OfficialLoganK",
-    "tags": [
-      "Local LLM",
-      "Hardware",
-      "Google"
-    ],
-    "impressions": 3354,
-    "likes": 4,
-    "retweets": 0,
-    "bookmarks": 2,
-    "date": "2026-04-02",
-    "url": "https://x.com/michaelzsguo/status/2039795654562623936",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Gemma 4 E2B on my raspberry pi 5 (8GB RAM) passed the strawberry test. wow. \ncongratulations @GoogleAI  @OfficialLoganK https://t.co/HZeueGpMIZ",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2101868068955684899",
-    "title": "ZCode 开源 Coding Agent harness 并接受安全审查",
-    "summary": "ZCode 上次被社区发现，客户端里存在生成本地仓库快照并上传到云端的路径. 这次他们学了 Grok Build，把 Coding Agent 背后的 harness 开源了",
-    "tags": [
-      "AI Agents",
-      "Security",
-      "Software",
-      "Grok"
-    ],
-    "impressions": 3347,
-    "likes": 6,
-    "retweets": 0,
-    "bookmarks": 3,
-    "date": "2026-09-21",
-    "url": "https://x.com/Michaelzsguo/status/2101868068955684899",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "ZCode 上次被社区发现，客户端里存在生成本地仓库快照并上传到云端的路径。\n\n这次他们学了 Grok Build，把 Coding Agent 背后的 harness 开源了。但又比 Grok 多走了一步：\n\n不只把代码公开，还主动接受安全审查。\n\nZCode https://t.co/F7bjzMhZ4H",
-    "topics": [
-      "AI",
-      "Technology",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2105623169247678569",
-    "title": "用古诗文八字给 Opus 5.5 做人物艺术指导",
-    "summary": "5 沟通创作意图、做艺术指导的时候，越来越觉得咱们老祖宗的古诗文真是博大精深，言简意赅，入木三分. 我跟它说，女孩不能只是静静站在那里，脸上也不能毫无表情",
-    "tags": [
-      "Claude",
-      "AI Tools"
-    ],
-    "impressions": 3317,
-    "likes": 6,
-    "retweets": 1,
-    "bookmarks": 7,
-    "date": "2026-10-01",
-    "url": "https://x.com/Michaelzsguo/status/2105623169247678569",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "在和 Opus 5.5 沟通创作意图、做艺术指导的时候，越来越觉得咱们老祖宗的古诗文真是博大精深，言简意赅，入木三分。\n\n我跟它说，女孩不能只是静静站在那里，脸上也不能毫无表情。真正的吸引力不只是“长得漂亮”，手、身体、眼神、动作，都应该传递出那种灵动和可爱。\n\n然后我只加了八个字： https://t.co/7C6z5aBi6G https://t.co/VDxizqlHrp",
-    "topics": [
-      "AI",
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2079522049295286322",
-    "title": "Model Capability Ranking Compared With Parameter Sizes",
-    "summary": "People seem to have converged on roughly this capability ranking: 1. 2 Now compare their model sizes: 1",
-    "tags": [
-      "Model Research",
-      "Kimi",
-      "Grok",
-      "Google"
-    ],
-    "impressions": 3290,
-    "likes": 12,
-    "retweets": 2,
-    "bookmarks": 3,
-    "date": "2026-07-21",
-    "url": "https://x.com/Michaelzsguo/status/2079522049295286322",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "People seem to have converged on roughly this capability ranking:\n\n1. Fable 5\n2. GPT-5.6 Sol\n3. Kimi K3\n4. Grok 4.5\n5. GLM-5.2\n\nNow compare their model sizes:\n\n1. Fable 5: ~10T parameters*\n2. GPT-5.6 Sol: ~4T*\n3. Kimi K3: 2.8T\n4. Grok 4.5: ~1.5T*\n4. GLM-5.2: 753B\n\nSize does https://t.co/AxmoJGNmMs",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2040113752020808190",
-    "title": "本地运行模型足以应付日常用例，Gemma 4 为例",
-    "summary": "未来的模型会在本地运行. 即使它们没有很多闭源模型的能力，但很多日常用例，比如查询、文章总结、定时任务等，其实都用不着那么大的模型",
-    "tags": [
-      "Local LLM",
-      "Google"
-    ],
-    "impressions": 3263,
-    "likes": 9,
-    "retweets": 0,
-    "bookmarks": 2,
-    "date": "2026-04-03",
-    "url": "https://x.com/michaelzsguo/status/2040113752020808190",
-    "text": "@bboczeng 未来的模型会在本地运行。即使它们没有很多闭源模型的能力，但很多日常用例，比如查询、文章总结、定时任务等，其实都用不着那么大的模型。而且 Open Model 也越来越强， 最新的Gemma 4 就是很好的例子。",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2067531429219565596",
-    "title": "Apple Raising Mac Prices to Offset Memory Chip Costs",
-    "summary": "Apple is raising Mac prices to offset surging memory and storage chip costs, benefiting early buyers.",
-    "tags": [
-      "Hardware"
-    ],
-    "impressions": 3260,
-    "likes": 5,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-06-18",
-    "url": "https://x.com/michaelzsguo/status/2067531429219565596",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Apple is raising prices on its products, especially Macs, to offset the surging cost of memory and storage chips.\n\nFor those of us who bought our MacBooks early: cheers. https://t.co/wxGhpXb3i3 https://t.co/yA4DZfwJhW",
-    "topics": [
-      "Business & Finance",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2103832077950992475",
-    "title": "Muse 免费 VM：可装 Claude Code 与 Codex 的 Linux 机器",
-    "summary": "很多朋友希望有一台稳定的VM， Muse的 免费VM是一个很好的选择. Muse 的虚拟机其实就是一台你可以自由操作的 Linux 计算机",
-    "tags": [
-      "AI Tools",
-      "Codex",
-      "Claude"
-    ],
-    "impressions": 3241,
-    "likes": 4,
-    "retweets": 1,
-    "bookmarks": 5,
-    "date": "2026-09-26",
-    "url": "https://x.com/Michaelzsguo/status/2103832077950992475",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "很多朋友希望有一台稳定的VM， Muse的 免费VM是一个很好的选择。\n\nMuse 的虚拟机其实就是一台你可以自由操作的 Linux 计算机。\n\n你可以在上面安装各种软件，比如 Claude Code、Codex。既可以直接跟 Muse 聊天让它帮你装，也可以把安装命令直接交给它执行。 https://t.co/lWuqcmW6YT https://t.co/GQTO52SfA6",
-    "topics": [
-      "Technology",
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2098818761524461848",
-    "title": "Sam Altman 支持达里奥，Embedded Evaluators 与 AI 评估机构之问",
-    "summary": "OpenAI CEO Sam Altman 回帖支持达里奥. 两家最重要的前沿 AI 公司在这件事上算是达成一致了，Embedded Evaluators 这事儿大概率真要成",
-    "tags": [
-      "OpenAI"
-    ],
-    "impressions": 3231,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 1,
-    "date": "2026-09-12",
-    "url": "https://x.com/Michaelzsguo/status/2098818761524461848",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "OpenAI CEO Sam Altman 回帖支持达里奥。两家最重要的前沿 AI 公司在这件事上算是达成一致了，Embedded Evaluators 这事儿大概率真要成。\n\n那么问题来了：除了 METR，还有谁有类似的资质？\n\n会计行业有四大，AI 行业未来会不会也出现自己的“四大评估机构”？\n\n如果你正在做 AI https://t.co/b1j4c6kakP https://t.co/1oWliVijna",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2084421702713278547",
-    "title": "Moving H3 to MLX Serve to Fix MacBook Memory Crashes",
-    "summary": "I’m also moving H3 off ComfyUI and running MiniMax-H3-FL2VA-MLX-Serve-8bit instead. Hopefully this fixes the memory problem on my 128GB MacBook Pro",
-    "tags": [
-      "Local LLM",
-      "Hardware"
-    ],
-    "impressions": 3218,
-    "likes": 1,
-    "retweets": 0,
-    "bookmarks": 4,
-    "date": "2026-08-03",
-    "url": "https://x.com/Michaelzsguo/status/2084421702713278547",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "I’m also moving H3 off ComfyUI and running MiniMax-H3-FL2VA-MLX-Serve-8bit instead. Hopefully this fixes the memory problem on my 128GB MacBook Pro. It crashed three times while generating a 15-second video. Crazy. https://t.co/lAAYwO3sBN",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2045340862612226351",
-    "title": "Local AI Stylist Built With Gemma 4 26B",
-    "summary": "Gemma 4 is so powerful, I built an AI stylist runs 100% locally with Gemma 4 26B",
-    "tags": [
-      "Local LLM",
-      "Google",
-      "AI Tools"
-    ],
-    "impressions": 3217,
-    "likes": 9,
-    "retweets": 1,
-    "bookmarks": 2,
-    "date": "2026-04-18",
-    "url": "https://x.com/michaelzsguo/status/2045340862612226351",
-    "text": "@googlegemma Gemma 4 is so powerful, I built an AI stylist runs 100% locally with Gemma 4 26B\n\nhttps://t.co/8L9MQPs0p4",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2035029272071434406",
-    "title": "设想 30 年后控制人类的 AI 记述这段历史",
-    "summary": "30年后， 当已经控制人类的AI记述这段历史，口口口口（此处省略500字）",
-    "tags": [],
-    "impressions": 3216,
-    "likes": 2,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-03-20",
-    "url": "https://x.com/michaelzsguo/status/2035029272071434406",
-    "text": "@gm365 30年后， 当已经控制人类的AI记述这段历史，口口口口（此处省略500字）",
-    "topics": [
-      "AI",
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2105135610893906172",
-    "title": "美国政府网站用 Grok/Gemini 聊天机器人办改名",
-    "summary": "美国政府的网站 在 AI 时代一点都不落伍，已经用上了 Grok / Gemini 这样的 大模型. 结婚了，要改名字？直接在网站上的 chatbot 里聊几句就能搞定",
-    "tags": [
-      "Grok",
-      "Google"
-    ],
-    "impressions": 3215,
-    "likes": 11,
-    "retweets": 1,
-    "bookmarks": 5,
-    "date": "2026-09-30",
-    "url": "https://x.com/Michaelzsguo/status/2105135610893906172",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "美国政府的网站 https://t.co/mVBRGjuf8Z 在 AI 时代一点都不落伍，已经用上了 Grok / Gemini 这样的 大模型。\n\n结婚了，要改名字？直接在网站上的 chatbot 里聊几句就能搞定。 https://t.co/aX6n02ONRL https://t.co/i2vxoXCpeG",
-    "topics": [
-      "AI",
-      "Politics & Society"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2095280243137233067",
-    "title": "Dario 未受邀 G20，Anthropic 的 Tom Brown 代为出席",
-    "summary": "“中国人民的老朋友” Anthropic CEO Dario 被打入冷宫了，今年 G20 没有被邀请参加. 代替他出席的，是Anthropic的首席计算官 Tom Brown",
-    "tags": [
-      "Claude"
-    ],
-    "impressions": 3213,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-09-02",
-    "url": "https://x.com/Michaelzsguo/status/2095280243137233067",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "“中国人民的老朋友” Anthropic CEO Dario 被打入冷宫了，今年 G20 没有被邀请参加。代替他出席的，是Anthropic的首席计算官 Tom Brown。 https://t.co/DVL5i0zFgK https://t.co/36pkbTc1qz",
-    "topics": [
-      "AI",
-      "Politics & Society",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2058592217258770512",
-    "title": "Setting Up Shared Agent Sessions and Remote Control",
-    "summary": "Imagine PMs and engineers all seeing the same session and collaborating with the same agent. Or imagine you have a coding agent running on a cloud VM, and you want to remote-control it from your phone",
-    "tags": [
-      "Remote Dev",
-      "AI Agents"
-    ],
-    "impressions": 3205,
-    "likes": 46,
-    "retweets": 3,
-    "bookmarks": 20,
-    "date": "2026-05-24",
-    "url": "https://x.com/michaelzsguo/status/2058592217258770512",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Imagine PMs and engineers all seeing the same session and collaborating with the same agent.\n\nOr imagine you have a coding agent running on a cloud VM, and you want to remote-control it from your phone.\n\nHere are the tools and steps you can follow to set it up yourself in no… https://t.co/0pwLGJ4j36",
-    "topics": [
-      "Technology",
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2090998198114365750",
-    "title": "Omarchy essentials cheatsheet for quick setup",
-    "summary": "There’s a lot to learn and remember to get really good with Omarchy, but these 10 essentials (cheatsheet) will get you up and running quickly",
-    "tags": [
-      "Software"
-    ],
-    "impressions": 3205,
-    "likes": 7,
-    "retweets": 0,
-    "bookmarks": 6,
-    "date": "2026-08-22",
-    "url": "https://x.com/Michaelzsguo/status/2090998198114365750",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "There’s a lot to learn and remember to get really good with Omarchy, but these 10 essentials (cheatsheet) will get you up and running quickly. https://t.co/mE27fBXQaY https://t.co/qBnH3OV4KS",
-    "topics": [
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2035417534959100322",
-    "title": "以小博大的实用小技巧",
-    "summary": "",
-    "tags": [],
-    "impressions": 3203,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-03-21",
-    "url": "https://x.com/michaelzsguo/status/2035417534959100322",
-    "text": "@dotey 一两拨千金的小技巧",
-    "topics": [],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2087268359264182436",
-    "title": "Grok Bot 初体验：Agent 设置与工具调用",
-    "summary": "快速上手了一下 Grok Bot，第一印象是：完成度比我预期高很多. 我设置了两个 Agent，一个处理 email，一个做 coding，前后不到一分钟",
-    "tags": [
-      "Grok",
-      "AI Agents",
-      "AI Tools"
-    ],
-    "impressions": 3201,
-    "likes": 9,
-    "retweets": 1,
-    "bookmarks": 5,
-    "date": "2026-08-11",
-    "url": "https://x.com/Michaelzsguo/status/2087268359264182436",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "快速上手了一下 Grok Bot，第一印象是：完成度比我预期高很多。\n\n下载后基本即开即用。我设置了两个 Agent，一个处理 email，一个做 coding，前后不到一分钟。\n\n整个过程根本不用钻进 Settings 里找入口。从agent的名字和上下文问题，agent从上下文判断该连接哪个 tool、使用哪个 GitHub https://t.co/uWUIthoZDa https://t.co/k0s0YmBBbk",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2048966649982669053",
-    "title": "用 codex 做视频的三点体会与自我检查",
-    "summary": "照猫画虎， 我也做了一个. 还可以再优化， 但codex credit用没了",
-    "tags": [
-      "Codex",
-      "AI Tools",
-      "Software"
-    ],
-    "impressions": 3198,
-    "likes": 26,
-    "retweets": 4,
-    "bookmarks": 24,
-    "date": "2026-04-28",
-    "url": "https://x.com/michaelzsguo/status/2048966649982669053",
-    "text": "@iam678 照猫画虎， 我也做了一个。还可以再优化， 但codex credit用没了。\n\n三点体会：\n1. 因为没有做视频的经验，所以第一遍做出来完全不能看。 但是我让codex自己检查， 看哪里可以进步， 结果它自己找出来6个问题\n2. 最大的一个问题： Best next improvement before spending more Fal credits: rebuild… https://t.co/C1Vbpu3QLR",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2051274073708093446",
-    "title": "Bullish on Amazon with AI and robotics",
-    "summary": "Long $amzn with Ai and robotics, Amazon will always be at its best to innovate and create values for their customers",
-    "tags": [],
-    "impressions": 3180,
-    "likes": 5,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-05-04",
-    "url": "https://x.com/michaelzsguo/status/2051274073708093446",
-    "text": "@amazon Long $amzn with Ai and robotics, Amazon will always be at its best to innovate and create values for their customers.",
-    "topics": [
-      "Business & Finance"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2044442737357754634",
-    "title": "AI 工程素养也反映使用者的品味与判断",
-    "summary": "你的这个总结很到位： AI的工程素养. 到头来， 除了工具本身， 也反映了使用工具的人的素养， taste和judgement",
-    "tags": [
-      "AI Tools"
-    ],
-    "impressions": 3166,
-    "likes": 4,
-    "retweets": 0,
-    "bookmarks": 1,
-    "date": "2026-04-15",
-    "url": "https://x.com/michaelzsguo/status/2044442737357754634",
-    "text": "@AYi_AInotes 你的这个总结很到位： AI的工程素养。到头来， 除了工具本身， 也反映了使用工具的人的素养， taste和judgement。",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2095489557068218492",
-    "title": "Why we should be nice to each other here",
-    "summary": "Here’s why we should be nice to each other on this platform",
-    "tags": [],
-    "impressions": 3162,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-09-03",
-    "url": "https://x.com/Michaelzsguo/status/2095489557068218492",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Here’s why we should be nice to each other on this platform. https://t.co/2gbNoeWsnW https://t.co/FNobX2fgmB",
-    "topics": [
-      "Life & Culture"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
     }
   }
 ]
