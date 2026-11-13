@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>入画 · 清明上河图 虹桥</title>
+  <link rel="stylesheet" href="/qingming/style.css" />
+  <script type="module" crossorigin src="/qingming/assets/index-dPdb-Soi.js"></script>
+</head>
+<body>
+  <div id="stage"></div>
+
+  <!-- the painting and the hero still sit over the canvas and dissolve into the live world -->
+  <div id="painting" class="layer"><img src="/qingming/painting_bridge.jpg" alt="" /></div>
+  <div id="hero" class="layer"><img src="/qingming/hero.jpg" alt="" /></div>
+  <div id="grain-veil" class="layer"></div>
+
+  <div id="intro">
+    <div class="seal">入画</div>
+    <h1>清明上河图 · 虹桥</h1>
+    <p class="sub">Along the River During the Qingming Festival — Zhang Zeduan, 12th century</p>
+    <p class="lede">Step through the silk into Bianjing, spring of 1120.<br/>Walk the riverside market and climb the Rainbow Bridge.</p>
+    <button id="enter">进入画中 · Enter the painting</button>
+    <p id="load">loading the world… <span id="pct">0%</span></p>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="look-name"></div>
+    <div id="labels"></div>
+    <div id="reticle"></div>
+    <div id="help">
+      <b>WASD</b> walk · <b>Shift</b> stroll faster · <b>mouse</b> look · <b>wheel</b> aperture ·
+      <b>F</b> autofocus · <b>1 2 3</b> looks · <b>G</b> roam free · <b>H</b> hide · <b>P</b> still
+    </div>
+    <div id="scroll">
+      <img src="/qingming/scroll_strip.jpg" alt="" />
+      <div id="here"></div>
+    </div>
+  </div>
+  <div id="click" class="hidden">click to walk</div>
+
+</body>
+</html>

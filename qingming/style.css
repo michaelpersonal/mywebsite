@@ -1,0 +1,58 @@
+@font-face { font-family: Kai; src: local("Kaiti SC"), local("STKaiti"), local("KaiTi"); }
+html, body { margin: 0; height: 100%; background: #14110c; overflow: hidden; color: #efe2c4;
+  font-family: "Iowan Old Style", "Songti SC", Georgia, serif; }
+#stage, .layer { position: fixed; inset: 0; }
+#stage canvas { display: block; width: 100%; height: 100%; }
+.layer { pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.layer img { width: 100%; height: 100%; object-fit: cover; transform-origin: 54% 42%; }
+#painting { z-index: 3; transition: opacity 2.4s ease; }
+#painting img { transition: transform 5s cubic-bezier(.5,0,.2,1), filter 3s ease; filter: sepia(.15); }
+#hero { z-index: 2; opacity: 0; transition: opacity 2.6s ease; }
+#grain-veil { z-index: 4; opacity: .0; background: radial-gradient(ellipse at center, transparent 55%, rgba(30,18,6,.55)); }
+
+#intro { position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; text-align: center; background: linear-gradient(180deg, rgba(20,14,6,.15), rgba(20,14,6,.78));
+  transition: opacity 1.4s ease; }
+#intro h1 { font-family: Kai, "Songti SC", serif; font-weight: 400; font-size: 64px; letter-spacing: .2em; margin: 18px 0 6px;
+  text-shadow: 0 2px 18px rgba(0,0,0,.6); }
+#intro .sub { font-style: italic; opacity: .8; margin: 0 0 22px; letter-spacing: .04em; }
+#intro .lede { line-height: 1.7; opacity: .92; margin: 0 0 30px; }
+.seal { width: 64px; height: 64px; border: 3px solid #b8322a; color: #b8322a; font-family: Kai, serif; font-size: 26px;
+  display: flex; align-items: center; justify-content: center; border-radius: 6px; background: rgba(184,50,42,.08);
+  writing-mode: vertical-rl; letter-spacing: .1em; }
+#enter { font: inherit; font-size: 18px; letter-spacing: .12em; color: #2a1c0c; background: #e9d6a8; border: 0;
+  padding: 14px 30px; border-radius: 2px; cursor: pointer; box-shadow: 0 6px 30px rgba(0,0,0,.45); opacity: .4; }
+#enter.ready { opacity: 1; }
+#load { font-size: 13px; opacity: .7; margin-top: 14px; }
+
+#hud { position: fixed; inset: 0; z-index: 6; pointer-events: none; transition: opacity .6s; }
+.hidden { opacity: 0; }
+#reticle { position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -3px; border-radius: 50%;
+  background: rgba(240,225,190,.55); }
+#help { position: absolute; left: 0; right: 0; bottom: 74px; text-align: center; font-size: 12.5px; opacity: .65;
+  text-shadow: 0 1px 4px #000; letter-spacing: .02em; }
+#look-name { position: absolute; top: 22px; left: 0; right: 0; text-align: center; font-family: Kai, serif;
+  font-size: 22px; letter-spacing: .3em; text-shadow: 0 1px 8px #000; transition: opacity 1s; }
+#scroll { position: absolute; left: 6%; right: 6%; bottom: 18px; height: 38px; border: 1px solid rgba(233,214,168,.35);
+  box-shadow: 0 4px 20px rgba(0,0,0,.5); overflow: hidden; opacity: .85; }
+#scroll img { width: 100%; height: 100%; object-fit: fill; filter: sepia(.2) brightness(.9); }
+#here { position: absolute; top: -2px; bottom: -2px; width: 3px; background: #b8322a; box-shadow: 0 0 10px #ff6a4d; }
+#labels { position: absolute; inset: 0; }
+.label { position: absolute; transform: translate(-50%, -100%); text-align: center; transition: opacity .5s;
+  text-shadow: 0 1px 6px #000, 0 0 2px #000; white-space: nowrap; }
+.label .zh { font-family: Kai, serif; font-size: 24px; letter-spacing: .15em; }
+.label .en { font-size: 12px; font-style: italic; opacity: .85; }
+.label .note { font-size: 12px; opacity: .8; max-width: 260px; white-space: normal; margin-top: 2px; }
+.label::after { content: ""; display: block; width: 1px; height: 26px; margin: 4px auto 0; background: rgba(240,225,190,.6); }
+#click { position: fixed; left: 50%; top: 58%; transform: translateX(-50%); z-index: 7; font-size: 14px; letter-spacing: .1em;
+  background: rgba(20,14,6,.6); padding: 8px 16px; border-radius: 2px; pointer-events: none; transition: opacity .4s; }
+
+/* film mode (tools/film.mjs): every frame is set by the recorder, so nothing may animate on its own */
+body.film *, body.film *::after { transition: none !important; }
+#film-cap { position: fixed; left: 6%; bottom: 84px; z-index: 8; pointer-events: none; text-shadow: 0 1px 10px #000, 0 0 3px #000; }
+#film-cap .zh { font-family: Kai, serif; font-size: 34px; letter-spacing: .18em; }
+#film-cap .en { font-size: 19px; font-style: italic; opacity: .9; margin-top: 4px; letter-spacing: .02em; }
+body.film #look-name { font-size: 30px; top: 30px; }
+body.film .label .zh { font-size: 32px; }
+body.film .label .en, body.film .label .note { font-size: 16px; }
+body.film .label .note { max-width: 340px; }
