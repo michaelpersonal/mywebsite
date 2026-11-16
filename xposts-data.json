@@ -12,6 +12,10 @@
     "bookmarks": 1129,
     "date": "2026-10-28",
     "url": "https://x.com/Michaelzsguo/status/2115557117398594015",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "I was told that Apple's new CEO is a hardware guy.\nhttps://t.co/OXjQxor00D https://t.co/DAdR0imtML",
     "topics": [
       "Technology",
@@ -24,10 +28,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -43,6 +43,10 @@
     "bookmarks": 224,
     "date": "2026-10-28",
     "url": "https://x.com/Michaelzsguo/status/2115552394129838259",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "苹果最新的 MacBook Pro，终于用上了触摸屏。乔布斯怕是要在坟墓里翻个身了。\n\n2010 https://t.co/kEZE62v5eg https://t.co/y35jkRARKr",
     "topics": [
       "Technology"
@@ -54,10 +58,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -120,6 +120,34 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2120916788393156917",
+    "title": "黄仁勋困境回望：父母曾见证其获国家科学奖章",
+    "summary": "回头再看这张照片，不由得令人泪目. 今天，可能是 Jensen 最难熬的一天",
+    "tags": [],
+    "impressions": 555746,
+    "likes": 5311,
+    "retweets": 364,
+    "bookmarks": 654,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120916788393156917",
+    "text": "回头再看这张照片，不由得令人泪目。\n\n今天，可能是 Jensen 最难熬的一天。\n\n不由得想起，就在几个星期前，他年迈的父母还亲临现场，见证儿子获颁美国国家科学奖章，这是美国科学界的最高荣誉之一。 https://t.co/95BMMwyuW9 https://t.co/hSbkcA6iep",
+    "topics": [
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -333,19 +361,25 @@
     }
   },
   {
-    "id": "2112653835638387124",
-    "title": "Reddit 网友用自己简历投自家岗位，6 分钟被自动拒绝",
-    "summary": "一位 Reddit 网友说，自己带着一个 9 人团队，从 4 月起就急着招人. HR 每周都说：市场上没什么合适的人，简历都过不了筛选",
-    "tags": [],
-    "impressions": 248387,
-    "likes": 924,
-    "retweets": 68,
-    "bookmarks": 234,
-    "date": "2026-10-20",
-    "url": "https://x.com/Michaelzsguo/status/2112653835638387124",
-    "text": "这也太滑稽悲催了。。。\n\n一位 Reddit 网友说，自己带着一个 9 人团队，从 4 月起就急着招人。HR 每周都说：市场上没什么合适的人，简历都过不了筛选。\n\n他干脆换个名字和邮箱，拿自己的简历投了自己团队的岗位。岗位描述都是他写的。\n\n6 分钟，自动拒绝。 https://t.co/G8S77cpdF6",
+    "id": "2121003462494241163",
+    "title": "Will Depue 从模型权重反推训练所用 GPU 与随机种子",
+    "summary": "中国的 DeepSeek、Kimi、MiniMax、蚂蚁等多家公司的模型，居然都被测出使用过被禁售的 NVIDIA 最先进的 Blackwell GPU. Will Depue 从公开的模型权重中，反推出了模型初始化时使用的 GPU，甚至连随机种子都找出来了",
+    "tags": [
+      "DeepSeek",
+      "Kimi",
+      "Model Research",
+      "Hardware"
+    ],
+    "impressions": 270154,
+    "likes": 974,
+    "retweets": 153,
+    "bookmarks": 414,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2121003462494241163",
+    "text": "Wow，这都能测出来！！\n\n中国的 DeepSeek、Kimi、MiniMax、蚂蚁等多家公司的模型，居然都被测出使用过被禁售的 NVIDIA 最先进的 Blackwell GPU！！\n\nWill Depue 从公开的模型权重中，反推出了模型初始化时使用的 GPU，甚至连随机种子都找出来了。 https://t.co/turmnxlDyy https://t.co/RUpr0PGkdP",
     "topics": [
-      "Business & Finance"
+      "AI",
+      "Technology"
     ],
     "languages": [
       "Chinese"
@@ -358,6 +392,34 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
+    }
+  },
+  {
+    "id": "2112653835638387124",
+    "title": "Reddit 网友用自己简历投自家岗位，6 分钟被自动拒绝",
+    "summary": "一位 Reddit 网友说，自己带着一个 9 人团队，从 4 月起就急着招人. HR 每周都说：市场上没什么合适的人，简历都过不了筛选",
+    "tags": [],
+    "impressions": 248387,
+    "likes": 924,
+    "retweets": 68,
+    "bookmarks": 234,
+    "date": "2026-10-20",
+    "url": "https://x.com/Michaelzsguo/status/2112653835638387124",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
+    "text": "这也太滑稽悲催了。。。\n\n一位 Reddit 网友说，自己带着一个 9 人团队，从 4 月起就急着招人。HR 每周都说：市场上没什么合适的人，简历都过不了筛选。\n\n他干脆换个名字和邮箱，拿自己的简历投了自己团队的岗位。岗位描述都是他写的。\n\n6 分钟，自动拒绝。 https://t.co/G8S77cpdF6",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
     }
   },
   {
@@ -389,6 +451,63 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2119549659081302288",
+    "title": "Jensen Huang Said to Put Family First in Hard Times",
+    "summary": "A man puts his family first, even in difficult times like these. #jensenhuang",
+    "tags": [],
+    "impressions": 236987,
+    "likes": 115,
+    "retweets": 2,
+    "bookmarks": 104,
+    "date": "2026-11-08",
+    "url": "https://x.com/Michaelzsguo/status/2119549659081302288",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
+    "text": "A man puts his family first, even in difficult times like these. #jensenhuang https://t.co/gtGRMbjmSS https://t.co/LwkVB0Vka4",
+    "topics": [
+      "People & Stories"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    }
+  },
+  {
+    "id": "2120675075619754058",
+    "title": "Scale AI 早期 Lucy Guo 密谋换 CEO 反被赶走",
+    "summary": "2017年，Scale AI联合创始人Lucy Guo和同事私下密谋，打算找董事会（Accel的Dan Levine）换掉CEO Alexandr Wang，甚至主动提出卖掉自己的股份. 结果董事会几乎一边倒站队CEO，Lucy反被赶走",
+    "tags": [],
+    "impressions": 229800,
+    "likes": 783,
+    "retweets": 36,
+    "bookmarks": 517,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120675075619754058",
+    "text": "商战如同宫斗。\n\n2017年，Scale AI联合创始人Lucy Guo和同事私下密谋，打算找董事会（Accel的Dan Levine）换掉CEO Alexandr Wang，甚至主动提出卖掉自己的股份。结果董事会几乎一边倒站队CEO，Lucy反被赶走。\n\n几年后Scale估值飙到数百亿，Alex成了Meta首席AI官，Lucy靠着留下的股权才成了亿万富翁。 https://t.co/4vNgwjEz4x https://t.co/neKs9qUD9I",
+    "topics": [
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -728,6 +847,35 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2120844262296125629",
+    "title": "Travis Kalanick 的“反政变指南”被联系到黄仁勋处境",
+    "summary": "谁和Jensen熟， 帮忙赶快把这个帖子转给他. Uber 联合创始人、前 CEO Travis Kalanick 写了份“反政变指南”，放在眼下黄仁勋的处境里看，很像是在给老黄支招",
+    "tags": [],
+    "impressions": 160714,
+    "likes": 1022,
+    "retweets": 135,
+    "bookmarks": 825,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120844262296125629",
+    "text": "谁和Jensen熟， 帮忙赶快把这个帖子转给他。\n\nUber 联合创始人、前 CEO Travis Kalanick 写了份“反政变指南”，放在眼下黄仁勋的处境里看，很像是在给老黄支招。\n\n2017 年，Uber 深陷职场性骚扰、管理文化等一连串丑闻，Kalanick 最终在五家主要投资方逼宫下辞去 CEO。\n\n他这次给出的 12 https://t.co/Ok4DN7lNFA https://t.co/Cn44kAtoi8",
+    "topics": [
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -1421,6 +1569,38 @@
     }
   },
   {
+    "id": "2120276564185071894",
+    "title": "Anthropic 工程师用 Fable 5.2 做 FPS 游戏的简单提示词",
+    "summary": "Anthropic 工程师 Felix Rieseberg 用 Fable 5. 2 做了一款第一人称射击游戏，演示帖已经有 250 万次浏览",
+    "tags": [
+      "AI Tools",
+      "Claude"
+    ],
+    "impressions": 89820,
+    "likes": 187,
+    "retweets": 19,
+    "bookmarks": 215,
+    "date": "2026-11-10",
+    "url": "https://x.com/Michaelzsguo/status/2120276564185071894",
+    "text": "这太疯狂了。Anthropic 工程师 Felix Rieseberg 用 Fable 5.2 做了一款第一人称射击游戏，演示帖已经有 250 万次浏览。他公开的提示词居然就这么简单：\n\n“对了，你也给我做个 FPS 游戏吧。细节要特别丰富，画面看起来得能跟 3A https://t.co/n3sqjoS9md https://t.co/uxTHR6La5T",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2096802390271807930",
     "title": "Hugging Face 上 Sydney Sweeney 的 MiniMax LoRA 模型",
     "summary": "一个名叫 Playtime-AI 的用户，给 MiniMax H3 训练了一个 好莱坞性感女星Sydney Sweeney 的专属 LoRA，现在已经可以直接从抱抱脸Huggingface 下载. 文件只有 155 MB，页面还附带了一段真人感十足的视频 Demo",
@@ -1649,6 +1829,10 @@
     "bookmarks": 159,
     "date": "2026-10-24",
     "url": "https://x.com/Michaelzsguo/status/2114022983387791600",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "天呐，Kimi 这是怎么了？更多关于 Kimi K3.1 的内幕被挖出来了！原来 K3.1 展示的 3D 生成功能，背后可能用的是 Tripo 的 3D 生成模型。\n\nReddit 上一位做 3D 游戏的开发者，看了 Kimi K3.1 Pro 的建模演示后，专门购买订阅进行测试，却发现实际效果与发布时展示的相差甚远，于是决定继续深挖。 https://t.co/Zgrq3EUgJj",
     "topics": [
       "AI"
@@ -1660,10 +1844,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -1679,6 +1859,10 @@
     "bookmarks": 47,
     "date": "2026-10-19",
     "url": "https://x.com/Michaelzsguo/status/2112288931316379652",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "我靠！西厢记都不能这么演吧！ X 竟然把一场 AI 模型发布会，硬生生变成了大型相亲现场，还真撮合成了一对！\n\n事情是这样的：\n\n10 月 12 日，Muse 发布最新模型 Muse Wonder。发布会视频进行到 0 分 30 秒时，一位秀气的亚裔女孩 Michelle Ko 出场做 Demo。\n\n没想到，正在 X 上看直播的亚裔男孩 Andre https://t.co/HFG7HMnB77",
     "topics": [
       "AI",
@@ -1691,10 +1875,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2059,6 +2239,10 @@
     "bookmarks": 2,
     "date": "2026-10-28",
     "url": "https://x.com/Michaelzsguo/status/2115575108672590066",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这一块内存条， 值我三个MBP了。 https://t.co/Ca9gGpCzO5 https://t.co/2IUKItsChE",
     "topics": [
       "Technology"
@@ -2070,10 +2254,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2247,6 +2427,10 @@
     "bookmarks": 277,
     "date": "2026-10-27",
     "url": "https://x.com/Michaelzsguo/status/2114900206273618354",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "谁能想到，美国制造电路板，交货速度竟然把深圳甩在了后面，而且快了一倍多！\n\nCircuitHub 刚公布了 The Grid，一套在马萨诸塞州运行的全自动电路板生产系统。从印锡膏、贴元件，到焊接、检测，全由机器人完成。\n\n同样是 5 块四层电机控制板，送到美国地址。美国 CircuitHub：630 美元，4 https://t.co/sKlavuhK4p",
     "topics": [
       "Technology",
@@ -2259,10 +2443,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2278,6 +2458,10 @@
     "bookmarks": 212,
     "date": "2026-10-22",
     "url": "https://x.com/Michaelzsguo/status/2113076656198083024",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "如果说今天是互联网安全史上最糟糕的一天，恐怕都找不出第二天来跟它争这个头衔。\n\n这个帖子总结的太到位了， 我按照原文风格一个段落都不断的给转译一下。 https://t.co/WcwHYZ5nAo https://t.co/6Ktj38FeH5",
     "topics": [
       "Technology",
@@ -2290,10 +2474,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2579,19 +2759,25 @@
     }
   },
   {
-    "id": "2112495840916820013",
-    "title": "Netflix 裁员千人，主导裁员的高管当天也被裁",
-    "summary": "Netflix 上演了一场职场版《权力的游戏》：上午裁掉 1,000 人，下午连主导裁员的高管自己也被裁了. 据《华尔街日报》报道，上周三，Netflix 宣布裁员约 1,000 人，占员工总数的 6%",
-    "tags": [],
-    "impressions": 52016,
-    "likes": 9,
-    "retweets": 3,
-    "bookmarks": 11,
-    "date": "2026-10-20",
-    "url": "https://x.com/Michaelzsguo/status/2112495840916820013",
-    "text": "Netflix 上演了一场职场版《权力的游戏》：上午裁掉 1,000 人，下午连主导裁员的高管自己也被裁了。\n\n据《华尔街日报》报道，上周三，Netflix 宣布裁员约 1,000 人，占员工总数的 6%。当天下午两点，被裁员工就失去了工作邮箱权限。\n\n更戏剧性的是，参与推动这轮裁员的首席内容官 Bela https://t.co/ngq2lq6YSY",
+    "id": "2121414863108845618",
+    "title": "张一鸣与 Sergey Brin 卸任后重投 AI 的相似之处",
+    "summary": "张一鸣和 Google 联合创始人 Sergey Brin 越来越像了：两人都已卸下日常管理职务，却又把大量时间重新投入 AI， 目标是在2030年追平OpenAI和Anthropic. 2021 年，张一鸣将 CEO 一职交给梁汝波，此后很少公开露面",
+    "tags": [
+      "OpenAI",
+      "Claude",
+      "Google"
+    ],
+    "impressions": 52732,
+    "likes": 55,
+    "retweets": 10,
+    "bookmarks": 39,
+    "date": "2026-11-14",
+    "url": "https://x.com/Michaelzsguo/status/2121414863108845618",
+    "text": "张一鸣和 Google 联合创始人 Sergey Brin 越来越像了：两人都已卸下日常管理职务，却又把大量时间重新投入 AI， 目标是在2030年追平OpenAI和Anthropic。\n\n2021 年，张一鸣将 CEO 一职交给梁汝波，此后很少公开露面。但在 AI 领域，他一直参与得很深。\n\n2024 https://t.co/OSMtdEjWGY https://t.co/4tiKXLEJMB",
     "topics": [
-      "Business & Finance"
+      "AI",
+      "Business & Finance",
+      "People & Stories"
     ],
     "languages": [
       "Chinese"
@@ -2604,6 +2790,34 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
+    }
+  },
+  {
+    "id": "2112495840916820013",
+    "title": "Netflix 裁员千人，主导裁员的高管当天也被裁",
+    "summary": "Netflix 上演了一场职场版《权力的游戏》：上午裁掉 1,000 人，下午连主导裁员的高管自己也被裁了. 据《华尔街日报》报道，上周三，Netflix 宣布裁员约 1,000 人，占员工总数的 6%",
+    "tags": [],
+    "impressions": 52016,
+    "likes": 9,
+    "retweets": 3,
+    "bookmarks": 11,
+    "date": "2026-10-20",
+    "url": "https://x.com/Michaelzsguo/status/2112495840916820013",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
+    "text": "Netflix 上演了一场职场版《权力的游戏》：上午裁掉 1,000 人，下午连主导裁员的高管自己也被裁了。\n\n据《华尔街日报》报道，上周三，Netflix 宣布裁员约 1,000 人，占员工总数的 6%。当天下午两点，被裁员工就失去了工作邮箱权限。\n\n更戏剧性的是，参与推动这轮裁员的首席内容官 Bela https://t.co/ngq2lq6YSY",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
     }
   },
   {
@@ -2649,6 +2863,10 @@
     "bookmarks": 63,
     "date": "2026-10-20",
     "url": "https://x.com/Michaelzsguo/status/2112506751455047685",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "职场真不是那么好混的，尤其是高处不胜寒。\n\n接着前面 Netflix 的人事震荡，又读了 Variety 对 Dan Lin 离职的后续报道。读完不禁感慨，职场本身就是一部大片，高管这份工作，比表面上看起来难多了。\n\nLin 接手 Netflix 电影业务时，任务很明确：收紧预算，减少数量，提高电影质量。 https://t.co/ayExs5etMb https://t.co/wOogufJadg",
     "topics": [
       "Business & Finance",
@@ -2661,10 +2879,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2760,6 +2974,39 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2121404599223439414",
+    "title": "吴永辉、周畅、曾妍三人经历映照字节 AI 团队能力",
+    "summary": "可以从三个人的经历，来理解字节 AI 这几年的变化：吴永辉、周畅、曾妍. 一个在 Google 做了 17 年研究与工程，一个经历了阿里大模型从 M6 到通义千问的发展，一个从字节校招生一路成长为 Seedance 核心研发负责人",
+    "tags": [
+      "Google",
+      "Qwen"
+    ],
+    "impressions": 48716,
+    "likes": 36,
+    "retweets": 1,
+    "bookmarks": 34,
+    "date": "2026-11-14",
+    "url": "https://x.com/Michaelzsguo/status/2121404599223439414",
+    "text": "可以从三个人的经历，来理解字节 AI 这几年的变化：吴永辉、周畅、曾妍。\n\n一个在 Google 做了 17 年研究与工程，一个经历了阿里大模型从 M6 到通义千问的发展，一个从字节校招生一路成长为 Seedance 核心研发负责人。\n\n他们的经历，恰好对应了一个顶级 AI 团队需要的三种能力。 https://t.co/dycmXMUzkt",
+    "topics": [
+      "AI",
+      "People & Stories",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -3118,6 +3365,10 @@
     "bookmarks": 90,
     "date": "2026-10-22",
     "url": "https://x.com/Michaelzsguo/status/2113377352759771145",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这样的超级大脑，你怎么和人家卷。\nScott Wu 自小就是神童，八年级就拿下了 MATHCOUNTS 全美冠军，决赛就是一对一快速抢答的 Countdown Round。\n如今当了 Cognition CEO，一边喝酒，一边随手露一手。别人随口报个 6843，他拿九张扑克牌，加减乘除，当场凑出来。\n都说当年 HRT https://t.co/CsOIzRKEM2",
     "topics": [
       "People & Stories",
@@ -3130,10 +3381,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -3640,6 +3887,10 @@
     "bookmarks": 69,
     "date": "2026-10-24",
     "url": "https://x.com/Michaelzsguo/status/2114031121138622805",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "DHH 从中国回来，洋洋洒洒写了一篇游记，很生动。\n\n这位 Ruby on Rails 和Omarchy的创造者，过去经常来中国赛车，上一次是 2019 年。七年后再来，走了深圳、杭州和北京，他的感受是：仿佛隔了四十年。 https://t.co/pNvKrgsWV4 https://t.co/W241vHve1D",
     "topics": [
       "People & Stories",
@@ -3652,10 +3903,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -4674,6 +4921,42 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2121710701454438469",
+    "title": "中国开发者开源 ARTEX 渗透测试框架引 FBI 安全通报",
+    "summary": "一个中国开发者开源的软件，让 FBI 专门发了一份安全通报. 它叫 ARTEX，是一套 AI 自主渗透测试框架",
+    "tags": [
+      "AI Agents",
+      "Security",
+      "Claude",
+      "OpenAI",
+      "DeepSeek"
+    ],
+    "impressions": 29303,
+    "likes": 187,
+    "retweets": 27,
+    "bookmarks": 208,
+    "date": "2026-11-14",
+    "url": "https://x.com/Michaelzsguo/status/2121710701454438469",
+    "text": "如临大敌！一个中国开发者开源的软件，让 FBI 专门发了一份安全通报。\n\n它叫 ARTEX，是一套 AI 自主渗透测试框架。接入 Claude、GPT、DeepSeek 等模型后，多个 Agent 可以自己规划任务、调用安全工具、分析结果，继续寻找下一步突破口。FBI 11 月 13 https://t.co/vhp4YBWtJx https://t.co/4jNjqQoy70",
+    "topics": [
+      "AI",
+      "Technology",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -5946,6 +6229,35 @@
     }
   },
   {
+    "id": "2121407599010623923",
+    "title": "Altimeter 与 Atreides 联名致信 NVIDIA 董事会力挺黄仁勋",
+    "summary": "硅谷资本大佬也站出来力挺 Jensen 了. Altimeter 的 Brad Gerstner 和 Atreides 的 Gavin Baker 联名致信 NVIDIA 董事会",
+    "tags": [],
+    "impressions": 20683,
+    "likes": 244,
+    "retweets": 32,
+    "bookmarks": 38,
+    "date": "2026-11-14",
+    "url": "https://x.com/Michaelzsguo/status/2121407599010623923",
+    "text": "硅谷资本大佬也站出来力挺 Jensen 了。\n\nAltimeter 的 Brad Gerstner 和 Atreides 的 Gavin Baker 联名致信 NVIDIA 董事会。话说得委婉，但诉求很直接：要求董事会慎重处理，保留所有选项，包括让 Jensen 回归，避免做出不可逆转的决定。\n\n这封信的矛头，直指将 Jensen 赶下台的董事会。 Altimeter https://t.co/8BRSZVPqDs",
+    "topics": [
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2088109025875444161",
     "title": "Implementing Grok Bot with Deepseek Harness in 30 Minutes",
     "summary": "Implement Grok Bot (@bot ) with Deepseek Harness in 30 mins:",
@@ -6218,6 +6530,10 @@
     "bookmarks": 31,
     "date": "2026-10-19",
     "url": "https://x.com/Michaelzsguo/status/2112329528676872651",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "随着 Anthropic 上市临近，早期投资人的故事也开始浮出水面。\n\nBloomberg 今天报道，前 Google CEO 埃里克·施密特（Eric Schmidt）是 Anthropic 最早的天使投资人之一。他在 2021 年的 A 轮投入了数千万美元，如今持股约 1%。如果按 2 万亿美元的上市估值计算，这笔股份的账面价值就是 200 https://t.co/R9ITfc9vM5",
     "topics": [
       "AI",
@@ -6230,10 +6546,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -6945,6 +7257,10 @@
     "bookmarks": 15,
     "date": "2026-10-23",
     "url": "https://x.com/Michaelzsguo/status/2113781557689565268",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "今天给我的Homelab做的安全项目太有价值了，对比一下就知道（见图）。\n\n今天我给 Agent 一个简单的 prompt：“这是我的 homelab，帮我设计并实现一套能防御、监控、检测分析、响应恢复的安全系统。”\n\n它把整个项目分成 5 个阶段，一步步落地。我只负责拍板、点几个系统弹窗，剩下的它全包了。 https://t.co/AZmMdIXE2u https://t.co/yhiS5QvJGE",
     "topics": [
       "AI",
@@ -6957,10 +7273,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7070,6 +7382,10 @@
     "bookmarks": 261,
     "date": "2026-10-25",
     "url": "https://x.com/Michaelzsguo/status/2114446134097985831",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "如果你用 Tailscale，第一件事就是把 Tailnet Lock 打开。\n\n现在互联网上漏洞百出，Tailscale 私域网因此成了一个很好的隔离环境。但也正因为如此，我们更要保护好自己的 Tailnet。\n\n我最近做的 Home Security 安全系统，安检报告列出的第一条建议就是启用 Tailnet https://t.co/QzOiYf6ZHL",
     "topics": [
       "Technology"
@@ -7081,10 +7397,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7519,6 +7831,34 @@
     }
   },
   {
+    "id": "2121050290707456012",
+    "title": "特朗普首次谈黄仁勋辞职：提及“那个女人不是间谍”",
+    "summary": "黄仁勋辞职后，特朗普总统首次谈及此事：“如果那个女人不是间谍，情况或许就不一样了",
+    "tags": [],
+    "impressions": 15200,
+    "likes": 18,
+    "retweets": 7,
+    "bookmarks": 6,
+    "date": "2026-11-13",
+    "url": "https://x.com/Michaelzsguo/status/2121050290707456012",
+    "text": "黄仁勋辞职后，特朗普总统首次谈及此事：“如果那个女人不是间谍，情况或许就不一样了。” https://t.co/GcVGduL9MZ https://t.co/e6juMymiwG",
+    "topics": [
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2014102708668555470",
     "title": "Do sprints still matter when coding is no longer the bottleneck?",
     "summary": "Questioning if sprint agile development is still needed when coding is no longer the bottleneck and agents deliver progress in hours.",
@@ -7626,6 +7966,10 @@
     "bookmarks": 51,
     "date": "2026-10-25",
     "url": "https://x.com/Michaelzsguo/status/2114155716453810183",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "有人翻出了 Anthropic CEO Dario Amodei 年轻时的一段视频：当时他才20岁，是 Caltech 的大二学生，站在市议会发言，反对伊拉克战争。\n\n他带来了一份近600人联署的请愿书，呼吁通过联合国和平解决争端，而不是单方面开战。\n\n看来，他很早就站在了“正义”的一边。 https://t.co/tmiyDFCPyX https://t.co/goEGonbmnT",
     "topics": [
       "AI",
@@ -7639,10 +7983,34 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
+    }
+  },
+  {
+    "id": "2119548208649257177",
+    "title": "Nvidia董事会向Jensen投信任票",
+    "summary": "Nvidia董事会对Jensen 投了信任票",
+    "tags": [],
+    "impressions": 14449,
+    "likes": 19,
+    "retweets": 0,
+    "bookmarks": 6,
+    "date": "2026-11-08",
+    "url": "https://x.com/Michaelzsguo/status/2119548208649257177",
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
+    },
+    "text": "Nvidia董事会对Jensen 投了信任票。 https://t.co/OiNE3O3RUd",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
     }
   },
   {
@@ -7801,6 +8169,34 @@
     }
   },
   {
+    "id": "2120676812866945128",
+    "title": "Polymarket 押注英伟达下一任 CEO 人选与三人背景",
+    "summary": "Polymarket 已经有人在押注：谁会成为英伟达下一任 CEO？ Ian Buck 32%，Colette Kress 21%，Rene Haas 11%. 这三个人的背景差别挺大",
+    "tags": [],
+    "impressions": 13810,
+    "likes": 6,
+    "retweets": 3,
+    "bookmarks": 8,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120676812866945128",
+    "text": "Polymarket 已经有人在押注：谁会成为英伟达下一任 CEO？\n\nIan Buck 32%，Colette Kress 21%，Rene Haas 11%。这三个人的背景差别挺大。\n\nIan Buck 是技术出身。斯坦福计算机博士，2004 年加入英伟达，是推动 CUDA 诞生的关键人物，现在负责超大规模计算与高性能计算业务。他早年的研究，就是让 GPU https://t.co/nz3z9bazdD https://t.co/rxpFNthk17",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2048495521225195947",
     "title": "Weekend AI bake-off: Opus 4.6, Gemma 4, Qwen 3.6 on A100",
     "summary": "A summary of this weekend’s AI bake-off: Opus 4. 6, Gemma 4 26B, and Qwen 3",
@@ -7898,6 +8294,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2121933804025594189",
+    "title": "黄仁勋事件或波及字节跳动海外 AI 算力布局",
+    "summary": "黄仁勋事件的冲击波，可能正砸向字节跳动数十亿美元的海外 AI 算力布局. 《华尔街日报》这篇报道揭示了一条路径：把英伟达的高端 GPU 部署在马来西亚的数据中心，再把算力租给中国客户",
+    "tags": [
+      "Hardware"
+    ],
+    "impressions": 13619,
+    "likes": 37,
+    "retweets": 7,
+    "bookmarks": 19,
+    "date": "2026-11-15",
+    "url": "https://x.com/Michaelzsguo/status/2121933804025594189",
+    "text": "黄仁勋事件的冲击波，可能正砸向字节跳动数十亿美元的海外 AI 算力布局。\n\n《华尔街日报》这篇报道揭示了一条路径：把英伟达的高端 GPU 部署在马来西亚的数据中心，再把算力租给中国客户。芯片留在海外，中国的工程师则可以远程使用。 https://t.co/AwDCg34xqt https://t.co/FHMbPpdPv4",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -8075,9 +8503,37 @@
     "bookmarks": 43,
     "date": "2026-10-26",
     "url": "https://x.com/Michaelzsguo/status/2114831680489869597",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "OpenAI 千防万防，没想到保护得最严密的模型思维链，竟然被自己的上下文压缩功能泄露了。\n\n最近 OpenAI 和 Anthropic 都在加强反蒸馏，重点保护模型的原始思维链。相比最终答案，推理过程中的试错和自我纠正，才是训练另一个模型更有价值的材料。\n\n但 Xint https://t.co/73WPQEzlEv https://t.co/sdfAcxJ3br",
     "topics": [
       "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    }
+  },
+  {
+    "id": "2121363727970685170",
+    "title": "传记作者 Stephen Witt 在纽时撰文负面描述黄仁勋",
+    "summary": "黄仁勋的传记作者、《The Thinking Machine》的作者 Stephen Witt，最近在《纽约时报》发了一篇文章，写他眼中的 Jensen，措辞相当负面. 在 Witt 笔下，Jensen 傲慢、自恋、脾气暴躁，几乎听不进不同意见",
+    "tags": [],
+    "impressions": 13364,
+    "likes": 41,
+    "retweets": 7,
+    "bookmarks": 14,
+    "date": "2026-11-13",
+    "url": "https://x.com/Michaelzsguo/status/2121363727970685170",
+    "text": "黄仁勋的传记作者、《The Thinking Machine》的作者 Stephen Witt，最近在《纽约时报》发了一篇文章，写他眼中的 Jensen，措辞相当负面。\n\n在 Witt 笔下，Jensen 傲慢、自恋、脾气暴躁，几乎听不进不同意见。哪怕是为一件小事起了争执，也可能换来一个多小时的训斥，高管们都很怕他。Witt https://t.co/Czxvsbc38r https://t.co/3icZCzM52h",
+    "topics": [
+      "People & Stories"
     ],
     "languages": [
       "Chinese"
@@ -8694,6 +9150,10 @@
     "bookmarks": 39,
     "date": "2026-10-26",
     "url": "https://x.com/Michaelzsguo/status/2114835188115255742",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "完全同意东锡博士的推荐！前两个我在之前的帖子里也提到过。 https://t.co/Pi1io4wl2p",
     "topics": [],
     "languages": [
@@ -8703,10 +9163,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -8832,6 +9288,35 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2120727449818546436",
+    "title": "张忠谋曾邀黄仁勋任台积电 CEO 遭婉拒",
+    "summary": "担心黄仁勋会失业的人可以安心了. 多年前，台积电创办人张忠谋就曾力邀他出任 CEO，但黄仁勋一心扑在 NVIDIA 身上，婉拒了这份邀请",
+    "tags": [],
+    "impressions": 11321,
+    "likes": 13,
+    "retweets": 4,
+    "bookmarks": 9,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120727449818546436",
+    "text": "担心黄仁勋会失业的人可以安心了。多年前，台积电创办人张忠谋就曾力邀他出任 CEO，但黄仁勋一心扑在 NVIDIA 身上，婉拒了这份邀请。\n\n加州基本不允许竞业限制，估计不少科技巨头都会虚位以待。以黄仁勋的吸金能力，真要离开 NVIDIA，$NVDA 恐怕就够呛了。 https://t.co/FftWzteATy https://t.co/vOvQ8AwO0k",
+    "topics": [
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -8986,6 +9471,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2121245912743673880",
+    "title": "用《清明上河图》试用 World Labs 的 Atlas 3D 生成 API",
+    "summary": "World Labs 昨天发布了 Atlas，第一时间拿《清明上河图》试了一下. Atlas 是 World Labs 新出的 3D 世界生成 API",
+    "tags": [
+      "Model Research"
+    ],
+    "impressions": 10782,
+    "likes": 39,
+    "retweets": 5,
+    "bookmarks": 43,
+    "date": "2026-11-13",
+    "url": "https://x.com/Michaelzsguo/status/2121245912743673880",
+    "text": "World Labs 昨天发布了 Atlas，第一时间拿《清明上河图》试了一下。\n\nAtlas 是 World Labs 新出的 3D 世界生成 API。给它一张图和一条相机路线，它会沿路线生成新的视角（每张都带深度），再把这些视角重建成可以走进去的 3D 高斯泼溅（Gaussian Splatting）场景。 https://t.co/Gbed5QhhHw https://t.co/edmelMJGfT",
+    "topics": [
+      "AI",
+      "Technology",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -9735,6 +10252,35 @@
     }
   },
   {
+    "id": "2121454161464086927",
+    "title": "纽约时报称披露爆料 Jensen 的真正目的",
+    "summary": "纽约时报终于按耐不住，道出他们爆料Jensen的真正目的",
+    "tags": [],
+    "impressions": 9359,
+    "likes": 18,
+    "retweets": 4,
+    "bookmarks": 12,
+    "date": "2026-11-14",
+    "url": "https://x.com/Michaelzsguo/status/2121454161464086927",
+    "text": "纽约时报终于按耐不住，道出他们爆料Jensen的真正目的。 https://t.co/I5zXmfh760",
+    "topics": [
+      "People & Stories",
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2087223216867508545",
     "title": "Researchers Find Replayable Encrypted Reasoning Blobs in Shared Sessions",
     "summary": "This is nuts. If you’ve ever published a Claude Code or ChatGPT session publicly, you may have exposed personal information without realizing it",
@@ -10121,6 +10667,34 @@
     }
   },
   {
+    "id": "2121972837053317600",
+    "title": "Personal Anecdotes About Jensen Huang's Character",
+    "summary": "The way people remember how you treated them says more about your character than any headline ever could. One after another, people who have known Jensen Huang personally are coming forward with wa...",
+    "tags": [],
+    "impressions": 8597,
+    "likes": 167,
+    "retweets": 22,
+    "bookmarks": 35,
+    "date": "2026-11-15",
+    "url": "https://x.com/Michaelzsguo/status/2121972837053317600",
+    "text": "The way people remember how you treated them says more about your character than any headline ever could.\n\nOne after another, people who have known Jensen Huang personally are coming forward with warm, heartfelt stories about their experiences with him, including this viral https://t.co/pV30nki6sO",
+    "topics": [
+      "People & Stories"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2114422155882455095",
     "title": "媒体分享（缺少文字说明）",
     "summary": "",
@@ -10131,19 +10705,19 @@
     "bookmarks": 57,
     "date": "2026-10-25",
     "url": "https://x.com/Michaelzsguo/status/2114422155882455095",
-    "text": "https://t.co/HZEW48CF8Z",
-    "topics": [],
-    "languages": [
-      "Other"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
     "title_metadata": {
       "version": "subject-v2",
       "source": "insufficient-context"
+    },
+    "text": "https://t.co/HZEW48CF8Z",
+    "topics": [],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm:website-metadata",
+      "manual": false
     }
   },
   {
@@ -10348,6 +10922,10 @@
     "bookmarks": 29,
     "date": "2026-10-21",
     "url": "https://x.com/Michaelzsguo/status/2112703070744326593",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这两天，一个叫 dsh-purge 的“破甲”工具突然爆火。\n\n所谓“破甲”，就是给 AI Agent 越狱，不只是绕过模型的安全限制，还试图解除 Agent 的权限审批、沙箱隔离和工具调用限制，让 Agent 可以更自由地执行任务。\n\n不过，随着作者失业，dsh-purge 也从开源转为闭源，让不少想尝鲜的朋友遗憾错过。 https://t.co/Kaq0bwiuvF",
     "topics": [
       "AI",
@@ -10360,10 +10938,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -11490,6 +12064,10 @@
     "bookmarks": 7,
     "date": "2026-10-21",
     "url": "https://x.com/Michaelzsguo/status/2112916977110962629",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这简直不可思议。日本首相高市早苗居然亲自在 X 上催程序员升级 PHP！\n\n不是外交危机，不是经济政策，也不是什么国家大事，而是提醒全国的网站管理员：赶紧给 PHP 打补丁！实在来不及修复，就先把网站关了。\n\n我第一眼还以为是垃圾账号。不过，这次漏洞确实严重。\n\nPHP https://t.co/2VwGajzFsn https://t.co/Yycpgje69s",
     "topics": [
       "Technology",
@@ -11502,10 +12080,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -12603,6 +13177,34 @@
     }
   },
   {
+    "id": "2120328472824369387",
+    "title": "Cognition 招入网球选手 Reilly Opelka 任非技术员工",
+    "summary": "Cognition 刚刚招进了身高 2 米 11、世界排名第 267 位的美国职业网球选手 Reilly Opelka. 他的职位是：Member of Non-Technical Staff（非技术员工）",
+    "tags": [],
+    "impressions": 5767,
+    "likes": 20,
+    "retweets": 0,
+    "bookmarks": 6,
+    "date": "2026-11-11",
+    "url": "https://x.com/Michaelzsguo/status/2120328472824369387",
+    "text": "Cognition 刚刚招进了身高 2 米 11、世界排名第 267 位的美国职业网球选手 Reilly Opelka。\n\n他的职位是：Member of Non-Technical Staff（非技术员工）。 https://t.co/nIBeftHFKF https://t.co/qlpyGy113d",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2045207282573541847",
     "title": "打算用 Claude Design 试一试",
     "summary": "让我用 Claude Design 来试试看😂",
@@ -12800,6 +13402,10 @@
     "bookmarks": 2,
     "date": "2026-10-23",
     "url": "https://x.com/Michaelzsguo/status/2113695664798408890",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "This must be very disappointing for Kimi K3.1 https://t.co/U961hoChKh https://t.co/CGTjs1AWuB",
     "topics": [
       "AI"
@@ -12811,10 +13417,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -13166,6 +13768,70 @@
     }
   },
   {
+    "id": "2119135243613372536",
+    "title": "54岁张汉生自学AI制作红果短剧《持械入宋》",
+    "summary": "红果上大火的 AI 短剧《持械入宋》，总策划张汉生今年 54 岁. 去年 3 月，他才开始接触 AI 影视制作",
+    "tags": [
+      "AI Tools"
+    ],
+    "impressions": 5350,
+    "likes": 16,
+    "retweets": 2,
+    "bookmarks": 13,
+    "date": "2026-11-07",
+    "url": "https://x.com/Michaelzsguo/status/2119135243613372536",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
+    "text": "手搓AI， 终成正果！\n\n红果上大火的 AI 短剧《持械入宋》，总策划张汉生今年 54 岁。去年 3 月，他才开始接触 AI 影视制作。\n\n人过半百，重新学一门手艺。他起步的样子，和我们很多每天坐在电脑前学 AI 的人很像：一天花十几个小时，学提示词、试工具、反复生成，从几秒钟的视频开始练。 https://t.co/FvuMih43J3",
+    "topics": [
+      "AI",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    }
+  },
+  {
+    "id": "2121964659452342391",
+    "title": "Lauren Tan 与 Roman Ugarte 谈 7 周做出 Grokbot 及 agent 实践",
+    "summary": "“土豆姐” Lauren Tan 和 Grok 产品经理 Roman Ugarte 来到 YC 的《Lightcone》，分享他们如何用 7 周时间，把 Grokbot 从第一行代码做到上线，以及他们怎样把 AI agent 用进公司的日常工作. 从他们的实践里，可以看到 agent 正在从写代码走向更多业务领域",
+    "tags": [
+      "AI Agents",
+      "Grok",
+      "AI Tools"
+    ],
+    "impressions": 5322,
+    "likes": 54,
+    "retweets": 8,
+    "bookmarks": 58,
+    "date": "2026-11-15",
+    "url": "https://x.com/Michaelzsguo/status/2121964659452342391",
+    "text": "“土豆姐” Lauren Tan 和 Grok 产品经理 Roman Ugarte 来到 YC 的《Lightcone》，分享他们如何用 7 周时间，把 Grokbot 从第一行代码做到上线，以及他们怎样把 AI agent 用进公司的日常工作。\n\n从他们的实践里，可以看到 agent 正在从写代码走向更多业务领域。“软件工厂”（software https://t.co/63XaMjJOJ1 https://t.co/ORv8CJWpxA",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2044806974538195162",
     "title": "东京旅行计划与单向街书店的期待",
     "summary": "马上要去东京旅游几天， 看来单向街是必去了. 如果能偶遇仁兄， 那就更好了",
@@ -13505,6 +14171,34 @@
     }
   },
   {
+    "id": "2120710458365644976",
+    "title": "NVIDIA 早期一股一票与双重股权下的创始人控制权",
+    "summary": "好可惜，NVIDIA 早上市了五年. 黄仁勋这事儿如果搁在小扎身上， 就不会有被Fire的危险",
+    "tags": [],
+    "impressions": 5014,
+    "likes": 4,
+    "retweets": 0,
+    "bookmarks": 3,
+    "date": "2026-11-12",
+    "url": "https://x.com/Michaelzsguo/status/2120710458365644976",
+    "text": "好可惜，NVIDIA 早上市了五年。黄仁勋这事儿如果搁在小扎身上， 就不会有被Fire的危险。\n\n1999 年 NVIDIA 上市，走的是一股一票。到了 2004 年 Google 上市，创始人保留一股十票的双重股权结构（dual class/super-voting），成了后来硅谷创始人保住控制权的标志性案例。\n\nDual Class https://t.co/B8BN64Tc3m https://t.co/IFSjJReJaS",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2058310755204858107",
     "title": "KV cache as working memory and long-context limits",
     "summary": "KV cache is the model’s working memory during generation. As the context window gets longer, the model has to keep more key/value attention state for previous tokens",
@@ -13545,6 +14239,10 @@
     "bookmarks": 2,
     "date": "2026-10-23",
     "url": "https://x.com/Michaelzsguo/status/2113644755561107596",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Chinese creators rarely get this kind of global spotlight. Li Ziqi was one of the few who broke through. Really happy to see Tim Pan stepping onto the world stage too.\n\n中国创作者能在世界舞台上被看见，真的不容易。之前有李子柒，如今很高兴看到影视飓风的 Tim 也走了出来。 https://t.co/1k70EOduBo",
     "topics": [
       "People & Stories",
@@ -13558,10 +14256,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -13795,6 +14489,10 @@
     "bookmarks": 16,
     "date": "2026-10-22",
     "url": "https://x.com/Michaelzsguo/status/2113070188153233413",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Wow，原来 Claude Duet 从组队到正式发布，前后还不到三个月！这速度简直是闪电战啊。\n\n今天看到 Duet 联合创始人兼产品负责人 Karan Ahuja 的分享，才知道他此前是 Meta 的产品总监，参与过 Muse，也曾创立 Instagram Channels 等产品，把用户规模从 0 做到超过 10 亿。\n\n我现在还在 waiting list https://t.co/IG76Pckzws https://t.co/tOlwWd30Qp",
     "topics": [
       "AI",
@@ -13808,10 +14506,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -13950,6 +14644,10 @@
     "bookmarks": 3,
     "date": "2026-10-19",
     "url": "https://x.com/Michaelzsguo/status/2112303526244179998",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "美国国土安全部公布了一份针对 DeepSeek 的排除与移除令：要求联邦文职行政机构停止采购 DeepSeek 及其关联公司的产品和服务，并从信息系统中移除相关产品，范围也包括采用 DeepSeek 实现的第三方产品和服务。\n\n他们在文件中列出的安全关切主要有：\n- 数据存储与政府访问风险：DeepSeek https://t.co/7LaiYPMzj4",
     "topics": [
       "AI",
@@ -13962,10 +14660,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14044,6 +14738,10 @@
     "bookmarks": 2,
     "date": "2026-10-29",
     "url": "https://x.com/Michaelzsguo/status/2115611479776899550",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "今天微软和谷歌双双发财报，一家欢喜一家愁。谷歌盘后跌了近 10%，微软涨了约 3%。\n\n微软的 Copilot 终于做出模样了。Satya 在财报总结里提到，Copilot 的日活用户环比增长近 50%，同比超过 5 倍。\n\n这个变化我也有体感，Copilot确实越来越好用了。从年初到现在，我们公司的 Copilot 利用率增长了 7 https://t.co/fBsnUHNjOk",
     "topics": [
       "AI",
@@ -14056,10 +14754,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14107,6 +14801,10 @@
     "bookmarks": 6,
     "date": "2026-10-22",
     "url": "https://x.com/Michaelzsguo/status/2113091386316570736",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Cloudflare CEO Matthew Prince 刚说，针对 php2shell 漏洞的网络攻击尝试，在他们的网络上已经达到数百万次。\n\n漏洞公开前的 10 小时里，他们监测到数千次攻击；公开后 45 分钟，涨到数万次；2 小时内，数十万次；发帖时，已经是数百万次。 https://t.co/0HGhjliNih",
     "topics": [
       "Technology",
@@ -14119,10 +14817,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14325,6 +15019,10 @@
     "bookmarks": 7,
     "date": "2026-10-22",
     "url": "https://x.com/Michaelzsguo/status/2113415328944300285",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这几天，几家 AI 基础设施公司围绕 DeepSeek V4.1 Flash 1017，展开了一场推理加速竞赛。\n\n目前看到的输出速度：\n\nDeepSeek 官方：333 tokens/s\nSybil AI：675 tokens/s\nOpenGateway：848 tokens/s\nFireworks AI：1,521 tokens/s\n\n为什么 DeepSeek V4.1 Flash https://t.co/HzpAlVhC9Q https://t.co/kd1Mri9fyO",
     "topics": [
       "AI",
@@ -14337,10 +15035,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14604,6 +15298,10 @@
     "bookmarks": 6,
     "date": "2026-10-20",
     "url": "https://x.com/Michaelzsguo/status/2112335799186256065",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "今天，美国国土安全部对 DeepSeek 的一纸禁令，让很多人产生了一个疑问：AI 模型都部署在本地了，为什么仍然可能存在安全风险？\n\n因为你下载的往往不只是一组模型权重，还包括配套代码和依赖包。如果其中夹带恶意代码，或者模型加载器存在漏洞，风险可能从下载、安装和加载时就已经引入了。 https://t.co/5g0SnscpPx https://t.co/xJZhiEhVKv",
     "topics": [
       "AI",
@@ -14616,10 +15314,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14692,6 +15386,10 @@
     "bookmarks": 2,
     "date": "2026-10-29",
     "url": "https://x.com/Michaelzsguo/status/2115607742052209030",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这下尴尬了。微软本来想给员工一笔补偿，让愿意离开的人自愿走。\n\n这次方案覆盖了超过四分之一的员工，但微软向 Business Insider 表示，预计接受的人不会超过符合条件员工的 5%。今年早些时候，另一轮退休补偿方案的接受比例约为三分之一。\n\nCFO Amy Hood https://t.co/YEQuJU0ry8",
     "topics": [
       "Business & Finance"
@@ -14703,10 +15401,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14800,727 +15494,6 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
-    }
-  },
-  {
-    "id": "2085333043766550919",
-    "title": "DeepSeek API Price Hike Still Undercuts US Providers",
-    "summary": "DeepSeek announced that a significant API price hike is coming, and a lot of people are panicking. But look at the chart",
-    "tags": [
-      "DeepSeek"
-    ],
-    "impressions": 4406,
-    "likes": 3,
-    "retweets": 0,
-    "bookmarks": 3,
-    "date": "2026-08-06",
-    "url": "https://x.com/Michaelzsguo/status/2085333043766550919",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "DeepSeek announced that a significant API price hike is coming, and a lot of people are panicking.\n\nBut look at the chart.\n\nDeepSeek V4 Pro is currently priced about 75% below US-hosted providers.\n\nEven if DeepSeek doubles its price, it would still be roughly half the US price. https://t.co/Z3eC3WOnXG https://t.co/WDWFg2uX2C",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2094045584327856557",
-    "title": "Claude Code 后台等待功能监督 Pi Agent 的体验",
-    "summary": "正在手机上看书的时候，突然收到了 cc-reviewer agent Claude 发来的请示通知. 这个体验也太方便、太高效了",
-    "tags": [
-      "AI Agents",
-      "Claude",
-      "Remote Dev"
-    ],
-    "impressions": 4400,
-    "likes": 11,
-    "retweets": 0,
-    "bookmarks": 22,
-    "date": "2026-08-30",
-    "url": "https://x.com/Michaelzsguo/status/2094045584327856557",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "正在手机上看书的时候，突然收到了 cc-reviewer agent Claude 发来的请示通知。这个体验也太方便、太高效了。\n\n自从把 Omarchy上工作的Pi Agent 的 supervisor 换成 Claude Code 以后，Claude Code 利用自己的后台等待 background wait 功能，每隔十几二十分钟就会主动检查一次 Pi Agent https://t.co/aC0CMzWNf0 https://t.co/Us7rK59acD",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2106910999412416606",
-    "title": "Figure 团队推出 AI 助理 Hark，前十万注册免费",
-    "summary": "又一家 AI 个人助理. 这家值得格外关注，因为他们家是做 Figure 机器人的",
-    "tags": [
-      "AI Agents",
-      "AI Tools"
-    ],
-    "impressions": 4393,
-    "likes": 11,
-    "retweets": 1,
-    "bookmarks": 21,
-    "date": "2026-10-05",
-    "url": "https://x.com/Michaelzsguo/status/2106910999412416606",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "又一家 AI 个人助理。这家值得格外关注，因为他们家是做 Figure 机器人的。赶快注册哦， 头10万个注册的可以拿到免费Plan。\n\n我现在可以让 Mikey 帮我分担很多脑力劳动，但体力活还得自己干。如果 Hark（英文里一个很生僻的词，大概是“听 / 注意听”的意思）以后能带动 Figure https://t.co/3EPr2h3NUj https://t.co/kVSUzgU57m",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2055469012461420914",
-    "title": "User in Deep Debt Hopes for a Reset",
-    "summary": "I so need this reset as I'm deeply in debt",
-    "tags": [],
-    "impressions": 4371,
-    "likes": 12,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-05-16",
-    "url": "https://x.com/michaelzsguo/status/2055469012461420914",
-    "text": "@thsottiaux I so need this reset as I'm deeply in debt. let's go https://t.co/bxfStxGwM8",
-    "topics": [],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2116882047025164466",
-    "title": "DeepSeek 谈 Super-agent 的系统架构能力",
-    "summary": "人们常问：AI 都能把事情做完了，人还能做什么？ DeepSeek 刚发的这篇《Super-agent 设计探索》给了一个很好的答案：系统架构的能力. 模型能独立完成单个任务以后，瓶颈就变成了人的注意力",
-    "tags": [
-      "AI Agents",
-      "DeepSeek"
-    ],
-    "impressions": 4331,
-    "likes": 27,
-    "retweets": 5,
-    "bookmarks": 38,
-    "date": "2026-11-01",
-    "url": "https://x.com/Michaelzsguo/status/2116882047025164466",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "人们常问：AI 都能把事情做完了，人还能做什么？\n\nDeepSeek 刚发的这篇《Super-agent 设计探索》给了一个很好的答案：系统架构的能力。\n\n模型能独立完成单个任务以后，瓶颈就变成了人的注意力。一个人最多同时盯三到五个会话。DeepSeek 的解法并没有发明新理论，而是把计算机系统里的经典设计搬进了 https://t.co/XqzV1Bf4V8 https://t.co/Kx3bxAVu5z",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2098216718392832036",
-    "title": "在 2013 款 Kindle Paperwhite 上跑聊天机器人",
-    "summary": "算力就是 token，token 就是黄金. 这个年代，家里只要还有一点闲置算力，就得想办法把它榨出来",
-    "tags": [
-      "Local LLM",
-      "Hardware",
-      "DeepSeek",
-      "AI Agents"
-    ],
-    "impressions": 4317,
-    "likes": 2,
-    "retweets": 0,
-    "bookmarks": 6,
-    "date": "2026-09-11",
-    "url": "https://x.com/Michaelzsguo/status/2098216718392832036",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "算力就是 token，token 就是黄金。这个年代，家里只要还有一点闲置算力，就得想办法把它榨出来。\n\n这两天，我的手终于伸向了 2013 年的 Kindle Paperwhite 6th Gen。虽然它只有 250 MB 内存、1.3 GB 存储，但跑个 chatbot，甚至做一点轻量 Agent，应该还是绰绰有余。尤其配上刚出来的 DeepSeek 4.1 https://t.co/ySQT2SFGOP https://t.co/eGll9YrJaD",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2040842859411312855",
-    "title": "Fuli's Optimistic AI Ecosystem Take vs. Anthropic Agent Cuts",
-    "summary": "A very nice write-up. Fuli puts an optimistic spin on the AI ecosystem, even as Anthropic cuts third-party agents like OpenClaw off Claude subscriptions",
-    "tags": [
-      "Claude",
-      "AI Agents"
-    ],
-    "impressions": 4313,
-    "likes": 9,
-    "retweets": 1,
-    "bookmarks": 1,
-    "date": "2026-04-05",
-    "url": "https://x.com/michaelzsguo/status/2040842859411312855",
-    "text": "@_LuoFuli A very nice write-up. Fuli puts an optimistic spin on the AI ecosystem, even as Anthropic cuts third-party agents like OpenClaw off Claude subscriptions.\n\nFuli nails the core issue: too much waste comes from poorly designed harnesses that fire off multiple high-context API calls…",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2106915950184308769",
-    "title": "Cursor 工程师两周合并 PR 数量对比：Jacob 与 Lauren",
-    "summary": "这帮Cursor 的工程师，人人开挂了. 原来以为 Lauren @poteto 一个月 2000+ PR 已经是天文数字，居然还有比她更多的",
-    "tags": [
-      "Software"
-    ],
-    "impressions": 4311,
-    "likes": 14,
-    "retweets": 4,
-    "bookmarks": 7,
-    "date": "2026-10-05",
-    "url": "https://x.com/Michaelzsguo/status/2106915950184308769",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "我靠！这帮Cursor 的工程师，人人开挂了。\n\n原来以为 Lauren @poteto 一个月 2000+ PR 已经是天文数字，居然还有比她更多的。\n\nLauren的同事Jacob晒了张对比图：9 月 21 日到 10 月 4 日，两周内他合并了 3,243 个 PR，Lauren 合并了 2,258 个。平均每天分别是 232 和 161 个。最高一天PR了 482个。 https://t.co/hDZZgjT0hg https://t.co/ux33dMT4X3",
-    "topics": [
-      "Technology",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2071298825705095423",
-    "title": "DSpark Explained: Main Model Brainstorms, Tiny Editor Fixes",
-    "summary": "DSpark uses a main model to brainstorm sentences, a tiny editor for coherence, then a verifier. A great read on DeepSeek's latest innovation.",
-    "tags": [
-      "DeepSeek",
-      "Model Research"
-    ],
-    "impressions": 4299,
-    "likes": 29,
-    "retweets": 1,
-    "bookmarks": 29,
-    "date": "2026-06-28",
-    "url": "https://x.com/michaelzsguo/status/2071298825705095423",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "This is the best read on DeepSeek’s recent innovation, DSpark:\n\nThink of DSpark as:\n\nThe main model rapidly brainstorms the whole sentence. A tiny “editor” then quickly fixes coherence before handing it to the verifier.\n\nZhihu is the go-to knowledge platform in China, often… https://t.co/gN3RROsDkY",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2081902228600705229",
-    "title": "Kimi K3 Weights Draw Seven Day-0 Providers",
-    "summary": "Europe, Japan, Korea, India. where are you? Don’t you use open-weight models? Kimi K3’s weights dropped today",
-    "tags": [
-      "Kimi",
-      "Model Research"
-    ],
-    "impressions": 4298,
-    "likes": 6,
-    "retweets": 0,
-    "bookmarks": 3,
-    "date": "2026-07-28",
-    "url": "https://x.com/Michaelzsguo/status/2081902228600705229",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Europe, Japan, Korea, India... where are you? Don’t you use open-weight models?\n\nKimi K3’s weights dropped today. Within hours, seven providers, six of them amplified by Kimi, had shipped Day 0 access: Modal, Baseten, Fireworks, Nebius, DigitalOcean, Together AI, and GMI Cloud. https://t.co/etFCZlIhD1 https://t.co/52nZqvDbax",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2101678386791825454",
-    "title": "借 Inco Splash 发布梳理本地大模型四层技术栈",
-    "summary": "正好借着 Inco Splash 的 release，再带大家一起温习一下本地大语言模型的技术栈. 很多人平时会把 GGUF、MLX、llama",
-    "tags": [
-      "Local LLM",
-      "LLM Internals",
-      "Software"
-    ],
-    "impressions": 4289,
-    "likes": 42,
-    "retweets": 5,
-    "bookmarks": 44,
-    "date": "2026-09-20",
-    "url": "https://x.com/Michaelzsguo/status/2101678386791825454",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "正好借着 Inco Splash 的 release，再带大家一起温习一下本地大语言模型的技术栈。\n\n很多人平时会把 GGUF、MLX、llama.cpp、vLLM、Ollama、LM Studio 这些名字混在一起，其实它们分属不同层，解决的是完全不同的问题。\n\n最简单可以分成四层：\n\n第一层，模型文件和量化格式。 https://t.co/vZZhxjBWgS https://t.co/AGk6RW8L8I",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2041981627803324484",
-    "title": "对价值链上游厂商逐步蚕食业务的观察",
-    "summary": "他们沿着价值链一路向上，把我们要做的事情一点点给吃过去",
-    "tags": [],
-    "impressions": 4284,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-04-08",
-    "url": "https://x.com/michaelzsguo/status/2041981627803324484",
-    "text": "@turingou 他们沿着价值链一路向上，把我们要做的事情一点点给吃过去\n\nhttps://t.co/j7XVTCbT8p",
-    "topics": [
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2085055400710180872",
-    "title": "Four Researchers Behind Key AI Systems Start Discovery",
-    "summary": "What a flex. Evolved Transformer",
-    "tags": [
-      "Google"
-    ],
-    "impressions": 4243,
-    "likes": 3,
-    "retweets": 0,
-    "bookmarks": 2,
-    "date": "2026-08-05",
-    "url": "https://x.com/Michaelzsguo/status/2085055400710180872",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "What a flex!\n\nSearch. MapReduce. Bigtable. TensorFlow. TPUs. Seq2Seq. MoE. Evolved Transformer. AlphaFold. Gemini.\n\nThis is not a founding-team résumé. It is the table of contents of modern computing and AI history.\n\nNow the four people behind much of it are starting Discovery https://t.co/8oAJxzX6Dy https://t.co/juknjM5SiR",
-    "topics": [
-      "AI",
-      "People & Stories",
-      "Science"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2114826904163467360",
-    "title": "Anthropic S-1 招股书可作为 AI 术语入门读物",
-    "summary": "$ANT Anthropic 的 S-1 招股说明书，也是一份很好的 AI 入门读物. 如果你正在学习 AI，想弄懂那些专业术语，不妨读一读",
-    "tags": [
-      "Claude"
-    ],
-    "impressions": 4226,
-    "likes": 32,
-    "retweets": 5,
-    "bookmarks": 32,
-    "date": "2026-10-26",
-    "url": "https://x.com/Michaelzsguo/status/2114826904163467360",
-    "text": "$ANT Anthropic 的 S-1 招股说明书，也是一份很好的 AI 入门读物。如果你正在学习 AI，想弄懂那些专业术语，不妨读一读。\n\nhttps://t.co/tgEMZbJn89 https://t.co/l8MjH6aVBl",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2118140282533515738",
-    "title": "Cat Wu 从 Anthropic 转投 OpenAI 的跳槽动态",
-    "summary": "Cat Wu前脚跳槽Anthropic， 后脚加入OpenAI， 一天都不耽误",
-    "tags": [
-      "Claude",
-      "OpenAI"
-    ],
-    "impressions": 4178,
-    "likes": 11,
-    "retweets": 1,
-    "bookmarks": 4,
-    "date": "2026-11-05",
-    "url": "https://x.com/Michaelzsguo/status/2118140282533515738",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "wow！Cat Wu前脚跳槽Anthropic， 后脚加入OpenAI， 一天都不耽误！🐮 https://t.co/jpdMaRKCNh",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2080688341637288170",
-    "title": "Noting Exactly 50 Accounts Followed in First 3 Hours",
-    "summary": "Also very interesting to see who @JensenHuang follows in his first 3 hours on X. exactly 50 accounts:",
-    "tags": [],
-    "impressions": 4174,
-    "likes": 1,
-    "retweets": 0,
-    "bookmarks": 1,
-    "date": "2026-07-24",
-    "url": "https://x.com/Michaelzsguo/status/2080688341637288170",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Also very interesting to see who @JensenHuang  follows in his first 3 hours on X. exactly 50 accounts: https://t.co/9LUUpA7uOx https://t.co/bLHIr0cQSK",
-    "topics": [
-      "People & Stories"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2053226471234081062",
-    "title": "Local LLM Starter Questions: Hardware, VRAM, and Terms",
-    "summary": "A lot of people hear about local LLMs and feel the same mix of curiosity and anxiety:  where do I even start?  What machine should I buy?  Do I need a Mac Studio, an RTX 4090, more VRAM, or unified...",
-    "tags": [
-      "Local LLM",
-      "Hardware",
-      "LLM Internals"
-    ],
-    "impressions": 4167,
-    "likes": 3,
-    "retweets": 0,
-    "bookmarks": 4,
-    "date": "2026-05-09",
-    "url": "https://x.com/michaelzsguo/status/2053226471234081062",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "A lot of people hear about local LLMs and feel the same mix of curiosity and anxiety:  where do I even start?  What machine should I buy?  Do I need a Mac Studio, an RTX 4090, more VRAM, or unified memory?  Then the terminology starts piling up: GGUF, Q4_K_M, KV Cache, context… https://t.co/URevA7yAOw",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2048777111662444737",
-    "title": "Testing vision chat, Hermes and LoRA; weekend baking test",
-    "summary": "how was the results? i love @googlegemma and have been playing with it for the last several weeks (with vision chat, hermes integration, LoRA etc). and the past weekend, I even did a baking test am...",
-    "tags": [
-      "Google",
-      "Qwen",
-      "Claude",
-      "Fine-tuning",
-      "Model Research"
-    ],
-    "impressions": 4141,
-    "likes": 4,
-    "retweets": 1,
-    "bookmarks": 4,
-    "date": "2026-04-27",
-    "url": "https://x.com/michaelzsguo/status/2048777111662444737",
-    "text": "@patloeber @googlegemma how was the results? i love @googlegemma and have been playing with it for the last several weeks (with vision chat, hermes integration, LoRA etc). and the past weekend, I even did a baking test among Gemma, Qwen and Opus :-)\n\nhttps://t.co/Jf34LNpddH",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2055641572113367291",
-    "title": "Skill goal-forge created to enforce a tight goal",
-    "summary": "I created a skill goal-forge to make sure a tight goal",
-    "tags": [
-      "Skills",
-      "Codex",
-      "Claude"
-    ],
-    "impressions": 4139,
-    "likes": 19,
-    "retweets": 0,
-    "bookmarks": 12,
-    "date": "2026-05-16",
-    "url": "https://x.com/michaelzsguo/status/2055641572113367291",
-    "text": "@razvang21 Indeed. I created a skill goal-forge to make sure a tight goal https://t.co/cUM2HRdoX4",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2073783586017144883",
-    "title": "Meituan LongCat open-sourced with paper on agent experts",
-    "summary": "Meituan's LongCat open-sourced with a paper on 'agent experts,' shifting agentic AI from product wrapper to training target.",
-    "tags": [
-      "Model Research",
-      "AI Agents"
-    ],
-    "impressions": 4128,
-    "likes": 23,
-    "retweets": 1,
-    "bookmarks": 12,
-    "date": "2026-07-05",
-    "url": "https://x.com/michaelzsguo/status/2073783586017144883",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Meituan’s LongCat open-sourced today, along with its technical paper. It is quite a good read, especially this diagram on “agent experts.”\n\nThis is the key shift: “agentic” is no longer just a product wrapper around a reasoning model. It is becoming part of the training target. https://t.co/caBOuv0GLM https://t.co/fgeZqKpLAP",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2104041599051170200",
-    "title": "每月六千美元订 30 个 AI 套餐并开 39 个终端",
-    "summary": "这是我见过用 agent 最 crazy 的哥们了. 订了 30 个 AI 套餐：17 个 ChatGPT Pro、7 个 Devin Max、5 个 Claude Max，还有 1 个 Cursor Ultra，每个月光月费至少花6000美金",
-    "tags": [
-      "AI Agents",
-      "OpenAI",
-      "Claude"
-    ],
-    "impressions": 4123,
-    "likes": 4,
-    "retweets": 2,
-    "bookmarks": 10,
-    "date": "2026-09-27",
-    "url": "https://x.com/Michaelzsguo/status/2104041599051170200",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "这是我见过用 agent 最 crazy 的哥们了。订了 30 个 AI 套餐：17 个 ChatGPT Pro、7 个 Devin Max、5 个 Claude Max，还有 1 个 Cursor Ultra，每个月光月费至少花6000美金。\n同时在 Zed 里开着 39 个终端，每个里面还有 subagent。我很好奇，这怎么照顾得过来，光验收结果就够忙了吧。 https://t.co/74bBt40HTb",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2096349679256764902",
-    "title": "Gavin Baker 谈 Anthropic IPO 前的行业布局",
-    "summary": "Gavin Baker 这条关于 Anthropic IPO 前排兵布阵的分析，信息量很大, 透露了美国AI业界很多的内情. Gavin是 Atreides Management 的创始人、管理合伙人兼 CIO，此前在 Fidelity 做了近 20 年科技投资，长期跟踪半导体、云计算和 AI，和产业里的公司、投资人联系很深",
-    "tags": [
-      "Claude"
-    ],
-    "impressions": 4117,
-    "likes": 13,
-    "retweets": 4,
-    "bookmarks": 15,
-    "date": "2026-09-05",
-    "url": "https://x.com/Michaelzsguo/status/2096349679256764902",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Gavin Baker 这条关于 Anthropic IPO 前排兵布阵的分析，信息量很大, 透露了美国AI业界很多的内情。\n\nGavin是 Atreides Management 的创始人、管理合伙人兼 CIO，此前在 Fidelity 做了近 20 年科技投资，长期跟踪半导体、云计算和 AI，和产业里的公司、投资人联系很深。前阵子他在 All-In Podcast https://t.co/i5eoTCXAVY https://t.co/WjP2NUCHdP",
-    "topics": [
-      "AI",
-      "Business & Finance",
-      "People & Stories"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2105816877314240984",
-    "title": "谷歌工程师称改用自家大模型 Argon 干活",
-    "summary": "谷歌最新的大模型Argon 到底怎么样？ 自家工程师现身说法：以前干活基本都用 Opus，现在终于不用了（可以用自家的 Argon 了😂）",
-    "tags": [
-      "Google",
-      "Model Research"
-    ],
-    "impressions": 4074,
-    "likes": 7,
-    "retweets": 1,
-    "bookmarks": 5,
-    "date": "2026-10-02",
-    "url": "https://x.com/Michaelzsguo/status/2105816877314240984",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "谷歌最新的大模型Argon 到底怎么样？\n\n自家工程师现身说法：以前干活基本都用 Opus，现在终于不用了（可以用自家的 Argon 了😂）。 https://t.co/1WjVMCBSKP https://t.co/3thzsfaFcm",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
     }
   }
 ]
