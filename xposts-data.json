@@ -1070,6 +1070,10 @@
     "bookmarks": 210,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125216123868062131",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "在 Nvidia 这场风波中，除了黄仁勋、黄乐两位姓黄的主角，还有第三位值得关注的姓黄的人物：《纽约时报》科技记者 Kalley Huang。\n\n她2022年才大学毕业，今年估计也就二十六七岁，却已经深度参与了时报关于 Nvidia https://t.co/maDAUhFEiy https://t.co/UrwPN6JcPt",
     "topics": [
       "People & Stories",
@@ -1082,10 +1086,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -1192,6 +1192,10 @@
     "bookmarks": 31,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125196890883108881",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "纽约时报今天报道Jensen的文章！这是有些气急败坏了！标题刻意使用了一个具有强烈羞辱意味的词： \n\nNeutered: 被阉割\n\nJensen Huang’s Return Shows How Nvidia’s Board Was Neutered\n黄仁勋的回归揭示了英伟达董事会是如何被阉割的。 https://t.co/ADFEMEMXhJ https://t.co/9hzfEY4vbb",
     "topics": [
       "Business & Finance",
@@ -1204,10 +1208,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -1473,6 +1473,10 @@
     "bookmarks": 28,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125045787042144426",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie事件更新 8\n\n众筹上线：目标2.4万美元，已筹3,145美元\n\n为谢翌设立的GoFundMe众筹\"Bring Eva Home\"已经上线，目标2.4万美元，截至今晚已筹3,145美元（14%），共40笔捐款，其中38笔是今天捐的。众筹由Jovanna https://t.co/MzJQlNBdxv https://t.co/lKtFxpVXOi",
     "topics": [
       "Politics & Society",
@@ -1485,10 +1489,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2249,6 +2249,10 @@
     "bookmarks": 21,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125029146736873714",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie事件更新 7\n\n声援集会已举行\n\n周一（今天）下午4:30，要求释放谢翌的紧急集会在普林斯顿SPIA喷泉（Robertson Hall广场）如期举行，随后5点在Robertson 100举行了电话动员。新泽西州参议员Andrew Zwicker发布了现场视频：一位在普林斯顿工作二十多年的教职员工用扩音器发言，人群高呼\"Bring https://t.co/u9QfL9AIVC https://t.co/3n5hwugoHS",
     "topics": [
       "Politics & Society"
@@ -2260,10 +2264,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2514,6 +2514,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2129555169851421021",
+    "title": "DHH称Gemini Ultra每月200美元订阅价值百万美元",
+    "summary": "Gemini 4 Neon 这次是彻底征服了 DHH. DHH说自己每月花 200 美元订阅的 Gemini Ultra，带来的价值至少值 100 万美元",
+    "tags": [
+      "Google"
+    ],
+    "impressions": 67979,
+    "likes": 355,
+    "retweets": 26,
+    "bookmarks": 248,
+    "date": "2026-12-06",
+    "url": "https://x.com/Michaelzsguo/status/2129555169851421021",
+    "text": "Gemini 4 Neon 这次是彻底征服了 DHH。\n\nDHH说自己每月花 200 美元订阅的 Gemini Ultra，带来的价值至少值 100 万美元。看清楚了： 他说的是每月创造的价值！\n\n他的参照系是这样的：直到不久前，100 万美元还能请 4～5 名程序员干一年。而现在，Neon https://t.co/VH1PJLkni3",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -2804,6 +2835,10 @@
     "bookmarks": 22,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125366764087525376",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie谢翌事件更新 9\n\n更多新闻媒体报道了周一声援谢翌（Eva Yi Xie）的集会。周一下午4:30，普林斯顿大学约200名学生、教职员工和社区居民聚集在 Robertson Hall 外的自由喷泉旁，声援谢翌，随后举行了烛光守夜活动。News 12、PIX11 和 CBS 费城电视台都播出了现场视频。谢翌的导师 Brody https://t.co/Vaz6rsRvsI https://t.co/C4cFDcNl4v",
     "topics": [
       "Politics & Society",
@@ -2816,10 +2851,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -3251,6 +3282,34 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2128635591587762507",
+    "title": "谢翌案更新13：法官下令立即释放，逮捕合法但ICE部分受质疑",
+    "summary": "Eva Yi Xie谢翌事件更新 13：法官下令立即放人 法官下令立即释放 今天下午，联邦法官 Trenga 在 Alexandria 的人身保护令（habeas）听证后，下令立即释放谢翌. 法官的认定分左右两边：逮捕本身合法，但 ICE",
+    "tags": [],
+    "impressions": 51628,
+    "likes": 14,
+    "retweets": 1,
+    "bookmarks": 7,
+    "date": "2026-12-03",
+    "url": "https://x.com/Michaelzsguo/status/2128635591587762507",
+    "text": "Eva Yi Xie谢翌事件更新 13：法官下令立即放人 \n\n法官下令立即释放\n\n今天下午，联邦法官 Trenga 在 Alexandria 的人身保护令（habeas）听证后，下令立即释放谢翌。法官的认定分左右两边：逮捕本身合法，但 ICE https://t.co/6hjRHdgMp4 https://t.co/FxTCWOXDPU",
+    "topics": [
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -3801,6 +3860,10 @@
     "bookmarks": 67,
     "date": "2026-11-27",
     "url": "https://x.com/Michaelzsguo/status/2126440318669041766",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Note that Elon Musk uses @Muse to make his point. People treat Grok Bots as personal assistants, compare them to other personal assistants, and then get frustrated by the usage limits and pricing. This puts Grok Bots at a significant disadvantage.\n\nMuse = personal life assistant https://t.co/IPqGh1pIJe",
     "topics": [
       "AI",
@@ -3813,10 +3876,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -3889,6 +3948,10 @@
     "bookmarks": 20,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124932635793170885",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "《纽约时报》披露了黄仁勋重返英伟达CEO宝座的一些幕后细节。这场复职行动的背后，特朗普政府扮演了关键角色。\n\n据报道，上周末，特朗普亲自指示副总统 JD Vance 出面，与黄仁勋沟通，并协调英伟达董事会解决危机。\n\nVance https://t.co/vUvnoSqH86 https://t.co/IroSZhmzsf",
     "topics": [
       "Business & Finance",
@@ -3901,10 +3964,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -4027,6 +4086,34 @@
     }
   },
   {
+    "id": "2128654763621335344",
+    "title": "谢翌释放令附带三条保护：归还物品与禁止再拘留",
+    "summary": "Eva Yi Xie 法官释放令： 法官不只下了立即释放，还写了三条保护： 1. 放人的时候，她的全部个人物品要一起还她； 2",
+    "tags": [],
+    "impressions": 43333,
+    "likes": 181,
+    "retweets": 21,
+    "bookmarks": 37,
+    "date": "2026-12-04",
+    "url": "https://x.com/Michaelzsguo/status/2128654763621335344",
+    "text": "Eva Yi Xie 法官释放令： 法官不只下了立即释放，还写了三条保护：\n1. 放人的时候，她的全部个人物品要一起还她；\n2. 政府被禁止在她出庭或参加 scheduled proceedings 时再次拘留、逮捕她，除非情况有变，这条禁令一直有效到庇护申请最终裁决，包括上诉和最终递解令；\n3. https://t.co/BgMaI8iXAZ https://t.co/RyV5b1FEhG",
+    "topics": [
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2085914435772645732",
     "title": "Sergey Brin 斯坦福炉边谈：读博时的调皮往事",
     "summary": "你敢相信，如今身家千亿的 Google 创始人，当年在斯坦福读博时，居然是个爬脚手架、配万能钥匙的调皮学生？ 在斯坦福工程学院百年庆典闭幕式上，Google 联合创始人 Sergey Brin 重回母校，与斯坦福校长进行了一场妙趣横生的炉边对谈. 这场分享几乎没有什么官方腔调",
@@ -4131,6 +4218,10 @@
     "bookmarks": 26,
     "date": "2026-11-25",
     "url": "https://x.com/Michaelzsguo/status/2125442229586084168",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie 谢翌事件更新10\n\n在被ICE拘留之前，谢翌已经在联邦法院告过移民局一次。\n\n今年8月25日，她向纽约东区联邦法院提起诉讼，案号1:26-cv-05222，被告是移民局（USCIS）、局长Joseph B. Edlow和John M. Allen。诉状的性质是强制令writ of https://t.co/WQZJHJIamj https://t.co/w7LbSAA45f",
     "topics": [
       "Politics & Society"
@@ -4142,10 +4233,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -4412,6 +4499,10 @@
     "bookmarks": 51,
     "date": "2026-11-29",
     "url": "https://x.com/Michaelzsguo/status/2127146153984565647",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "OpenAI 前研究员 Will DePue 在采访中提到，OpenAI 的中国人更多，而“Anthropic 不太喜欢招中国人”。\n\n他认为，OpenAI 和 Anthropic 的员工其实比外界想象中更相似，两家公司之间人员频繁流动，他甚至打趣道：“他们一半人都在互相谈恋爱。”\n\n他还回忆起 2023 年 7 月刚加入 OpenAI https://t.co/b6DekTJoye",
     "topics": [
       "AI",
@@ -4425,10 +4516,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -4630,6 +4717,10 @@
     "bookmarks": 43,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2125000677449453963",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Jensen 今天回到英伟达总部，发表了一段发自肺腑的讲话。这段视频是我见过最清晰、最完整的版本。\n\n不过，最后那位女员工给他的一个热情拥抱，会不会又给他惹出什么麻烦？😅 https://t.co/xs4X80PeVc https://t.co/DbHGQ9OuNr",
     "topics": [
       "Business & Finance",
@@ -4642,10 +4733,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -5015,6 +5102,38 @@
     }
   },
   {
+    "id": "2129667799735804274",
+    "title": "用NeDO给3D模特缝裙子并在M5 Max上跑T台动画",
+    "summary": "我拿它给一个 3D 模特缝了条裙子，让她走了一趟 T 台. 看她转身那一下，裙摆先甩开，走回去时又跟着步子摆",
+    "tags": [
+      "Model Research",
+      "Hardware"
+    ],
+    "impressions": 32944,
+    "likes": 459,
+    "retweets": 38,
+    "bookmarks": 439,
+    "date": "2026-12-06",
+    "url": "https://x.com/Michaelzsguo/status/2129667799735804274",
+    "text": "NeDO 真挺酷。我拿它给一个 3D 模特缝了条裙子，让她走了一趟 T 台。看她转身那一下，裙摆先甩开，走回去时又跟着步子摆。\n\nNeDO（Neural Deformable Optimizer）是 NVIDIA 和大连理工做的神经网络布料求解器，只有约 11 万个参数。这段在我的 M5 Max MacBook Pro 上跑，用的是社区移植的 https://t.co/tv5s63x64U https://t.co/vcFXlO6hAR",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2092438181362741708",
     "title": "Qwen3.8 改回 Instruct 后陷入 grep 死循环",
     "summary": "8从Thinking改回Instruct以后， 模型遇到另外一个问题， 反复运行同一个只读的 grep，陷入了重复检查的死循环，却一直没有开始任何实际的实现工作. 让Opus 5 给修复建议， 让我改回Thinking， 用小的Budget",
@@ -5120,6 +5239,10 @@
     "bookmarks": 10,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124996356666274188",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie事件更新 6\n\n这两天，网上陆续流出一些记录，涉及据说是谢翌的父母谢海峰、张静艳来美国之前在国内的债务问题。 https://t.co/FmWpJbNx7J https://t.co/Qy567sE3bX",
     "topics": [
       "Politics & Society",
@@ -5132,10 +5255,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -5785,6 +5904,10 @@
     "bookmarks": 18,
     "date": "2026-11-25",
     "url": "https://x.com/Michaelzsguo/status/2125653656645062701",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie 谢翌事件法律解读\n\n她留在美国到底合不合法，左右两边的说法各对一半。\n\n她没有合法身份，但法律允许她在庇护案子还没裁决的时候留在美国。这两个事实同时成立，这就是这个案子让人拧巴的地方。 https://t.co/gnCukh4urS https://t.co/8fEdqjHVz6",
     "topics": [
       "Politics & Society"
@@ -5796,10 +5919,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -5993,6 +6112,10 @@
     "bookmarks": 6,
     "date": "2026-11-26",
     "url": "https://x.com/Michaelzsguo/status/2125894801904017657",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie 事件更新 12\n\n移民法庭开庭日期提前到 12 月 3 日\n\n她的移民法庭首次出庭提前到 12 月 3 日（周四），比 habeas 申请里写的 2028 年 1 月 18 日提前了一年多。12 月 3 日是 master calendar https://t.co/ahfAZF6PBS https://t.co/f4Qo4HeKYi",
     "topics": [
       "Politics & Society"
@@ -6004,10 +6127,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -6266,6 +6385,10 @@
     "bookmarks": 5,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124902151323541720",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "As I suspected earlier, Jensen’s return was a power play. Now Trump says he personally called Nvidia’s board to push for Jensen Huang’s reinstatement. https://t.co/HQhfh2344g https://t.co/g0dEpQsSLB",
     "topics": [
       "Business & Finance",
@@ -6278,10 +6401,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7375,6 +7494,10 @@
     "bookmarks": 10,
     "date": "2026-11-26",
     "url": "https://x.com/Michaelzsguo/status/2125782343637930456",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Eva Yi Xie 谢翌事件更新（11）\n\n政府提交了反对意见\n\n今天下午五点，是政府回应人身保护令（Habeas Corpus）申请的截止时间。政府提交的是一份反对意见（Opposition），而不是 Notice。上午发布的法律解读曾判断，政府最有可能提交 Notice，随后法官依据 Hernandez https://t.co/tbJ5aLbTrW https://t.co/cnUwUBgrfq",
     "topics": [
       "Politics & Society"
@@ -7386,10 +7509,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7658,6 +7777,10 @@
     "bookmarks": 19,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124878904594972833",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Just saying, Jensen has two people to thank for his reinstatement: Elon Musk and President Trump.\n\nTalk is cheap. Power plays matter.\nhttps://t.co/8Q0GU6ZKhL https://t.co/eTf4jZSvtO",
     "topics": [
       "Business & Finance",
@@ -7670,10 +7793,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7689,6 +7808,10 @@
     "bookmarks": 19,
     "date": "2026-11-29",
     "url": "https://x.com/Michaelzsguo/status/2127030047358013451",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "可怜的Logan，到处救火！ 事实证明我在工作中和谷歌打交道的体验：机构臃肿，养了一堆成事不足 败事有余的闲人！眼看着风头正劲的Neon也要被废掉了。 https://t.co/jqgunyhXQh",
     "topics": [
       "Business & Finance",
@@ -7701,10 +7824,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7783,6 +7902,10 @@
     "bookmarks": 16,
     "date": "2026-11-26",
     "url": "https://x.com/Michaelzsguo/status/2125946236645556327",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "谢翌事件法律解读之二：ICE 硬刚上了， 谢翌前景堪忧。\n\n昨天我写的最可能的结果没有发生。政府没有交声明走 Hernandez 案的路子，而是交了一份反对意见，还把她的移民法庭首次出庭从 2028 年 1 月 18 日提前到 12 月 3 日。反对意见加提前开庭，意思很清楚：ICE 这次不打算让她先出来再慢慢打，habeas https://t.co/8161PC7ZTo https://t.co/FxTCWOXDPU",
     "topics": [
       "Politics & Society"
@@ -7794,10 +7917,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -8436,6 +8555,10 @@
     "bookmarks": 13,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124958723885981789",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "The mask is off. \n\nThis Vanity Fair reporter's confession, and her sympathy for The New York Times over its failed agenda against Jensen Huang, expose what has gone wrong with mainstream journalism.\n\nJournalists are supposed to seek the truth and inform the public. Instead, too https://t.co/v69dOQrrfL https://t.co/J7yAtgLFqu",
     "topics": [
       "Politics & Society",
@@ -8448,10 +8571,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -8867,6 +8986,10 @@
     "bookmarks": 24,
     "date": "2026-11-29",
     "url": "https://x.com/Michaelzsguo/status/2127150180189220865",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "卧槽，连马斯克也出来证实了。\n\n有人发帖称，某家前沿 AI 实验室可能已经破解 RSA-2048。马斯克直接在下面回复：\n\n“我也从好几个人那里听说了。”\n\nRSA-2048 至今仍是互联网常见的安全基础配置，大量网站和企业系统依靠它验证身份、建立信任。如果它真的能被实用地破解，影响将远远超出几个加密钱包。 https://t.co/ZMyJjGapVc https://t.co/nDzUlVyeet",
     "topics": [
       "AI",
@@ -8880,10 +9003,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -9317,6 +9436,34 @@
     }
   },
   {
+    "id": "2127901295721709598",
+    "title": "Amazon Blocking and a Potentially Higher Number",
+    "summary": "If Amazon doesn't block @Muse , this number can be even higher",
+    "tags": [],
+    "impressions": 13714,
+    "likes": 37,
+    "retweets": 1,
+    "bookmarks": 9,
+    "date": "2026-12-01",
+    "url": "https://x.com/Michaelzsguo/status/2127901295721709598",
+    "text": "If Amazon doesn't block @Muse , this number can be even higher. :-) https://t.co/9Feaimz7cb",
+    "topics": [
+      "Business & Finance"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2073915350014460409",
     "title": "ODS as a quick start for running local open models",
     "summary": "ODS helps you quickly try local open models and agent apps by calculating which models your hardware can run.",
@@ -9631,6 +9778,39 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2129192826231464227",
+    "title": "估算Anthropic训练Opus 5.5成本约1.6亿美元，RL占1.2亿",
+    "summary": "据估算，Anthropic 训练 Opus 5. 5 这样一个头部模型，从预训练到 SFT 再到 RL，整个训练成本大概在 1",
+    "tags": [
+      "Claude",
+      "DeepSeek",
+      "Model Research"
+    ],
+    "impressions": 13253,
+    "likes": 46,
+    "retweets": 8,
+    "bookmarks": 28,
+    "date": "2026-12-05",
+    "url": "https://x.com/Michaelzsguo/status/2129192826231464227",
+    "text": "哇！据估算，Anthropic 训练 Opus 5.5 这样一个头部模型，从预训练到 SFT 再到 RL，整个训练成本大概在 1.6 亿美元左右，其中预训练成本为 3800 万美元，RL 成本高达 1.2 亿美元。\n\nDeepSeek 从 V3 以后就没有再公布过训练成本，但据估算，V4 Pro 的预训练计算量大概在 1.5 × 10²⁵ FLOPs，也就是 Opus https://t.co/6uS2k21Un9 https://t.co/2IaBHmeVxo",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -9973,6 +10153,37 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2129381953929363749",
+    "title": "Lilian Weng撰文谈RSI与面向自我改进的Harness工程",
+    "summary": "几个月前，北大毕业、以 AI 技术博客 Lil’Log 为人熟知的 Lilian Weng，写了一篇关于热门话题 RSI（Recursive Self-Improvement，递归自我改进）的文章：《面向自我改进的 Harness 工程》. 她讨论了一条具体的路径：让 AI",
+    "tags": [
+      "AI Agents",
+      "Model Research"
+    ],
+    "impressions": 12331,
+    "likes": 175,
+    "retweets": 33,
+    "bookmarks": 186,
+    "date": "2026-12-06",
+    "url": "https://x.com/Michaelzsguo/status/2129381953929363749",
+    "text": "几个月前，北大毕业、以 AI 技术博客 Lil’Log 为人熟知的 Lilian Weng，写了一篇关于热门话题 RSI（Recursive Self-Improvement，递归自我改进）的文章：《面向自我改进的 Harness 工程》。\n\n她讨论了一条具体的路径：让 AI https://t.co/k8srabLrZl https://t.co/T2GVOlKc4l",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -13037,6 +13248,37 @@
     }
   },
   {
+    "id": "2127604845565591794",
+    "title": "谷歌AI人事变动：Hassabis转任董事长，Koray接掌DeepMind",
+    "summary": "几个月前，谷歌 AI 团队经历了一场人事大变动：Demis Hassabis 交出 DeepMind 的日常管理，转任董事长及 Alphabet 首席科学家；Jeff Dean 等几位核心人物离职创业. 原 CTO Koray Kavukcuoglu 接过重担，升任 DeepMind 高级副总裁，直接向 Pichai 汇报",
+    "tags": [
+      "Google"
+    ],
+    "impressions": 7381,
+    "likes": 30,
+    "retweets": 10,
+    "bookmarks": 47,
+    "date": "2026-12-01",
+    "url": "https://x.com/Michaelzsguo/status/2127604845565591794",
+    "text": "几个月前，谷歌 AI 团队经历了一场人事大变动：Demis Hassabis 交出 DeepMind 的日常管理，转任董事长及 Alphabet 首席科学家；Jeff Dean 等几位核心人物离职创业。原 CTO Koray Kavukcuoglu 接过重担，升任 DeepMind 高级副总裁，直接向 Pichai 汇报。\n\n当时，不少人觉得谷歌的 AI https://t.co/peMMclsbv6",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2055680018227871935",
     "title": "Official-site purchase and 75% off promotion through May 2026",
     "summary": "many of you asked how to get such a crazy price. I bought from their official site, nothing more needed",
@@ -13124,6 +13366,34 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2128855964191240701",
+    "title": "谢翌案更新14：人仍在押，被告方已递交放人通知",
+    "summary": "Eva Yi Xie谢翌事件更新 14：人依然在押， 但政府已经递了放人通知 今天早上谢翌案卷更新了，多了第 16 条：被告一方递的 Notice of Release（放人通知），针对的就是昨天法官下的第 15 条释放令. 递这份通知的是被告的律师 Christian Cooper，代表监狱长 Guadian 等三名被告",
+    "tags": [],
+    "impressions": 7233,
+    "likes": 11,
+    "retweets": 1,
+    "bookmarks": 7,
+    "date": "2026-12-04",
+    "url": "https://x.com/Michaelzsguo/status/2128855964191240701",
+    "text": "Eva Yi Xie谢翌事件更新 14：人依然在押， 但政府已经递了放人通知\n\n今天早上谢翌案卷更新了，多了第 16 条：被告一方递的 Notice of Release（放人通知），针对的就是昨天法官下的第 15 条释放令。递这份通知的是被告的律师 Christian Cooper，代表监狱长 Guadian 等三名被告。 https://t.co/tWzZGmcSpG https://t.co/RyV5b1FEhG",
+    "topics": [
+      "Politics & Society"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -13233,6 +13503,10 @@
     "bookmarks": 15,
     "date": "2026-11-24",
     "url": "https://x.com/Michaelzsguo/status/2125352685985550599",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Meta 首席 AI 官 Alexandr Wang 很早就意识到，自己那群竞赛圈的朋友可能成为下一个“PayPal 帮”。他很后悔当初没有逐一投资他们创办的公司。\n\n主持人问起，为什么 HRT 2015 年那届实习生后来出了这么多创业者。他说，大家从初中起就在数学和编程竞赛中相识，到一起实习时，早已是多年的好朋友。\n\n创办 https://t.co/BqjSNrnWxy https://t.co/foAvv65lKG",
     "topics": [
       "Business & Finance",
@@ -13245,10 +13519,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -13710,6 +13980,37 @@
     }
   },
   {
+    "id": "2128249097555509657",
+    "title": "Prompt Reportedly Used by Anthropic PMs",
+    "summary": "Prompt used by Anthropic PMs:",
+    "tags": [
+      "AI Tools",
+      "Claude"
+    ],
+    "impressions": 6440,
+    "likes": 62,
+    "retweets": 4,
+    "bookmarks": 109,
+    "date": "2026-12-02",
+    "url": "https://x.com/Michaelzsguo/status/2128249097555509657",
+    "text": "Prompt used by Anthropic PMs: https://t.co/zIOYavf8TS https://t.co/u7TlmPpkax",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2041619198196043790",
     "title": "猜测 Anthropic 对放出“恶魔”的顾虑，联想 Frankenstein",
     "summary": "估计Anthropic很害怕把这个“恶魔”放出笼子里来. 突然想起电影Frankenstein",
@@ -13753,6 +14054,10 @@
     "bookmarks": 16,
     "date": "2026-11-23",
     "url": "https://x.com/Michaelzsguo/status/2124987606412746958",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "随着 Gemini 4 Neon 逐渐走红，一个名字也开始进入更多人的视野：Varun Mohan。\n\n就像 Claude Code 有 @bcherny，OpenAI Codex 有 @thsottiaux，Grok Bot 有 Lauren Tan（@poteto），Varun Mohan 正逐渐成为 Google Antigravity 的门面人物。\n\nVarun 的履历相当亮眼。他毕业于 MIT，曾在自动驾驶公司 https://t.co/lZLTnEGNVe https://t.co/E7OSKmieZS",
     "topics": [
       "AI",
@@ -13765,10 +14070,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -14308,6 +14609,41 @@
     ],
     "languages": [
       "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2127976673735823514",
+    "title": "自称Mercor员工爆料向中国AI实验室出售模型思考轨迹",
+    "summary": "中国蒸馏模型的又一条途径？ 一个自称 Mercor 员工的账号爆料，Mercor 曾向中国 AI 实验室出售 OpenAI、Anthropic 和 Google 模型的思考轨迹（traces），并使用这些模型生成合成数据. 这位爆料者还称，美国前沿实验室为某项能力采购数据后，Mercor",
+    "tags": [
+      "OpenAI",
+      "Claude",
+      "Google",
+      "DeepSeek",
+      "Fine-tuning"
+    ],
+    "impressions": 5992,
+    "likes": 20,
+    "retweets": 3,
+    "bookmarks": 11,
+    "date": "2026-12-02",
+    "url": "https://x.com/Michaelzsguo/status/2127976673735823514",
+    "text": "中国蒸馏模型的又一条途径？\n\n一个自称 Mercor 员工的账号爆料，Mercor 曾向中国 AI 实验室出售 OpenAI、Anthropic 和 Google 模型的思考轨迹（traces），并使用这些模型生成合成数据。\n\n这位爆料者还称，美国前沿实验室为某项能力采购数据后，Mercor https://t.co/InWM1FWFke https://t.co/fkFDbRj0QC",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
@@ -15089,343 +15425,6 @@
     ],
     "languages": [
       "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2105406052137316489",
-    "title": "对谷歌最新模型命名含义的疑问",
-    "summary": "谷歌给最新的模型取这个名字， 几个意思？",
-    "tags": [
-      "Google"
-    ],
-    "impressions": 5351,
-    "likes": 2,
-    "retweets": 1,
-    "bookmarks": 2,
-    "date": "2026-09-30",
-    "url": "https://x.com/Michaelzsguo/status/2105406052137316489",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "谷歌给最新的模型取这个名字， 几个意思？ https://t.co/KfmnUFqbvW https://t.co/PijoPwAjy9",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2119135243613372536",
-    "title": "54岁张汉生自学AI制作红果短剧《持械入宋》",
-    "summary": "红果上大火的 AI 短剧《持械入宋》，总策划张汉生今年 54 岁. 去年 3 月，他才开始接触 AI 影视制作",
-    "tags": [
-      "AI Tools"
-    ],
-    "impressions": 5350,
-    "likes": 16,
-    "retweets": 2,
-    "bookmarks": 13,
-    "date": "2026-11-07",
-    "url": "https://x.com/Michaelzsguo/status/2119135243613372536",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "手搓AI， 终成正果！\n\n红果上大火的 AI 短剧《持械入宋》，总策划张汉生今年 54 岁。去年 3 月，他才开始接触 AI 影视制作。\n\n人过半百，重新学一门手艺。他起步的样子，和我们很多每天坐在电脑前学 AI 的人很像：一天花十几个小时，学提示词、试工具、反复生成，从几秒钟的视频开始练。 https://t.co/FvuMih43J3",
-    "topics": [
-      "AI",
-      "People & Stories"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2121964659452342391",
-    "title": "Lauren Tan 与 Roman Ugarte 谈 7 周做出 Grokbot 及 agent 实践",
-    "summary": "“土豆姐” Lauren Tan 和 Grok 产品经理 Roman Ugarte 来到 YC 的《Lightcone》，分享他们如何用 7 周时间，把 Grokbot 从第一行代码做到上线，以及他们怎样把 AI agent 用进公司的日常工作. 从他们的实践里，可以看到 agent 正在从写代码走向更多业务领域",
-    "tags": [
-      "AI Agents",
-      "Grok",
-      "AI Tools"
-    ],
-    "impressions": 5322,
-    "likes": 54,
-    "retweets": 8,
-    "bookmarks": 58,
-    "date": "2026-11-15",
-    "url": "https://x.com/Michaelzsguo/status/2121964659452342391",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "“土豆姐” Lauren Tan 和 Grok 产品经理 Roman Ugarte 来到 YC 的《Lightcone》，分享他们如何用 7 周时间，把 Grokbot 从第一行代码做到上线，以及他们怎样把 AI agent 用进公司的日常工作。\n\n从他们的实践里，可以看到 agent 正在从写代码走向更多业务领域。“软件工厂”（software https://t.co/63XaMjJOJ1 https://t.co/ORv8CJWpxA",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2125049087707730328",
-    "title": "DeepSeek 用华为国产芯片训练大模型据称不太顺利",
-    "summary": "DeepSeek用华为国产芯片训练大模型目前不太顺利. DeepSeek训练600B参数大模型的迭代速度要比别人慢1",
-    "tags": [
-      "DeepSeek",
-      "Hardware"
-    ],
-    "impressions": 5312,
-    "likes": 10,
-    "retweets": 0,
-    "bookmarks": 3,
-    "date": "2026-11-24",
-    "url": "https://x.com/Michaelzsguo/status/2125049087707730328",
-    "text": "DeepSeek用华为国产芯片训练大模型目前不太顺利。 DeepSeek训练600B参数大模型的迭代速度要比别人慢1.5到2个月。 https://t.co/kMnUh20EBv",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2044806974538195162",
-    "title": "东京旅行计划与单向街书店的期待",
-    "summary": "马上要去东京旅游几天， 看来单向街是必去了. 如果能偶遇仁兄， 那就更好了",
-    "tags": [],
-    "impressions": 5298,
-    "likes": 0,
-    "retweets": 0,
-    "bookmarks": 0,
-    "date": "2026-04-16",
-    "url": "https://x.com/michaelzsguo/status/2044806974538195162",
-    "text": "@turingou 马上要去东京旅游几天， 看来单向街是必去了。如果能偶遇仁兄， 那就更好了。",
-    "topics": [
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2057831204808745133",
-    "title": "ds4-agent benchmarks itself at 78.1 TPS",
-    "summary": "ds4-agent is so fast. I even asked it to write a script to benchmark itself",
-    "tags": [
-      "Local LLM",
-      "Model Research"
-    ],
-    "impressions": 5250,
-    "likes": 42,
-    "retweets": 4,
-    "bookmarks": 10,
-    "date": "2026-05-22",
-    "url": "https://x.com/michaelzsguo/status/2057831204808745133",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "ds4-agent is so fast.\n\nI even asked it to write a script to benchmark itself.\n\nIt did, then reported its own speed: 78.1 TPS.\n\nWow. @antirez (below video is played back at normal speed) https://t.co/2fz9PM6Q8a",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2051100042711224572",
-    "title": "用DeepSeek升级OpenClaw并评价其计划稳妥",
-    "summary": "DeepSeek 做事情很稳重. 我已经一个多月没有升级我的 OpenClaw 老龙虾🦞了",
-    "tags": [
-      "DeepSeek",
-      "Codex",
-      "Security"
-    ],
-    "impressions": 5231,
-    "likes": 21,
-    "retweets": 0,
-    "bookmarks": 6,
-    "date": "2026-05-04",
-    "url": "https://x.com/michaelzsguo/status/2051100042711224572",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "DeepSeek 做事情很稳重。\n我已经一个多月没有升级我的 OpenClaw 老龙虾🦞了。今天出了几个安全警报，不得不升级。平时这种活我都是交给 Codex 做，今天交给 DeepSeek 试了一下。\n看它做出来的计划，一下子就让人放心。那种感觉就像把工作交给一个你信任的同事。 https://t.co/opC10uNqhS https://t.co/ubKUh9oCOq",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2074685498765787414",
-    "title": "Lilian博客谈AI递归自我改进RSI话题",
-    "summary": "当Lilian发博客，所有的人都放下手上的活， 先读为快. AI未来将进入“递归自我改进”（Recursive Self-improvement， RSI）阶段",
-    "tags": [
-      "Model Research"
-    ],
-    "impressions": 5151,
-    "likes": 42,
-    "retweets": 8,
-    "bookmarks": 43,
-    "date": "2026-07-08",
-    "url": "https://x.com/Michaelzsguo/status/2074685498765787414",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "当Lilian发博客，所有的人都放下手上的活， 先读为快。\n\nAI未来将进入“递归自我改进”（Recursive Self-improvement， RSI）阶段。Lilian博客讲的就是这个现在很热的话题RSI。\n\n在博客中Lilian谈到：AI https://t.co/Lc7ZQWOMEP https://t.co/cRMo9psVhr",
-    "topics": [
-      "AI",
-      "Science"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2093493210395857372",
-    "title": "Deirdre Bosa十四年前求职信与麦克卢汉引用",
-    "summary": "现在找工作的简历和求职信，十有八九恐怕都是 AI 代劳了. 所以看到 CNBC 科技记者Deirdre Bosa 14 年前的求职信，我停下来认真读了两遍",
-    "tags": [],
-    "impressions": 5142,
-    "likes": 33,
-    "retweets": 3,
-    "bookmarks": 49,
-    "date": "2026-08-29",
-    "url": "https://x.com/Michaelzsguo/status/2093493210395857372",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "现在找工作的简历和求职信，十有八九恐怕都是 AI 代劳了。所以看到 CNBC 科技记者Deirdre Bosa 14 年前的求职信，我停下来认真读了两遍。\n\n那年她想去 CNBC 做科技记者，洋洋洒洒写了满满一篇求职信。开头没有俗套的说“我对这份工作充满热情”，而是直奔主题引用了麦克卢汉的一句话：\n\n“The medium is https://t.co/CfoCbWdLVU https://t.co/yyFXNGFL71",
-    "topics": [
-      "People & Stories",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2117973563256803698",
-    "title": "Canva 重组涉及 1,271 人的补偿方案",
-    "summary": "Canva 这裁员补偿，也太豪横了吧…… 就是那家澳大利亚起家的在线设计公司，很多人用它做 PPT、海报和社交媒体配图. 这次重组涉及 1,271 人，约占员工总数的 22%，包括裁员、转岗和搬迁",
-    "tags": [],
-    "impressions": 5137,
-    "likes": 18,
-    "retweets": 0,
-    "bookmarks": 7,
-    "date": "2026-11-04",
-    "url": "https://x.com/Michaelzsguo/status/2117973563256803698",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Canva 这裁员补偿，也太豪横了吧……\n\n就是那家澳大利亚起家的在线设计公司，很多人用它做 PPT、海报和社交媒体配图。这次重组涉及 1,271 人，约占员工总数的 22%，包括裁员、转岗和搬迁。\n\n对离开的员工，至少给 6 个月工资，公司配的 MacBook https://t.co/7GzupZzLsy https://t.co/XOUovnXKPj",
-    "topics": [
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2102176670572544383",
-    "title": "Muse个人Agent十二天安装量与8400万token使用",
-    "summary": "过去一周，我几乎每天都泡在 Muse 里，最后一看，居然已经用掉了 8400 万 token. 我原本还以为只是自己上头了",
-    "tags": [
-      "AI Agents",
-      "AI Tools"
-    ],
-    "impressions": 5123,
-    "likes": 2,
-    "retweets": 0,
-    "bookmarks": 5,
-    "date": "2026-09-21",
-    "url": "https://x.com/Michaelzsguo/status/2102176670572544383",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "过去一周，我几乎每天都泡在 Muse 里，最后一看，居然已经用掉了 8400 万 token。\n\n我原本还以为只是自己上头了。\n\nIt turns out I’m not alone.\n\n看看 Muse 上线头 12 天的数据，这款个人 Agent 的采用速度，可能比很多人想象得都更快。\n\nMuse 在 12 天内获得了 280 万次安装。作为对比，ChatGPT https://t.co/26EoTewTgf https://t.co/MKmrBjDx0N",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
