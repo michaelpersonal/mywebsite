@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻婆豆腐 · House of Málà — a scroll that cooks</title>
+<meta name="description" content="Scroll to cook a bowl of mapo tofu, step by step: cut, blanch, bloom the oil, simmer, 麻·辣·烫.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Playfair+Display:ital,wght@0,500;0,800;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* tokens — page bg equals the backdrops' edge colour */
+:root{
+  --bg:#161211;            /* dark slate, matched to the backdrop edges */
+  --fg:#f2e9dc;            /* warm off-white */
+  --muted:rgba(242,233,220,.62);
+  --line:rgba(242,233,220,.14);
+  --accent:#a9c37f;        /* green-onion green: eyebrow, rail active */
+  --oil:#b3402a;           /* deep red-oil: CTA fill */
+  --ease-out-expo:cubic-bezier(.16,1,.3,1);
+  --ease-reveal:cubic-bezier(.25,.1,.25,1);
+  --serif-en:"Playfair Display",Georgia,serif;
+  --serif-zh:"Noto Serif SC","Songti SC",serif;
+  --sans:"Inter",-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+html,body{background:var(--bg);color:var(--fg)}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+::selection{background:rgba(179,64,42,.55);color:#fff}
+img{-webkit-user-drag:none;user-select:none}
+
+/* ---- grain over everything ---- */
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+
+/* ---- header ---- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:34px;
+  padding:20px clamp(20px,4vw,56px);color:var(--fg)}
+.wordmark{font-family:var(--serif-zh);font-weight:900;font-size:19px;letter-spacing:.06em;text-decoration:none;color:var(--fg)}
+.wordmark em{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:15px;letter-spacing:.02em;color:var(--muted);margin-left:8px}
+nav{display:flex;gap:26px;margin-left:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:13.5px;font-weight:500;letter-spacing:.02em;transition:color .25s}
+nav a:hover{color:var(--fg)}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 20px;border-radius:999px;
+  background:var(--oil);color:#fff;font-size:13.5px;font-weight:600;text-decoration:none;letter-spacing:.02em;
+  box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .2s var(--ease-out-expo),box-shadow .2s}
+.pill:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(179,64,42,.35)}
+.pill .arr{transition:transform .25s}
+.pill:hover .arr{transform:translateX(2px)}
+@media (max-width:760px){nav{display:none}}
+
+/* ---- dot rail ---- */
+.rail{position:fixed;right:clamp(14px,2.6vw,38px);top:50%;transform:translateY(-50%);z-index:50;
+  display:flex;flex-direction:column;align-items:center}
+.rail a{display:flex;flex-direction:column;align-items:center;text-decoration:none}
+.rail .n{font-family:var(--serif-en);font-size:10.5px;letter-spacing:.14em;color:rgba(242,233,220,.55);
+  writing-mode:vertical-rl;transform:rotate(180deg);margin:2px 0}
+.rail .d{width:6px;height:6px;border-radius:50%;background:rgba(242,233,220,.22);margin:7px 0;transition:background .3s,transform .3s}
+.rail a.on .d{background:var(--accent);transform:scale(1.5)}
+.rail a.on .n{color:var(--accent);opacity:1}
+@media (max-width:760px){.rail{display:none}}
+
+/* ---- shared stage chrome ---- */
+section{position:relative}
+#s01{z-index:1}#s02{z-index:2}#s03{z-index:3}#s04{z-index:4}#s05{z-index:5}#s06{z-index:6}
+.stage{position:sticky;top:0;height:100vh;height:100dvh;min-height:620px;overflow:hidden;isolation:isolate;
+  background:var(--bg);opacity:var(--in,1)}
+.eyebrow{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);
+  text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.h-zh{font-family:var(--serif-zh);font-weight:900;font-size:clamp(2.6rem,6.2vw,5.6rem);line-height:1.04;letter-spacing:.02em;margin:0;
+  text-shadow:0 16px 38px rgba(0,0,0,.32)}
+.h-en{font-family:var(--serif-en);font-weight:800;font-size:clamp(2.9rem,7.2vw,6.6rem);line-height:.92;letter-spacing:-.015em;margin:0;
+  text-shadow:0 16px 38px rgba(0,0,0,.32)}
+.num{position:absolute;left:clamp(20px,4vw,56px);bottom:clamp(24px,5vh,52px);z-index:20;
+  font-family:var(--serif-en);font-weight:500;font-size:clamp(3rem,7vw,6rem);line-height:1;color:var(--fg);opacity:.92;
+  text-shadow:0 10px 30px rgba(0,0,0,.35)}
+.copy{width:min(330px,86vw)}
+.copy p{margin:0;color:rgba(242,233,220,.85);font-size:15px;line-height:1.62;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.copy .zh{color:var(--fg);font-family:var(--serif-zh);font-weight:600;font-size:13.5px;letter-spacing:.04em;display:block;margin-bottom:10px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.layer{position:absolute;display:block;pointer-events:none;will-change:transform,opacity;max-width:none}
+/* steam is rendered on black and composited additively — no keying artifacts */
+.layer.steam{mix-blend-mode:screen}
+.bg{inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+/* the plate: one box with the backdrop's own aspect, scaled to cover the stage.
+   Every scene layer lives inside it and is placed in % of the backdrop, so it stays
+   on the same spot of the picture at any window shape. */
+.plate{position:absolute;left:50%;top:50%;z-index:0;aspect-ratio:var(--ar,1.7778);
+  width:max(100%,calc(max(100vh,620px)*var(--ar,1.7778)));transform:translate(-50%,-50%)}
+.plate .full-frame{inset:0;width:100%;height:100%}
+/* pieces poured into a pot/wok/bowl: masked to (everything above the rim line) + (the
+   rim ellipse), so the near rim hides whatever has dropped below it */
+.pour{position:absolute;inset:0;-webkit-mask-size:100% 100%;mask-size:100% 100%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.piece{position:absolute;display:block;pointer-events:none;will-change:transform,opacity;opacity:0;
+  filter:drop-shadow(0 4px 5px rgba(0,0,0,.45))}
+@media (max-width:760px){.plate{width:150vw;top:60%}}
+.head-wrap{position:absolute;left:clamp(20px,4vw,56px);top:clamp(96px,17vh,190px);z-index:12;max-width:min(560px,60vw)}
+.head-wrap .eyebrow{display:block;margin-bottom:18px}
+.head-wrap .h-en{margin-top:14px}
+.copy-wrap{position:absolute;right:clamp(56px,7vw,120px);bottom:clamp(96px,16vh,170px);z-index:12}
+
+/* reveal for non-stage elements */
+.js [data-reveal]{opacity:0;transform:translate3d(0,var(--y,26px),0);
+  transition:opacity var(--dur,.8s) var(--ease-reveal) var(--d,0s),transform var(--dur,.8s) var(--ease-reveal) var(--d,0s)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
+
+/* ---- per-section runway heights ---- */
+#s01{height:calc(100vh + 2400px)}
+#s02{height:calc(100vh + 2250px)}
+#s03{height:calc(100vh + 3400px)}
+#s04{height:calc(100vh + 2950px)}
+#s05{height:calc(100vh + 2500px)}
+#s06{height:calc(100vh + 1800px)}
+/* overlap: the next stage pins 300px before this one lets go and fades in over it */
+#s02,#s03,#s04,#s05,#s06{margin-top:calc(-1 * max(100vh,620px) - 300px)}
+/* phones keep the same runways: the choreography is timed in scroll px */
+
+/* ============ 01 · CUT IT SOFT ============ */
+#s01 .stage{--drop:0px;--drop-r:0deg;--sqy:1;--cl-y:-70vh;--cl-r:-16deg;--cl-o:0;
+  --block-o:0;--cubes-o:0;--scat-o:0;--scat-s:1;--copy-o:0;--copy-y:34px;--outro-o:1;--outro-y:0px}
+#s01 .scene{position:absolute;inset:0;z-index:5}
+#s01 .tofu-block{left:48.5%;top:62%;width:26%;z-index:6;opacity:var(--block-o);
+  transform:translate(-50%,calc(-100% + var(--drop))) rotate(var(--drop-r)) scaleY(var(--sqy));transform-origin:50% 100%}
+#s01 .cubes{left:48.5%;top:62%;width:34%;z-index:6;opacity:var(--cubes-o);
+  transform:translate(-50%,-88%) scale(var(--scat-s));transform-origin:50% 100%}
+#s01 .cubes-scatter{left:48.5%;top:62%;width:42%;z-index:6;opacity:var(--scat-o);
+  transform:translate(-50%,-88%) scale(1.05);transform-origin:50% 100%}
+#s01 .cleaver{left:48.5%;top:62%;width:34%;z-index:8;opacity:var(--cl-o);
+  transform:translate(-50%,calc(-150% + var(--cl-y))) rotate(var(--cl-r));transform-origin:78% 30%}
+@media (max-width:760px){
+  #s01 .head-wrap{top:84px;max-width:86vw}
+  #s01 .h-zh{font-size:2.2rem}#s01 .h-en{font-size:2.5rem}
+  #s01 .copy-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:64px}
+  #s01 .copy p{font-size:13.5px}
+  #s01 .num{bottom:20px;font-size:2.6rem}
+}
+
+/* ============ 02 · BLANCH ============ */
+#s02 .stage{--head-o:0;--head-y:40px;--landed-o:0;
+  --steam-o:0;--steam-y:0px;--steam-s:.9;--copy-o:0;--copy-y:34px;--outro-o:1;--outro-y:0px}
+#s02 .scene{position:absolute;inset:0;z-index:5}
+#s02 .head-wrap{opacity:var(--head-o);transform:translateY(var(--head-y))}
+#s02 .landed{z-index:1;opacity:var(--landed-o)}
+#s02 .steam{left:52%;top:14%;width:17%;z-index:7;opacity:calc(var(--steam-o)*var(--outro-o));
+  transform:translate(-50%,var(--steam-y)) scale(var(--steam-s));transform-origin:50% 100%}
+#s02 .copy-wrap{opacity:var(--copy-o);transform:translateY(var(--copy-y))}
+@media (max-width:760px){
+  #s02 .head-wrap{top:84px;max-width:86vw}
+  #s02 .h-zh{font-size:2.2rem}#s02 .h-en{font-size:2.5rem}
+  #s02 .copy-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:64px}
+  #s02 .copy p{font-size:13.5px}
+  #s02 .num{bottom:20px;font-size:2.6rem}
+}
+
+/* ============ 03 · BLOOM THE OIL ============ */
+#s03 .stage{--head-o:0;--head-y:40px;--mince-o:0;--b1-o:0;--b2-o:0;--b3-o:0;
+  --sp-o:0;--sp-y:-50vh;--sp-r:-24deg;--copy-o:0;--copy-y:34px;--outro-o:1;--outro-y:0px}
+#s03 .scene{position:absolute;inset:0;z-index:5}
+#s03 .head-wrap{opacity:var(--head-o);transform:translateY(var(--head-y))}
+/* full-frame crossfades: raw → browned-1 → browned-2 → browned-3 share one wok and light */
+#s03 .mince{z-index:6;opacity:var(--mince-o)}
+#s03 .browned1{z-index:7;opacity:var(--b1-o)}
+#s03 .browned2{z-index:8;opacity:var(--b2-o)}
+#s03 .browned3{z-index:9;opacity:var(--b3-o)}
+#s03 .pour{z-index:10}
+#s03 .spoon{left:60%;top:34%;width:24%;z-index:11;opacity:var(--sp-o);
+  transform:translate(-50%,var(--sp-y)) rotate(var(--sp-r));transform-origin:80% 20%}
+#s03 .copy-wrap{opacity:var(--copy-o);transform:translateY(var(--copy-y))}
+@media (max-width:760px){
+  #s03 .head-wrap{top:84px;max-width:86vw}
+  #s03 .h-zh{font-size:2.2rem}#s03 .h-en{font-size:2.5rem}
+  #s03 .copy-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:64px}
+  #s03 .copy p{font-size:13.5px}
+  #s03 .num{bottom:20px;font-size:2.6rem}
+}
+
+/* ============ 04 · SIMMER ============ */
+#s04 .stage{--head-o:0;--head-y:40px;--sl-o:0;--sl-y:-46vh;
+  --thin-o:0;--gloss-o:0;--copy-o:0;--copy-y:34px;--outro-o:1;--outro-y:0px}
+#s04 .scene{position:absolute;inset:0;z-index:5}
+#s04 .head-wrap{opacity:var(--head-o);transform:translateY(var(--head-y))}
+#s04 .pour{z-index:6}
+#s04 .thin{z-index:7;opacity:var(--thin-o)}
+#s04 .gloss{z-index:8;opacity:var(--gloss-o)}
+/* the pitcher sits so its stream ends on the sauce; masked like the pieces */
+#s04 .pour.pitcher{z-index:9}
+#s04 .slurry{left:46.3%;top:3.8%;width:14%;opacity:var(--sl-o);transform:translateY(var(--sl-y))}
+#s04 .copy-wrap{opacity:var(--copy-o);transform:translateY(var(--copy-y))}
+@media (max-width:760px){
+  #s04 .head-wrap{top:84px;max-width:86vw}
+  #s04 .h-zh{font-size:2.2rem}#s04 .h-en{font-size:2.5rem}
+  #s04 .copy-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:64px}
+  #s04 .copy p{font-size:13.5px}
+  #s04 .num{bottom:20px;font-size:2.6rem}
+}
+
+/* ============ 05 · 麻 · 辣 · 烫 ============ */
+#s05 .stage{--head-o:0;--head-y:40px;--full-o:0;--garnish-o:0;
+  --steam-o:0;--steam-y:0px;--copy-o:0;--copy-y:34px;--outro-o:1;--outro-y:0px}
+#s05 .scene{position:absolute;inset:0;z-index:5}
+#s05 .head-wrap{opacity:var(--head-o);transform:translateY(var(--head-y))}
+#s05 .full{z-index:6;opacity:var(--full-o)}
+#s05 .garnish{z-index:7;opacity:var(--garnish-o)}
+#s05 .pour{z-index:8}
+#s05 .steam{left:50%;top:10%;width:17%;z-index:8;opacity:calc(var(--steam-o)*var(--outro-o));
+  transform:translate(-50%,var(--steam-y));transform-origin:50% 100%}
+#s05 .copy-wrap{opacity:var(--copy-o);transform:translateY(var(--copy-y))}
+@media (max-width:760px){
+  #s05 .head-wrap{top:84px;max-width:86vw}
+  #s05 .h-zh{font-size:2.2rem}#s05 .h-en{font-size:2.5rem}
+  #s05 .copy-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:64px}
+  #s05 .copy p{font-size:13.5px}
+  #s05 .num{bottom:20px;font-size:2.6rem}
+}
+
+/* ============ 06 · 麻婆豆腐 ============ */
+#s06 .stage{--head-o:0;--head-y:46px;--ghost-o:0;--card1:0;--card2:0;--card3:0;--chili-o:0;--cta-o:0;--cta-y:30px}
+#s06 .ghost{right:-6vw;top:6vh;width:min(58vw,900px);z-index:1;opacity:calc(var(--ghost-o)*.16);
+  transform:scale(1.06);filter:saturate(.8)}
+#s06 .head-wrap{opacity:var(--head-o);transform:translateY(var(--head-y));max-width:min(720px,72vw)}
+#s06 .h-zh{font-size:clamp(3.4rem,9vw,8.2rem)}
+#s06 .cards{position:absolute;left:clamp(20px,4vw,56px);bottom:clamp(110px,20vh,210px);z-index:12;
+  display:flex;gap:14px;flex-wrap:wrap}
+.card{width:172px;padding:18px 18px 16px;border-radius:22px;background:rgba(22,18,17,.72);
+  border:1px solid var(--line);backdrop-filter:blur(10px);box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.card .t{font-family:var(--serif-zh);font-weight:900;font-size:1.7rem;line-height:1;color:var(--fg)}
+.card .e{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:.95rem;color:var(--accent);margin-top:6px;display:block}
+.card p{margin:8px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5}
+.card.c1{opacity:var(--card1);transform:translateY(calc((1 - var(--card1))*46px))}
+.card.c2{opacity:var(--card2);transform:translateY(calc((1 - var(--card2))*46px))}
+.card.c3{opacity:var(--card3);transform:translateY(calc((1 - var(--card3))*46px))}
+#s06 .chili{right:clamp(70px,10vw,160px);bottom:clamp(90px,14vh,150px);width:clamp(140px,16vw,260px);z-index:7;opacity:var(--chili-o)}
+#s06 .cta-wrap{position:absolute;right:clamp(56px,7vw,120px);bottom:clamp(96px,16vh,170px);z-index:12;
+  opacity:var(--cta-o);transform:translateY(var(--cta-y))}
+footer{position:relative;z-index:7;background:var(--bg);padding:56px clamp(20px,4vw,56px) 72px;
+  display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line)}
+footer .zh{font-family:var(--serif-zh);font-weight:900;font-size:1.2rem}
+footer p{margin:0;color:var(--muted);font-size:13px}
+@media (max-width:760px){
+  #s06 .head-wrap{top:84px;max-width:86vw}
+  #s06 .h-zh{font-size:3rem}
+  #s06 .cards{bottom:150px;gap:10px}
+  .card{width:calc(33.3% - 8px);min-width:104px;padding:12px}
+  .card .t{font-size:1.2rem}
+  .card p{display:none}
+  #s06 .cta-wrap{right:auto;left:clamp(20px,4vw,56px);bottom:56px}
+  #s06 .chili{width:24vw;right:20px;bottom:120px}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header>
+  <a class="wordmark" href="#s01">麻婆豆腐<em>House of Málà</em></a>
+  <nav aria-label="primary">
+    <a href="#s01">起源 Origin</a>
+    <a href="#s03">步骤 Steps</a>
+    <a href="#s06">到店 Visit</a>
+  </nav>
+  <a class="pill" href="#s06">开饭 <span class="arr">→</span></a>
+</header>
+
+<div class="rail" aria-label="steps">
+  <a href="#s01" class="on" data-rail="0"><span class="n">01</span><span class="d"></span></a>
+  <a href="#s02" data-rail="1"><span class="n">02</span><span class="d"></span></a>
+  <a href="#s03" data-rail="2"><span class="n">03</span><span class="d"></span></a>
+  <a href="#s04" data-rail="3"><span class="n">04</span><span class="d"></span></a>
+  <a href="#s05" data-rail="4"><span class="n">05</span><span class="d"></span></a>
+  <a href="#s06" data-rail="5"><span class="n">06</span><span class="d"></span></a>
+</div>
+
+<!-- ============ 01 · CUT IT SOFT ============ -->
+<section id="s01" aria-label="第一步 · Cut it soft">
+  <div class="stage">
+    <div class="plate" style="--ar:1.75">
+      <img class="layer bg" src="assets/bg-board.webp" alt="Dark slate surface with a walnut cutting board, warm side light">
+      <div class="scene">
+        <img class="layer tofu-block" src="assets/tofu-block.webp" alt="A block of soft silken tofu">
+        <img class="layer cubes" src="assets/cubes.webp" alt="Even 2 cm tofu cubes">
+        <img class="layer cubes-scatter" src="assets/cubes-scatter.webp" alt="Tofu cubes scattered after the cut">
+        <img class="layer cleaver" src="assets/cleaver.webp" alt="A Chinese cleaver coming down">
+      </div>
+    </div>
+    <div class="head-wrap">
+      <span class="eyebrow" data-reveal>四川 · Chengdu, 1862</span>
+      <h2 class="h-zh" data-reveal style="--d:.08s">一刀一块</h2>
+      <p class="h-en" data-reveal style="--d:.16s">CUT IT<br>SOFT.</p>
+    </div>
+    <div class="copy-wrap">
+      <div class="copy">
+        <span class="zh">嫩豆腐要稳刀：一块，两厘米见方。</span>
+        <p>Silken tofu takes a steady hand. One clean stroke of the cleaver and the block falls into even cubes — no crumble, no rush.</p>
+      </div>
+    </div>
+    <div class="num" aria-hidden="true">01</div>
+  </div>
+</section>
+
+<!-- ============ 02 · BLANCH ============ -->
+<section id="s02" aria-label="第二步 · Blanch">
+  <div class="stage">
+    <div class="plate">
+      <img class="layer bg" src="assets/bg-pot.webp" alt="Cast-iron pot of simmering water on dark slate" loading="lazy" decoding="async">
+      <img class="layer bg landed" src="assets/pot-tofu.webp" alt="Tofu cubes floating in the pot" loading="lazy" decoding="async">
+      <div class="scene">
+        <!-- image px of the 2048x1152 backdrop: rim = the pot's lip, land = the water -->
+        <div class="pour" data-rim="1062 485 482 150" data-land="1050 528 330 62"></div>
+      </div>
+      <!-- outside .scene: transform there would isolate the screen blend from the backdrop -->
+      <img class="layer steam" src="assets/steam.webp" alt="Steam rising from the pot" loading="lazy" decoding="async">
+    </div>
+    <div class="head-wrap">
+      <span class="eyebrow">第二步 · The first water</span>
+      <h2 class="h-zh">焯水</h2>
+      <p class="h-en">BLANCH.</p>
+    </div>
+    <div class="copy-wrap">
+      <div class="copy">
+        <span class="zh">盐水微沸，豆腐丁下去十五秒，嫩而不散。</span>
+        <p>Salted water at a bare simmer. Fifteen seconds firms the cubes so they survive the sauce — tender, still whole.</p>
+      </div>
+    </div>
+    <div class="num" aria-hidden="true">02</div>
+  </div>
+</section>
+
+<!-- ============ 03 · BLOOM THE OIL ============ -->
+<section id="s03" aria-label="第三步 · Bloom the oil">
+  <div class="stage">
+    <div class="plate">
+      <img class="layer bg" src="assets/bg-wok.webp" alt="Black wok over a low flame on dark slate" loading="lazy" decoding="async">
+      <div class="scene">
+        <img class="layer full-frame mince" src="assets/mince-raw.webp" alt="Raw minced pork in the wok" loading="lazy" decoding="async">
+        <img class="layer full-frame browned1" src="assets/browned-1.webp" alt="The mince browning" loading="lazy" decoding="async">
+        <img class="layer full-frame browned2" src="assets/browned-2.webp" alt="Doubanjiang blooming the oil red" loading="lazy" decoding="async">
+        <img class="layer full-frame browned3" src="assets/browned-3.webp" alt="Garlic, ginger and black beans on the red mince" loading="lazy" decoding="async">
+        <div class="pour" data-rim="1005 500 440 143" data-land="1030 588 170 52"></div>
+        <img class="layer spoon" src="assets/doubanjiang.webp" alt="A spoon of Pixian doubanjiang" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="head-wrap">
+      <span class="eyebrow">第三步 · The red comes late</span>
+      <h2 class="h-zh">红油</h2>
+      <p class="h-en">BLOOM<br>THE OIL.</p>
+    </div>
+    <div class="copy-wrap">
+      <div class="copy">
+        <span class="zh">小火煸香肉末，一勺郫县豆瓣，红油慢慢醒来。</span>
+        <p>Mince fries until nutty, then a spoon of Pixian doubanjiang hits the hot oil, and the whole wok turns red.</p>
+      </div>
+    </div>
+    <div class="num" aria-hidden="true">03</div>
+  </div>
+</section>
+
+<!-- ============ 04 · SIMMER ============ -->
+<section id="s04" aria-label="第四步 · Simmer">
+  <div class="stage">
+    <div class="plate">
+      <img class="layer bg" src="assets/browned-3.webp" alt="The red wok with bloomed oil" loading="lazy" decoding="async">
+      <div class="scene">
+        <div class="pour" data-rim="1005 500 440 143" data-land="1040 585 230 70"></div>
+        <img class="layer full-frame thin" src="assets/sauce-thin.webp" alt="Tofu simmering in a thin red sauce" loading="lazy" decoding="async">
+        <img class="layer full-frame gloss" src="assets/sauce-glossy.webp" alt="The sauce turned glossy" loading="lazy" decoding="async">
+        <div class="pour pitcher" data-rim="1005 500 440 143">
+          <img class="layer slurry" src="assets/slurry.webp" alt="Cornstarch slurry pouring in" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="head-wrap">
+      <span class="eyebrow">第四步 · Let it bubble</span>
+      <h2 class="h-zh">下豆腐</h2>
+      <p class="h-en">SIMMER.</p>
+    </div>
+    <div class="copy-wrap">
+      <div class="copy">
+        <span class="zh">豆腐回锅，高汤小煨，分三次勾芡，汁浓油亮。</span>
+        <p>The cubes slide back into the red. Stock, a gentle simmer, three passes of slurry — until the sauce turns to lacquer.</p>
+      </div>
+    </div>
+    <div class="num" aria-hidden="true">04</div>
+  </div>
+</section>
+
+<!-- ============ 05 · 麻 · 辣 · 烫 ============ -->
+<section id="s05" aria-label="第五步 · Numbing, hot, searing">
+  <div class="stage">
+    <div class="plate">
+      <img class="layer bg" src="assets/bg-bowl-empty.webp" alt="Empty white porcelain bowl on dark slate" loading="lazy" decoding="async">
+      <div class="scene">
+        <img class="layer full-frame full" src="assets/bowl-full.webp" alt="The bowl filled with mapo tofu" loading="lazy" decoding="async">
+        <img class="layer full-frame garnish" src="assets/bowl-garnish.webp" alt="Sichuan peppercorn and green onion on top" loading="lazy" decoding="async">
+        <div class="pour" data-rim="1022 506 596 232" data-land="1030 560 300 95"></div>
+      </div>
+      <!-- outside .scene so the screen blend reaches the backdrop -->
+      <img class="layer steam" src="assets/steam.webp" alt="Steam rising from the bowl" loading="lazy" decoding="async">
+    </div>
+    <div class="head-wrap">
+      <span class="eyebrow">第五步 · Three words, one bowl</span>
+      <h2 class="h-zh">麻 · 辣 · 烫</h2>
+      <p class="h-en">NUMB · HOT ·<br>SEARING.</p>
+    </div>
+    <div class="copy-wrap">
+      <div class="copy">
+        <span class="zh">起锅，撒花椒末与葱花。趁烫。</span>
+        <p>Ground roasted 花椒 and green onion over the top. Serve it searing — 烫 is half the flavour.</p>
+      </div>
+    </div>
+    <div class="num" aria-hidden="true">05</div>
+  </div>
+</section>
+
+<!-- ============ 06 · 麻婆豆腐 ============ -->
+<section id="s06" aria-label="成碗 · The bowl">
+  <div class="stage">
+    <img class="layer bg" src="assets/bg-table.webp" alt="The finished bowl of mapo tofu beside a bowl of rice" loading="lazy" decoding="async">
+    <img class="layer ghost" src="assets/hero-top.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    <img class="layer chili" src="assets/chili-dried.webp" alt="Dried chilies" loading="lazy" decoding="async">
+    <div class="head-wrap">
+      <span class="eyebrow">最后一碗 · The bowl</span>
+      <h2 class="h-zh">麻婆豆腐</h2>
+    </div>
+    <div class="cards" aria-label="three qualities">
+      <div class="card c1"><span class="t">麻</span><span class="e">numbing</span><p>Roasted 花椒, ground at the last moment. A tingle that arrives first.</p></div>
+      <div class="card c2"><span class="t">辣</span><span class="e">hot</span><p>Chili bloomed slowly in red oil — deep, not sharp.</p></div>
+      <div class="card c3"><span class="t">烫</span><span class="e">searing</span><p>The seal on top holds the heat. Eat it before it stops hissing.</p></div>
+    </div>
+    <div class="cta-wrap">
+      <a class="pill" href="#s01">再做一碗 <span class="arr">↑</span></a>
+    </div>
+    <div class="num" aria-hidden="true">06</div>
+  </div>
+</section>
+
+<footer>
+  <span class="zh">麻婆豆腐</span>
+  <p>House of Málà — a scroll that cooks. 麻 · 辣 · 烫</p>
+</footer>
+
+<script>
+(() => {
+  /* staggered text reveals outside the stages */
+  const revealIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); revealIO.unobserve(e.target); }
+  }), { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el) => revealIO.observe(el));
+
+  /* rail active state */
+  const railLinks = [...document.querySelectorAll('.rail a')];
+  const secIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) {
+      const i = +e.target.id.slice(1) - 1;
+      railLinks.forEach((a, j) => a.classList.toggle('on', j === i));
+    }
+  }), { threshold: 0.5 });
+  document.querySelectorAll('section[id]').forEach((sec) => secIO.observe(sec));
+
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const smoothstep = (e0, e1, v) => { const x = clamp((v - e0) / (e1 - e0)); return x * x * (3 - 2 * x); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const segment = (s, a, b, c, d) => { const enter = smoothstep(a, b, s), exit = smoothstep(c, d, s); return { enter, exit, active: enter * (1 - exit) }; };
+  const stepped = (p, n) => Math.round(clamp(p) * n) / n; /* the reference's stepwise browning */
+
+  function runner(id, fn) {
+    const section = document.getElementById(id);
+    const stage = section.querySelector('.stage');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    /* snap: deterministic capture mode (?snap=1 or injected) */
+    const snap = typeof window !== "undefined" && (window.__mapoSnap === true || new URLSearchParams(location.search).has('snap'));
+    const set = (k, v) => stage.style.setProperty(k, v);
+    let target = 0, smooth = 0, init = false, pending = false;
+
+    function update() {
+      pending = false;
+      const rm = reduce.matches || snap;
+      target = clamp(-section.getBoundingClientRect().top, 0, section.offsetHeight - innerHeight);
+      smooth = (!init || rm) ? target : lerp(smooth, target, 0.14);
+      init = true;
+      if (Math.abs(smooth - target) < 0.08) smooth = target;
+      fn(smooth, set, { smoothstep, segment, stepped });
+      if (Math.abs(smooth - target) > 0.08) requestTick();
+    }
+    function requestTick() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+    addEventListener('scroll', requestTick, { passive: true });
+    addEventListener('resize', requestTick);
+    requestTick();
+  }
+
+  /* ---- 01 · CUT IT SOFT ---- */
+  runner('s01', (s, set, { smoothstep }) => {
+    const drop = smoothstep(150, 700, s);
+    const chopIn = smoothstep(800, 1080, s);
+    const land = smoothstep(1080, 1180, s);
+    const lift = smoothstep(1240, 1500, s);
+    const clY = (-70 + chopIn * 58 + land * 6 - lift * 74);
+    const clR = -16 + chopIn * 10 + land * 5;
+    const clO = smoothstep(780, 860, s) * (1 - smoothstep(1420, 1520, s));
+    const squash = 1 - land * (1 - lift) * 0.05;
+    const swap = smoothstep(1180, 1320, s);
+    const scatter = smoothstep(1380, 1760, s);
+    const blockO = smoothstep(60, 200, s) * (1 - swap);
+    const cubesO = swap * (1 - scatter);
+    const copy = smoothstep(1650, 2050, s);
+    const outro = smoothstep(3000, 3200, s);
+    set('--drop', `${((1 - drop) * -78).toFixed(2)}vh`);
+    set('--drop-r', `${((1 - drop) * -7).toFixed(2)}deg`);
+    set('--sqy', squash.toFixed(4));
+    set('--cl-y', `${clY.toFixed(2)}vh`);
+    set('--cl-r', `${clR.toFixed(2)}deg`);
+    set('--cl-o', clO.toFixed(3));
+    set('--block-o', blockO.toFixed(3));
+    set('--cubes-o', cubesO.toFixed(3));
+    set('--scat-o', scatter.toFixed(3));
+    set('--scat-s', (1 + scatter * 0.03).toFixed(4));
+    set('--copy-o', copy.toFixed(3));
+    set('--copy-y', `${((1 - copy) * 34).toFixed(1)}px`);
+    set('--outro-o', (1 - outro).toFixed(3));
+    set('--outro-y', `${(outro * 60).toFixed(1)}px`);
+  });
+
+  /* ---- pour: pieces dropped one by one onto spots inside a pot / wok / bowl ----
+     Coordinates are image px of the 2048x1152 backdrop the .pour sits on. The mask shows
+     everything above the rim's centre line plus the rim ellipse, so the near rim hides
+     what has dropped below it. Pieces come from assets/pieces.py. */
+  const PW = 2048, PH = 1152;
+  const PIECES = {"cube": [["cube-00.webp", 142, 142]], "arom": [["arom-00.webp", 85, 61], ["arom-01.webp", 63, 56], ["arom-02.webp", 66, 49], ["arom-03.webp", 47, 32], ["arom-04.webp", 40, 43], ["arom-05.webp", 50, 30], ["arom-06.webp", 44, 35], ["arom-07.webp", 37, 28], ["arom-08.webp", 34, 43], ["arom-09.webp", 38, 27], ["arom-10.webp", 26, 25]], "pepper": [["pepper-00.webp", 63, 63], ["pepper-01.webp", 63, 63], ["pepper-02.webp", 63, 63], ["pepper-03.webp", 63, 63], ["pepper-04.webp", 63, 63], ["pepper-05.webp", 63, 63], ["pepper-06.webp", 63, 63], ["pepper-07.webp", 63, 63], ["pepper-08.webp", 63, 63], ["pepper-09.webp", 63, 63], ["pepper-10.webp", 63, 63], ["pepper-11.webp", 63, 63], ["pepper-12.webp", 63, 63], ["pepper-13.webp", 63, 63], ["pepper-14.webp", 63, 63], ["pepper-15.webp", 63, 63], ["pepper-16.webp", 63, 63], ["pepper-17.webp", 63, 63], ["pepper-18.webp", 63, 63], ["pepper-19.webp", 63, 63], ["pepper-20.webp", 63, 63], ["pepper-21.webp", 63, 63], ["pepper-22.webp", 63, 63], ["pepper-23.webp", 63, 63], ["pepper-24.webp", 63, 63], ["pepper-25.webp", 63, 63], ["pepper-26.webp", 63, 63], ["pepper-27.webp", 63, 63], ["pepper-28.webp", 63, 63], ["pepper-29.webp", 63, 63]], "onion": [["onion-00.webp", 58, 65], ["onion-01.webp", 51, 68], ["onion-02.webp", 29, 46], ["onion-03.webp", 46, 42], ["onion-04.webp", 58, 31], ["onion-05.webp", 44, 31], ["onion-06.webp", 48, 30], ["onion-07.webp", 47, 19], ["onion-08.webp", 43, 19], ["onion-09.webp", 27, 39]]};
+  const rng = (seed) => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const nums = (v) => v.split(' ').map(Number);
+
+  function rimMask(el) {
+    const [cx, cy, rx, ry] = nums(el.dataset.rim);
+    const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${PW} ${PH}' preserveAspectRatio='none'>` +
+      `<rect width='${PW}' height='${cy}' fill='white'/><ellipse cx='${cx}' cy='${cy}' rx='${rx}' ry='${ry}' fill='white'/></svg>`;
+    const url = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+    el.style.webkitMaskImage = url; el.style.maskImage = url;
+  }
+
+  /* kinds: [[kind, count, scale]]; t0..t1: scroll px over which drops start; dur: scroll px per fall */
+  function pour(el, { kinds, seed, t0, t1, dur = 280, drop = 1100 }) {
+    rimMask(el);
+    const [cx, cy, rx, ry] = nums(el.dataset.land);
+    const r = rng(seed), list = [];
+    kinds.forEach(([kind, count, k]) => {
+      for (let i = 0; i < count; i++) {
+        const [file, w] = PIECES[kind][i % PIECES[kind].length];
+        const a = r() * Math.PI * 2, d = Math.sqrt(r());
+        list.push({ file, w: w * k * (0.85 + r() * 0.3), x: cx + d * rx * Math.cos(a), y: cy + d * ry * Math.sin(a),
+          r0: (r() - 0.5) * 220, r1: (r() - 0.5) * 50, dx: (r() - 0.5) * 120, t: r() });
+      }
+    });
+    /* start times spread evenly in random order; nearer pieces (larger y) stack in front */
+    list.forEach((q, i) => { q.start = t0 + (t1 - t0) * q.t; });
+    list.sort((p, q) => p.y - q.y).forEach((q) => {
+      const img = document.createElement('img');
+      img.className = 'piece'; img.alt = ''; img.src = `assets/p/${q.file}`; img.decoding = 'async';
+      img.style.left = `${q.x / PW * 100}%`; img.style.top = `${q.y / PH * 100}%`; img.style.width = `${q.w / PW * 100}%`;
+      el.appendChild(img); q.img = img;
+    });
+    /* fade: 1 → 0 hands over to the edited frame that has them in place; sink: image px */
+    return (s, fade = 1, sink = 0) => {
+      const px = el.clientHeight / PH;
+      for (const q of list) {
+        const p = clamp((s - q.start) / dur), e = p * p;   /* falling: accelerates */
+        const y = (-(1 - e) * drop + (p >= 1 ? sink : 0)) * px, x = (1 - e) * q.dx * px;
+        q.img.style.transform = `translate(-50%,-50%) translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(q.r1 + (1 - e) * q.r0).toFixed(1)}deg)`;
+        q.img.style.opacity = (smoothstep(0, 0.12, p) * fade).toFixed(3);
+      }
+    };
+  }
+
+  /* ---- 02 · BLANCH ---- */
+  const potPour = pour(document.querySelector('#s02 .pour'), { kinds: [['cube', 14, 0.55]], seed: 2, t0: 300, t1: 900, dur: 320 });
+  runner('s02', (s, set, { smoothstep, segment }) => {
+    set('--in', smoothstep(0, 300, s).toFixed(3));
+    const head = smoothstep(80, 480, s);
+    const landed = smoothstep(1150, 1400, s);              /* hand over to the pot with tofu in it */
+    const steam = segment(s, 900, 1300, 1700, 2100);
+    const copy = smoothstep(1400, 1800, s);
+    const outro = smoothstep(2450, 2600, s);
+    potPour(s, 1 - landed, smoothstep(1000, 1300, s) * 10);
+    set('--head-o', head.toFixed(3));
+    set('--head-y', `${((1 - head) * 40).toFixed(1)}px`);
+    set('--landed-o', landed.toFixed(3));
+    set('--steam-o', (steam.active * 0.85).toFixed(3));
+    set('--steam-y', `${(-steam.active * 130).toFixed(1)}px`);
+    set('--steam-s', (0.9 + steam.active * 0.25).toFixed(3));
+    set('--copy-o', copy.toFixed(3));
+    set('--copy-y', `${((1 - copy) * 34).toFixed(1)}px`);
+    set('--outro-o', (1 - outro).toFixed(3));
+    set('--outro-y', `${(outro * 60).toFixed(1)}px`);
+  });
+
+  /* ---- 03 · BLOOM THE OIL ---- */
+  const wokPour = pour(document.querySelector('#s03 .pour'), { kinds: [['arom', 26, 0.6]], seed: 3, t0: 2450, t1: 2680, dur: 220 });
+  runner('s03', (s, set, { smoothstep, stepped }) => {
+    set('--in', smoothstep(0, 300, s).toFixed(3));
+    const head = smoothstep(80, 480, s);
+    const minceIn = smoothstep(400, 800, s);
+    const b1 = stepped((s - 900) / 700, 4);                /* browning in steps */
+    const spoon = smoothstep(1700, 1950, s) * (1 - smoothstep(2150, 2350, s));
+    const spoonY = -50 + smoothstep(1700, 1980, s) * 44;
+    const spoonR = -24 + smoothstep(1700, 1980, s) * 34;
+    const b2 = stepped((s - 2000) / 600, 5);               /* oil turns red in steps */
+    const b3 = smoothstep(2920, 3100, s);                  /* aromatics settle into the mince */
+    const copy = smoothstep(2700, 3000, s);
+    const outro = smoothstep(3250, 3400, s);
+    wokPour(s, 1 - b3);
+    set('--head-o', head.toFixed(3));
+    set('--head-y', `${((1 - head) * 40).toFixed(1)}px`);
+    set('--mince-o', minceIn.toFixed(3));
+    set('--b1-o', b1.toFixed(3));
+    set('--b2-o', b2.toFixed(3));
+    set('--b3-o', b3.toFixed(3));
+    set('--sp-o', spoon.toFixed(3));
+    set('--sp-y', `${spoonY.toFixed(1)}vh`);
+    set('--sp-r', `${spoonR.toFixed(1)}deg`);
+    set('--copy-o', copy.toFixed(3));
+    set('--copy-y', `${((1 - copy) * 34).toFixed(1)}px`);
+    set('--outro-o', (1 - outro).toFixed(3));
+    set('--outro-y', `${(outro * 60).toFixed(1)}px`);
+  });
+
+  /* ---- 04 · SIMMER ---- */
+  rimMask(document.querySelector('#s04 .pour.pitcher'));
+  const tofuPour = pour(document.querySelector('#s04 .pour:not(.pitcher)'), { kinds: [['cube', 15, 0.55]], seed: 4, t0: 400, t1: 950, dur: 300 });
+  runner('s04', (s, set, { smoothstep, stepped }) => {
+    set('--in', smoothstep(0, 300, s).toFixed(3));
+    const head = smoothstep(80, 480, s);
+    const thin = smoothstep(1100, 1400, s);                /* stock in: the cubes now sit in thin sauce */
+    const slurry = smoothstep(1450, 1650, s) * (1 - smoothstep(1950, 2150, s));
+    const slurryY = -46 + smoothstep(1450, 1750, s) * 46;
+    const gloss = stepped((s - 2000) / 600, 5);
+    const copy = smoothstep(2300, 2650, s);
+    const outro = smoothstep(2850, 3000, s);
+    tofuPour(s, 1 - thin);
+    set('--head-o', head.toFixed(3));
+    set('--head-y', `${((1 - head) * 40).toFixed(1)}px`);
+    set('--sl-o', slurry.toFixed(3));
+    set('--sl-y', `${slurryY.toFixed(1)}vh`);
+    set('--thin-o', thin.toFixed(3));
+    set('--gloss-o', gloss.toFixed(3));
+    set('--copy-o', copy.toFixed(3));
+    set('--copy-y', `${((1 - copy) * 34).toFixed(1)}px`);
+    set('--outro-o', (1 - outro).toFixed(3));
+    set('--outro-y', `${(outro * 60).toFixed(1)}px`);
+  });
+
+  /* ---- 05 · 麻 · 辣 · 烫 ---- */
+  const bowlPour = pour(document.querySelector('#s05 .pour'), { kinds: [['pepper', 30, 0.42], ['onion', 22, 0.7]], seed: 5, t0: 1000, t1: 1550, dur: 260 });
+  runner('s05', (s, set, { smoothstep, segment }) => {
+    set('--in', smoothstep(0, 300, s).toFixed(3));
+    const head = smoothstep(80, 480, s);
+    const full = smoothstep(300, 900, s);
+    const garnish = smoothstep(1650, 1900, s);             /* hand over to the garnished bowl */
+    const steam = segment(s, 1500, 1800, 2000, 2300);
+    const copy = smoothstep(1850, 2150, s);
+    const outro = smoothstep(2650, 2800, s);
+    bowlPour(s, 1 - garnish);
+    set('--head-o', head.toFixed(3));
+    set('--head-y', `${((1 - head) * 40).toFixed(1)}px`);
+    set('--full-o', full.toFixed(3));
+    set('--garnish-o', garnish.toFixed(3));
+    set('--steam-o', (steam.active * 0.8).toFixed(3));
+    set('--steam-y', `${(-steam.active * 120).toFixed(1)}px`);
+    set('--copy-o', copy.toFixed(3));
+    set('--copy-y', `${((1 - copy) * 34).toFixed(1)}px`);
+    set('--outro-o', (1 - outro).toFixed(3));
+    set('--outro-y', `${(outro * 60).toFixed(1)}px`);
+  });
+
+  /* ---- 06 · 麻婆豆腐 ---- */
+  runner('s06', (s, set, { smoothstep }) => {
+    set('--in', smoothstep(0, 300, s).toFixed(3));
+    const head = smoothstep(100, 500, s);
+    const ghost = smoothstep(200, 800, s);
+    const c1 = smoothstep(500, 900, s);
+    const c2 = smoothstep(750, 1150, s);
+    const c3 = smoothstep(1000, 1400, s);
+    const chili = smoothstep(700, 1100, s);
+    const cta = smoothstep(1250, 1550, s);
+    set('--head-o', head.toFixed(3));
+    set('--head-y', `${((1 - head) * 46).toFixed(1)}px`);
+    set('--ghost-o', ghost.toFixed(3));
+    set('--card1', c1.toFixed(3));
+    set('--card2', c2.toFixed(3));
+    set('--card3', c3.toFixed(3));
+    set('--chili-o', chili.toFixed(3));
+    set('--cta-o', cta.toFixed(3));
+    set('--cta-y', `${((1 - cta) * 30).toFixed(1)}px`);
+  });
+})();
+</script>
+</body>
+</html>
