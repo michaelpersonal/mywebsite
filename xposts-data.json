@@ -12,6 +12,10 @@
     "bookmarks": 3995,
     "date": "2026-12-11",
     "url": "https://x.com/Michaelzsguo/status/2131192733242995058",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Anthropic CEO 达里奥第一次公开阐述为什么他禁止中国人使用Anthropic大模型。 https://t.co/6HSu2b5h9o https://t.co/dZ8EzlQ83M",
     "topics": [
       "AI",
@@ -24,10 +28,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -74,6 +74,10 @@
     "bookmarks": 54,
     "date": "2026-12-10",
     "url": "https://x.com/Michaelzsguo/status/2131058125587533950",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "中国人民的“老朋友”，让无数人恨得牙痒痒的达里奥·阿莫迪同志，荣膺《时代》周刊年度人物！ https://t.co/53oH3Vi57F https://t.co/dOHigEPvJ2",
     "topics": [
       "AI",
@@ -87,10 +91,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -800,6 +800,10 @@
     "bookmarks": 26,
     "date": "2026-12-10",
     "url": "https://x.com/Michaelzsguo/status/2131147696711110966",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "新晋《时代》周刊年度人物达里奥·阿莫代，风头正劲，把黄仁勋和小扎都狂贬了一通，说他们压根儿不懂AI不理解 AI 系统的复杂性。\n\n在 60 Minutes 的采访预告里，达里奥先生高屋建瓴的指出：AI 出了问题，没法像普通软件那样，找到一个 bug，修掉就完事。它更复杂，也更难预测，安全防范得认真对待。 https://t.co/PR7ISnBqNI",
     "topics": [
       "AI",
@@ -812,10 +816,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -925,6 +925,10 @@
     "bookmarks": 17,
     "date": "2026-12-11",
     "url": "https://x.com/Michaelzsguo/status/2131216071290151060",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "AI 科学家吴恩达说：AI 安全和责任当然很重要，但“AI 安全”已经被当成了打压开放权重模型的武器。这些做法与真正的安全没多大关系，更多是一些公司试图利用监管排挤竞争对手。\n\n他和达里奥都在百度待过，两人差距咋这么大呢？ https://t.co/IlsnXe2M1s https://t.co/DRH1PKRXcc",
     "topics": [
       "AI",
@@ -937,10 +941,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2083,6 +2083,37 @@
     }
   },
   {
+    "id": "2132822692613034290",
+    "title": "Skydive 技术构想可追溯至两名中国学生三年前的设想",
+    "summary": "OpenAI 昨天推出的 Skydive，背后的技术构想，居然可以追溯到两名中国学生三年前的一个设想. 两人后来都拿到了 OpenAI 的 offer，一个去了，另一个却因为签证问题没能成行",
+    "tags": [
+      "OpenAI"
+    ],
+    "impressions": 80792,
+    "likes": 472,
+    "retweets": 40,
+    "bookmarks": 305,
+    "date": "2026-12-15",
+    "url": "https://x.com/Michaelzsguo/status/2132822692613034290",
+    "text": "OpenAI 昨天推出的 Skydive，背后的技术构想，居然可以追溯到两名中国学生三年前的一个设想。两人后来都拿到了 OpenAI 的 offer，一个去了，另一个却因为签证问题没能成行。\n\n没能去的是 Tianbao Xie。他回忆，大约三年前，他和 Yiheng Xu 都在新加坡 Salesforce 实习。做完 OSWorld https://t.co/v0t6VMG9Ug",
+    "topics": [
+      "AI",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2086499944223969606",
     "title": "宇树科技招股书中的具身智能术语解释",
     "summary": "宇树科技的招股说明书里，专门用了几页解释行业专业术语，简直就是一份“具身智能入门索引”. 从最上层的概念：高性能通用机器人、人工智能、具身智能、AGI、世界模型、多模态、强化学习",
@@ -2154,6 +2185,10 @@
     "bookmarks": 13,
     "date": "2026-12-11",
     "url": "https://x.com/Michaelzsguo/status/2131382938810147061",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "Palantir CEO Alex Karp 解释了为什么达里奥·阿莫迪能从一个人见人嫌的角色，摇身一变成为一个极具影响力的人物。 https://t.co/0hUgsjdgQh https://t.co/DRH1PKRXcc",
     "topics": [
       "AI",
@@ -2167,10 +2202,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -2186,6 +2217,10 @@
     "bookmarks": 269,
     "date": "2026-12-14",
     "url": "https://x.com/Michaelzsguo/status/2132272889327960535",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "DHH几周前中国行批评中国软件太丑。 在今天的一次访谈中， 他解释了中国软件太丑背后的原因。 https://t.co/W4kZ1YWY6o https://t.co/uFYx6ckw4H",
     "topics": [
       "Technology",
@@ -2198,10 +2233,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -3121,6 +3152,10 @@
     "bookmarks": 128,
     "date": "2026-12-12",
     "url": "https://x.com/Michaelzsguo/status/2131845329586659599",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "硅谷数据公司 Micro1 因涉嫌向中国出售美国前沿 AI 实验室用于模型训练的数据而陷入四面楚歌的境地，最近谷歌也终止了与其的商业合作。\n\n为了自证清白，Micro1 不惜牺牲自己的商业信誉，把此前与中国潜在客户的沟通记录，像竹筒倒豆子一样全抖了出来。 https://t.co/qB7W0ljMCq https://t.co/ZZxhV7jnZC",
     "topics": [
       "AI",
@@ -3133,10 +3168,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -5028,6 +5059,10 @@
     "bookmarks": 2,
     "date": "2026-12-12",
     "url": "https://x.com/Michaelzsguo/status/2131558210607726661",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这个平台的网友太有才了！这不，有个网友以“Dario Amodei's Horse”的名义注册了一个蓝标账号，瞬间圈粉5000！\n\n事情的来龙去脉是这样的：新科《时代》周刊年度人物、Anthropic CEO 达里奥·阿莫代伊（Dario Amodei）最近在接受 TIME 专访时透露，他在意大利度假时，喜欢找自己的马 Calypso https://t.co/h9OQncrh1g https://t.co/xxvQU34zWN",
     "topics": [
       "AI",
@@ -5041,10 +5076,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -6263,20 +6294,22 @@
     }
   },
   {
-    "id": "2130823937751752988",
-    "title": "Cognition CEO Scott Wu谈招聘：清零拒绝者名单",
-    "summary": "Devin 背后的 Cognition CEO、数学神童 Scott Wu 做客 David Senra 的访谈，聊到他们如何招聘. 其中一个做法让我印象很深：他们有一份名单，记录所有曾经拒绝过他们的候选人，目标是把这份名单“清零”，让这些人最终都加入公司",
-    "tags": [],
-    "impressions": 26827,
-    "likes": 114,
-    "retweets": 10,
-    "bookmarks": 92,
-    "date": "2026-12-10",
-    "url": "https://x.com/Michaelzsguo/status/2130823937751752988",
-    "text": "Devin 背后的 Cognition CEO、数学神童 Scott Wu 做客 David Senra 的访谈，聊到他们如何招聘。\n\n其中一个做法让我印象很深：他们有一份名单，记录所有曾经拒绝过他们的候选人，目标是把这份名单“清零”，让这些人最终都加入公司。\n\nScott https://t.co/PtsJQ36G0h",
+    "id": "2134425868361429452",
+    "title": "谷歌曾需布林与 CEO 协调才解除 Gemini 内部禁用",
+    "summary": "真难以想象，才一年多以前的谷歌，居然要创始人 Sergey Brin 亲自吵一架，再找 CEO 出面协调，才能把自家的 Gemini 从内部编程工具禁用名单上拿下来. 谢尔盖布林在AllIn",
+    "tags": [
+      "Google"
+    ],
+    "impressions": 27252,
+    "likes": 104,
+    "retweets": 6,
+    "bookmarks": 44,
+    "date": "2026-12-19",
+    "url": "https://x.com/Michaelzsguo/status/2134425868361429452",
+    "text": "真难以想象，才一年多以前的谷歌，居然要创始人 Sergey Brin 亲自吵一架，再找 CEO 出面协调，才能把自家的 Gemini 从内部编程工具禁用名单上拿下来。\n\n谢尔盖布林在AllIn https://t.co/ZXiyBrXTkz",
     "topics": [
-      "Business & Finance",
-      "People & Stories"
+      "AI",
+      "Business & Finance"
     ],
     "languages": [
       "Chinese"
@@ -6289,6 +6322,66 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
+    }
+  },
+  {
+    "id": "2134709907123298669",
+    "title": "1999 年谷歌员工大会：席地而坐与紫色椅子",
+    "summary": "1999 年谷歌的一次员工大会，就在工位的小隔间之间进行的， 大家席地而坐， 其乐融融. 最后， 创始人之一谢尔盖给CEO佩奇送了一把紫色的椅子",
+    "tags": [
+      "Google"
+    ],
+    "impressions": 27247,
+    "likes": 160,
+    "retweets": 15,
+    "bookmarks": 92,
+    "date": "2026-12-20",
+    "url": "https://x.com/Michaelzsguo/status/2134709907123298669",
+    "text": "1999 年谷歌的一次员工大会，就在工位的小隔间之间进行的， 大家席地而坐， 其乐融融。\n\n最后， 创始人之一谢尔盖给CEO佩奇送了一把紫色的椅子。 https://t.co/vzy91uWSku",
+    "topics": [
+      "People & Stories",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2130823937751752988",
+    "title": "Cognition CEO Scott Wu谈招聘：清零拒绝者名单",
+    "summary": "Devin 背后的 Cognition CEO、数学神童 Scott Wu 做客 David Senra 的访谈，聊到他们如何招聘. 其中一个做法让我印象很深：他们有一份名单，记录所有曾经拒绝过他们的候选人，目标是把这份名单“清零”，让这些人最终都加入公司",
+    "tags": [],
+    "impressions": 26827,
+    "likes": 114,
+    "retweets": 10,
+    "bookmarks": 92,
+    "date": "2026-12-10",
+    "url": "https://x.com/Michaelzsguo/status/2130823937751752988",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
+    "text": "Devin 背后的 Cognition CEO、数学神童 Scott Wu 做客 David Senra 的访谈，聊到他们如何招聘。\n\n其中一个做法让我印象很深：他们有一份名单，记录所有曾经拒绝过他们的候选人，目标是把这份名单“清零”，让这些人最终都加入公司。\n\nScott https://t.co/PtsJQ36G0h",
+    "topics": [
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
     }
   },
   {
@@ -6807,6 +6900,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2133579743488324086",
+    "title": "报道称谷歌内部算力分配逼退 Jeff Dean 等人",
+    "summary": "原来逼退 Jeff Dean 等人的，是谷歌内部的算力分配. 据 Tech Fund 转述英国《金融时报》的报道，Sergey Brin 亲自决定哪些项目能拿到芯片，把算力集中到 Gemini 训练和递归自我改进上",
+    "tags": [
+      "Google",
+      "Hardware"
+    ],
+    "impressions": 23286,
+    "likes": 73,
+    "retweets": 5,
+    "bookmarks": 29,
+    "date": "2026-12-17",
+    "url": "https://x.com/Michaelzsguo/status/2133579743488324086",
+    "text": "原来逼退 Jeff Dean 等人的，是谷歌内部的算力分配。\n\n据 Tech Fund 转述英国《金融时报》的报道，Sergey Brin 亲自决定哪些项目能拿到芯片，把算力集中到 Gemini 训练和递归自我改进上。\n\nJeff Dean 离职前，Brin 曾试图取消他负责的一个 AI 芯片硬件项目，随后又将该项目的算力转走。Noam Shazeer https://t.co/YixieU8GCq",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -8334,6 +8459,10 @@
     "bookmarks": 22,
     "date": "2026-12-12",
     "url": "https://x.com/Michaelzsguo/status/2131867205138587722",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "GPT-6.2 Astra 发布的时候，Codex 的 Tibo 疑似被人忽悠了，把一段很可能是视频模型（比如 Seedance）生成的动画，当成了 Astra 写代码渲染出来的效果。\n\n今天我用刚发布的 GPT-6.3 Astra，给他挽回一点面子。😂\n\n我把原帖扔给了 https://t.co/oftDOQGGSR https://t.co/DgSVH78qFs",
     "topics": [
       "AI"
@@ -8345,10 +8474,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -9003,6 +9128,37 @@
     }
   },
   {
+    "id": "2133323281788764557",
+    "title": "Anthropic 新一轮封号行动波及海外用户",
+    "summary": "屡屡遭受Anthropic封号的中国同胞们，这次找到伴了. Anthropic 展开新一轮打击行动，海外用户也开始集中诉苦",
+    "tags": [
+      "Claude"
+    ],
+    "impressions": 15980,
+    "likes": 51,
+    "retweets": 4,
+    "bookmarks": 12,
+    "date": "2026-12-16",
+    "url": "https://x.com/Michaelzsguo/status/2133323281788764557",
+    "text": "屡屡遭受Anthropic封号的中国同胞们，这次找到伴了。Anthropic 展开新一轮打击行动，海外用户也开始集中诉苦。\n\nAI 圈约 5 万粉丝的 Leo，是从 Slack 时代就开始用 Claude 的 Ultra 用户，说自己做常规测试时突然被封。他的账号后来已经解封。\n\n加密圈约 84 万粉丝的 The Crypto Dog，也说自己的 https://t.co/sqfEgJOqQA https://t.co/dP804D83yb",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2083713934305948139",
     "title": "视频回顾吴明华的经历：蔡崇信妻子的事业与公益",
     "summary": "阿里巴巴董事会主席蔡崇信的妻子吴明华，远不止“富豪太太”这一个身份. 出身名门、毕业于斯坦福和哈佛，曾任淘宝香港业务总经理，她在事业、家庭与公益领域都有自己的成就",
@@ -9077,6 +9233,10 @@
     "bookmarks": 93,
     "date": "2026-12-08",
     "url": "https://x.com/Michaelzsguo/status/2130268957001089472",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这是我见过涨粉最快的英伟达人之一。上次看到这种阵势，还是 Jensen 本人。这次这位老哥 @v_e_r_n_e，一夜涨粉 32,000！\n\n他大学读的是英语专业，做过前端，2022 年加入英伟达，担任 Staff 软件工程师。\n\n今年，他卖掉一部分已经归属的股票，买了 4 张 RTX PRO 6000 Blackwell，放在办公室里折腾本地 https://t.co/9iX7Ms4WCm https://t.co/j7TYZ1YFJa",
     "topics": [
       "People & Stories",
@@ -9090,10 +9250,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -11233,6 +11389,37 @@
     }
   },
   {
+    "id": "2134336418172547539",
+    "title": "Nathan Lambert 因 Anthropic 限制预训练研究取消订阅",
+    "summary": "昨天 Anthropic 宣布限制 Claude 协助大模型预训练研究，平时温良恭让的大模型专家 Nathan Lambert 禁不住爆粗口，今天更是以实际行动表达抗议：取消了自己的 Claude Max 订阅",
+    "tags": [
+      "Claude"
+    ],
+    "impressions": 10651,
+    "likes": 179,
+    "retweets": 18,
+    "bookmarks": 36,
+    "date": "2026-12-19",
+    "url": "https://x.com/Michaelzsguo/status/2134336418172547539",
+    "text": "昨天 Anthropic 宣布限制 Claude 协助大模型预训练研究，平时温良恭让的大模型专家 Nathan Lambert 禁不住爆粗口，今天更是以实际行动表达抗议：取消了自己的 Claude Max 订阅。 https://t.co/FP4ulWa9Kd",
+    "topics": [
+      "AI",
+      "Business & Finance"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2076009233007468799",
     "title": "苹果与OpenAI纠纷被指延续Tang Tan与Ternus权力斗争",
     "summary": "这次苹果与 OpenAI 的法律纠纷，也是苹果华人前高管 Tang Tan 与苹果新 CEO John Ternus 之间权力斗争的延续. Tan 曾担任苹果 iPhone 和 Apple Watch 产品设计副总裁，一直觊觎 John 负责全部硬件业务的高级副总裁位置，但最终未能如愿",
@@ -11605,6 +11792,35 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2134740274677219774",
+    "title": "星舰纪录片中的 SpaceX 推进工程师 Tina Li",
+    "summary": "这部星舰纪录片中多次出现一位年轻华裔女孩Tina Li，地位感觉相当于长征火箭的“金手指”😅. Tina是 SpaceX 的推进工程师，参与猛禽发动机的飞行运行工作",
+    "tags": [],
+    "impressions": 9793,
+    "likes": 89,
+    "retweets": 9,
+    "bookmarks": 30,
+    "date": "2026-12-20",
+    "url": "https://x.com/Michaelzsguo/status/2134740274677219774",
+    "text": "这部星舰纪录片中多次出现一位年轻华裔女孩Tina Li，地位感觉相当于长征火箭的“金手指”😅。\n\nTina是 SpaceX 的推进工程师，参与猛禽发动机的飞行运行工作。她早期在公司做软件工程，与硬件团队合作开发星舰的自动化系统，后来转向推进方向。\n\n她在美国密歇根州长大，父母来自中国。高中时加入 FIRST 的 https://t.co/mXTaxKG3y1 https://t.co/o8e87362nR",
+    "topics": [
+      "People & Stories",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -12273,6 +12489,35 @@
     }
   },
   {
+    "id": "2134737065371656426",
+    "title": "星舰第 15 次飞行纪录片：控制室里的年轻面孔",
+    "summary": "每次看 SpaceX 的纪录片，都像看一部好莱坞大片，肾上腺素飙升，震撼人心. 但看完这部 Starship 第15次飞行的幕后纪录片，印象最深的，是控制室里那一张张年轻、专注的脸",
+    "tags": [],
+    "impressions": 8864,
+    "likes": 22,
+    "retweets": 1,
+    "bookmarks": 15,
+    "date": "2026-12-20",
+    "url": "https://x.com/Michaelzsguo/status/2134737065371656426",
+    "text": "每次看 SpaceX 的纪录片，都像看一部好莱坞大片，肾上腺素飙升，震撼人心。但看完这部 Starship 第15次飞行的幕后纪录片，印象最深的，是控制室里那一张张年轻、专注的脸。 https://t.co/PMt4OwN9U7",
+    "topics": [
+      "Science",
+      "Life & Culture"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2122438354436505602",
     "title": "NVIDIA employee firsthand account vs anonymous sourcing",
     "summary": "A great thread, and another firsthand account from an NVIDIA employee. @nytimes, perhaps you should talk to some of these people instead of solely relying on anonymous sources",
@@ -12760,6 +13005,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2134106125050003846",
+    "title": "亚历山大·汪谈 Meta 超级智能实验室挖角 Tim Brooks",
+    "summary": "亚历山大·汪透露了当年组建 Meta 超级智能实验室时挖人的细节. 2025 年 6 月筹建团队时，汪最早盯上的人才之一，就是 OpenAI 视频生成模型 Sora 的共同负责人 Tim Brooks",
+    "tags": [
+      "OpenAI"
+    ],
+    "impressions": 8387,
+    "likes": 30,
+    "retweets": 1,
+    "bookmarks": 22,
+    "date": "2026-12-19",
+    "url": "https://x.com/Michaelzsguo/status/2134106125050003846",
+    "text": "亚历山大·汪透露了当年组建 Meta 超级智能实验室时挖人的细节。\n\n2025 年 6 月筹建团队时，汪最早盯上的人才之一，就是 OpenAI 视频生成模型 Sora 的共同负责人 Tim Brooks。为了挖他，汪拉着他在拉古纳海滩待了一整天，聊 AI https://t.co/fBQCWgSZbX https://t.co/3udWMVnxRZ",
+    "topics": [
+      "AI",
+      "Business & Finance",
+      "People & Stories"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -14159,6 +14436,10 @@
     "bookmarks": 0,
     "date": "2026-12-11",
     "url": "https://x.com/Michaelzsguo/status/2131509833010745349",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "大事不决，去问我的马（是马，不是妈）！\n\n这听起来有点疯狂，但新科《时代》周刊年度人物、Anthropic CEO 达里奥·阿莫代伊（Dario Amodei），最近在 TIME 的专访里说，他在意大利度假时，喜欢找自己的马 Calypso 商量重大决定。\n\n他的原话是：\n\n“Horses have this wonderful property that they help https://t.co/Vj55AIDtc4 https://t.co/sMf6jN4iuB",
     "topics": [
       "AI",
@@ -14172,10 +14453,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -15153,280 +15430,6 @@
     "title_metadata": {
       "version": "subject-v2",
       "source": "post-text"
-    }
-  },
-  {
-    "id": "2044435796669645029",
-    "title": "Vibe Coding 被比作中年男人钓鱼磨刀",
-    "summary": "哈哈哈， 太扎心了， 烙铁. 和宝玉昨晚的推文有异曲同工之妙，Vibe Coding = 中年男人的钓鱼 = 磨刀",
-    "tags": [],
-    "impressions": 5839,
-    "likes": 21,
-    "retweets": 0,
-    "bookmarks": 3,
-    "date": "2026-04-15",
-    "url": "https://x.com/michaelzsguo/status/2044435796669645029",
-    "text": "@xicilion 哈哈哈， 太扎心了， 烙铁\n\n和宝玉昨晚的推文有异曲同工之妙，Vibe Coding = 中年男人的钓鱼 = 磨刀\n\nhttps://t.co/YNeCtse9pV",
-    "topics": [
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2118302709023383720",
-    "title": "反蒸馏措施或拉大国产模型与前沿差距",
-    "summary": "微信公众号上的这篇文章讨论反蒸馏对中国模型发展的影响： 随着 OpenAI、Anthropic 等头部实验室加强反蒸馏，国产模型追赶前沿模型的难度正在显著增加. 文章提到，目前国产模型依靠蒸馏，与美国前沿模型的差距大约是 3–4 个月；随着反蒸馏措施生效，差距可能扩大到 12 个月",
-    "tags": [
-      "Fine-tuning",
-      "OpenAI",
-      "Claude",
-      "DeepSeek"
-    ],
-    "impressions": 5827,
-    "likes": 28,
-    "retweets": 7,
-    "bookmarks": 18,
-    "date": "2026-11-05",
-    "url": "https://x.com/Michaelzsguo/status/2118302709023383720",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "微信公众号上的这篇文章讨论反蒸馏对中国模型发展的影响： 随着 OpenAI、Anthropic 等头部实验室加强反蒸馏，国产模型追赶前沿模型的难度正在显著增加。\n\n文章提到，目前国产模型依靠蒸馏，与美国前沿模型的差距大约是 3–4 个月；随着反蒸馏措施生效，差距可能扩大到 12 个月。如果明年美国头部 AI Lab https://t.co/Ivzo3HkOCv https://t.co/eTYvtXSxpx",
-    "topics": [
-      "AI",
-      "Politics & Society"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2095474162282205305",
-    "title": "DHH 基金会首位全职员工是 Linux 内核工程师",
-    "summary": "DHH 已经是 AI coding 最激进的布道者之一. 不过，他的 Omacom 基金会招的第一位全职员工，是一位做了多年 Linux 内核的工程师",
-    "tags": [
-      "Software"
-    ],
-    "impressions": 5797,
-    "likes": 30,
-    "retweets": 3,
-    "bookmarks": 11,
-    "date": "2026-09-03",
-    "url": "https://x.com/Michaelzsguo/status/2095474162282205305",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "DHH 已经是 AI coding 最激进的布道者之一。不过，他的 Omacom 基金会招的第一位全职员工，是一位做了多年 Linux 内核的工程师。\n\nKrzysztof Wilczyński 共同维护 PCI Endpoint 子系统和相关驱动，参与 Rust PCI 代码审查，更早还做过 Kubernetes https://t.co/aUSSK3RVpB https://t.co/9ES6O6ytnj",
-    "topics": [
-      "Technology",
-      "People & Stories"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2120328472824369387",
-    "title": "Cognition 招入网球选手 Reilly Opelka 任非技术员工",
-    "summary": "Cognition 刚刚招进了身高 2 米 11、世界排名第 267 位的美国职业网球选手 Reilly Opelka. 他的职位是：Member of Non-Technical Staff（非技术员工）",
-    "tags": [],
-    "impressions": 5767,
-    "likes": 20,
-    "retweets": 0,
-    "bookmarks": 6,
-    "date": "2026-11-11",
-    "url": "https://x.com/Michaelzsguo/status/2120328472824369387",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Cognition 刚刚招进了身高 2 米 11、世界排名第 267 位的美国职业网球选手 Reilly Opelka。\n\n他的职位是：Member of Non-Technical Staff（非技术员工）。 https://t.co/nIBeftHFKF https://t.co/qlpyGy113d",
-    "topics": [
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2045207282573541847",
-    "title": "打算用 Claude Design 试一试",
-    "summary": "让我用 Claude Design 来试试看😂",
-    "tags": [
-      "Claude",
-      "AI Tools"
-    ],
-    "impressions": 5732,
-    "likes": 9,
-    "retweets": 0,
-    "bookmarks": 2,
-    "date": "2026-04-17",
-    "url": "https://x.com/michaelzsguo/status/2045207282573541847",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "让我用 Claude Design 来试试看😂 https://t.co/d4yW4N82Um https://t.co/r4o1GJZoEH",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2118847161676787934",
-    "title": "微调小模型作为值得掌握的 AI 工程技能",
-    "summary": "这个周末，少看两集 Netflix，或者少刷一会儿短剧，腾出两个小时，学学怎么微调一个小模型. 未来几年，能把一个通用模型调到适合某项具体业务，会是一项很值得掌握的 AI 工程技能",
-    "tags": [
-      "Fine-tuning"
-    ],
-    "impressions": 5727,
-    "likes": 82,
-    "retweets": 19,
-    "bookmarks": 94,
-    "date": "2026-11-06",
-    "url": "https://x.com/Michaelzsguo/status/2118847161676787934",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "这个周末，少看两集 Netflix，或者少刷一会儿短剧，腾出两个小时，学学怎么微调一个小模型。\n\n未来几年，能把一个通用模型调到适合某项具体业务，会是一项很值得掌握的 AI 工程技能。Fortune Business Insights 预计，全球大模型微调服务市场将从 2026 年的 23 亿美元增长到 2034 年的 90 https://t.co/ctEzgQDVrA",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2104367144884445648",
-    "title": "老马一天内第三次单独点赞同一视频",
-    "summary": "数了数， 这是他今天第三次把这个视频单独拎出来点赞😂",
-    "tags": [],
-    "impressions": 5720,
-    "likes": 12,
-    "retweets": 1,
-    "bookmarks": 8,
-    "date": "2026-09-28",
-    "url": "https://x.com/Michaelzsguo/status/2104367144884445648",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "老马这是彻底陷进去了。 数了数， 这是他今天第三次把这个视频单独拎出来点赞😂 https://t.co/lCBCwMMLIG",
-    "topics": [
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2109760655855436263",
-    "title": "Two paths in personal AI assistants: model choice vs. purpose-trained",
-    "summary": "The competition in personal AI assistants is taking two different paths: one is to pick the best model for each task; the other is to train models specifically to build the best assistant. Elon Mus...",
-    "tags": [
-      "AI Agents",
-      "Grok"
-    ],
-    "impressions": 5713,
-    "likes": 3,
-    "retweets": 0,
-    "bookmarks": 5,
-    "date": "2026-10-12",
-    "url": "https://x.com/Michaelzsguo/status/2109760655855436263",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "The competition in personal AI assistants is taking two different paths: one is to pick the best model for each task; the other is to train models specifically to build the best assistant.\n\nElon Musk recently said Grok Bot can select the most suitable model for a task, including https://t.co/TxIwGqpgve",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2069390845048947034",
-    "title": "澄清本地模型上下文限制并非产品开关",
-    "summary": "本地开源模型有上下文限制，但由模型架构、训练长度、推理引擎等多因素决定，而非云厂商的简单开关。",
-    "tags": [
-      "Local LLM",
-      "LLM Internals"
-    ],
-    "impressions": 5711,
-    "likes": 18,
-    "retweets": 0,
-    "bookmarks": 12,
-    "date": "2026-06-23",
-    "url": "https://x.com/michaelzsguo/status/2069390845048947034",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "“本地模型没有 1M context” 这个说法不准确。\n\n本地开源模型当然有上下文限制，但这个限制不是云厂商给你的一个产品开关，而是由模型架构、训练长度、推理引擎、RoPE / YaRN 配置、KV cache、内存/显存，甚至 SSD 策略共同决定的。\n\n这也是本地模型有意思的地方：context window… https://t.co/OpXBt69QVl",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
     }
   }
 ]
