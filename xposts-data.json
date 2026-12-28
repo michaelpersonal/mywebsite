@@ -2095,6 +2095,10 @@
     "bookmarks": 305,
     "date": "2026-12-15",
     "url": "https://x.com/Michaelzsguo/status/2132822692613034290",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "OpenAI 昨天推出的 Skydive，背后的技术构想，居然可以追溯到两名中国学生三年前的一个设想。两人后来都拿到了 OpenAI 的 offer，一个去了，另一个却因为签证问题没能成行。\n\n没能去的是 Tianbao Xie。他回忆，大约三年前，他和 Yiheng Xu 都在新加坡 Salesforce 实习。做完 OSWorld https://t.co/v0t6VMG9Ug",
     "topics": [
       "AI",
@@ -2107,10 +2111,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -4928,6 +4928,37 @@
     }
   },
   {
+    "id": "2135160843360673877",
+    "title": "Google GNM 实时口型：数字人 Lina 与头模逐帧同步",
+    "summary": "用 Google GNM 做实时直播里最重要的一环实时口型. 它甩开了市面上其它方案一条街",
+    "tags": [
+      "Google"
+    ],
+    "impressions": 36583,
+    "likes": 26,
+    "retweets": 2,
+    "bookmarks": 38,
+    "date": "2026-12-21",
+    "url": "https://x.com/Michaelzsguo/status/2135160843360673877",
+    "text": "用 Google GNM 做实时直播里最重要的一环实时口型。它甩开了市面上其它方案一条街。\n\n来看GNM工作状态： 下面的视频左边是数字人 Lina，右边是驱动她的 GNM 头模。两边用同一组参数，逐帧同步。\n\nGNM 是 Google 的参数化 3D 头部模型，有 17,821 个顶点、68 https://t.co/cmyfcUqfdR https://t.co/WsDa2KzyPJ",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2110114604244418802",
     "title": "小扎与亚历山大·王、John Collison 喝酒聊天的细节",
     "summary": "昨天，小扎和亚历山大·王与 Stripe 联合创始人、爱尔兰人 John Collison 一起借酒畅谈. 小扎喝爱尔兰的 Guinness（健力士）黑啤，简直像喝药一样不习惯，聊到最后，一杯酒也没喝下去几口",
@@ -6306,6 +6337,10 @@
     "bookmarks": 44,
     "date": "2026-12-19",
     "url": "https://x.com/Michaelzsguo/status/2134425868361429452",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "真难以想象，才一年多以前的谷歌，居然要创始人 Sergey Brin 亲自吵一架，再找 CEO 出面协调，才能把自家的 Gemini 从内部编程工具禁用名单上拿下来。\n\n谢尔盖布林在AllIn https://t.co/ZXiyBrXTkz",
     "topics": [
       "AI",
@@ -6318,10 +6353,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -6337,6 +6368,10 @@
     "bookmarks": 92,
     "date": "2026-12-20",
     "url": "https://x.com/Michaelzsguo/status/2134709907123298669",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "1999 年谷歌的一次员工大会，就在工位的小隔间之间进行的， 大家席地而坐， 其乐融融。\n\n最后， 创始人之一谢尔盖给CEO佩奇送了一把紫色的椅子。 https://t.co/vzy91uWSku",
     "topics": [
       "People & Stories",
@@ -6349,10 +6384,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -6916,6 +6947,10 @@
     "bookmarks": 29,
     "date": "2026-12-17",
     "url": "https://x.com/Michaelzsguo/status/2133579743488324086",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "原来逼退 Jeff Dean 等人的，是谷歌内部的算力分配。\n\n据 Tech Fund 转述英国《金融时报》的报道，Sergey Brin 亲自决定哪些项目能拿到芯片，把算力集中到 Gemini 训练和递归自我改进上。\n\nJeff Dean 离职前，Brin 曾试图取消他负责的一个 AI 芯片硬件项目，随后又将该项目的算力转走。Noam Shazeer https://t.co/YixieU8GCq",
     "topics": [
       "AI",
@@ -6928,10 +6963,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -7025,6 +7056,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2135384905949302847",
+    "title": "用 Google GNM 制作数字人，Mac 上口型等待从 10 秒降到 1.6 秒",
+    "summary": "Google 最近成了赛博大菩萨，大手笔开源了能从照片和视频还原 3D 头部的 GNM 模型，正好是做数字人欠缺的那一块. 我用它把数字人对口型视频的开口等待时间，在Mac上从原来的 10 秒缩短到了现在的 1",
+    "tags": [
+      "Google",
+      "AI Tools"
+    ],
+    "impressions": 22725,
+    "likes": 264,
+    "retweets": 35,
+    "bookmarks": 439,
+    "date": "2026-12-22",
+    "url": "https://x.com/Michaelzsguo/status/2135384905949302847",
+    "text": "Google 最近成了赛博大菩萨，大手笔开源了能从照片和视频还原 3D 头部的 GNM 模型，正好是做数字人欠缺的那一块。我用它把数字人对口型视频的开口等待时间，在Mac上从原来的 10 秒缩短到了现在的 1.6 秒。这篇文章手把手教你用 GNM 制作数字人，以及如何使用配套的本地工具。 https://t.co/KKCAZKPfR8",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -9140,6 +9203,10 @@
     "bookmarks": 12,
     "date": "2026-12-16",
     "url": "https://x.com/Michaelzsguo/status/2133323281788764557",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "屡屡遭受Anthropic封号的中国同胞们，这次找到伴了。Anthropic 展开新一轮打击行动，海外用户也开始集中诉苦。\n\nAI 圈约 5 万粉丝的 Leo，是从 Slack 时代就开始用 Claude 的 Ultra 用户，说自己做常规测试时突然被封。他的账号后来已经解封。\n\n加密圈约 84 万粉丝的 The Crypto Dog，也说自己的 https://t.co/sqfEgJOqQA https://t.co/dP804D83yb",
     "topics": [
       "AI",
@@ -9152,10 +9219,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -9533,6 +9596,32 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2136301930636861575",
+    "title": "媒体分享（缺少文字说明）",
+    "summary": "",
+    "tags": [],
+    "impressions": 15224,
+    "likes": 33,
+    "retweets": 3,
+    "bookmarks": 88,
+    "date": "2026-12-25",
+    "url": "https://x.com/Michaelzsguo/status/2136301930636861575",
+    "text": "https://t.co/7ExPq4C4ZI",
+    "topics": [],
+    "languages": [
+      "Other"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "insufficient-context"
     }
   },
   {
@@ -10407,6 +10496,35 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2137008355772157997",
+    "title": "数字人 Lina 不是 AI 视频，而是数学与物理算出的 3D 人物",
+    "summary": "My digital avatar Lina is not an AI video. She is 3D, made of math and physics",
+    "tags": [],
+    "impressions": 12986,
+    "likes": 149,
+    "retweets": 25,
+    "bookmarks": 230,
+    "date": "2026-12-27",
+    "url": "https://x.com/Michaelzsguo/status/2137008355772157997",
+    "text": "My digital avatar Lina is not an AI video. She is 3D, made of math and physics. Here is how she is made.\n\n我的数字人 Lina 不是 AI 视频,她是用数学和物理算出来的 3D 人物。来看看她是怎么做出来的。 https://t.co/f8VZ0uS44E https://t.co/zarNnuyzmi",
+    "topics": [
+      "Technology",
+      "Science"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -11401,6 +11519,10 @@
     "bookmarks": 36,
     "date": "2026-12-19",
     "url": "https://x.com/Michaelzsguo/status/2134336418172547539",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "昨天 Anthropic 宣布限制 Claude 协助大模型预训练研究，平时温良恭让的大模型专家 Nathan Lambert 禁不住爆粗口，今天更是以实际行动表达抗议：取消了自己的 Claude Max 订阅。 https://t.co/FP4ulWa9Kd",
     "topics": [
       "AI",
@@ -11413,10 +11535,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -11805,6 +11923,10 @@
     "bookmarks": 30,
     "date": "2026-12-20",
     "url": "https://x.com/Michaelzsguo/status/2134740274677219774",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "这部星舰纪录片中多次出现一位年轻华裔女孩Tina Li，地位感觉相当于长征火箭的“金手指”😅。\n\nTina是 SpaceX 的推进工程师，参与猛禽发动机的飞行运行工作。她早期在公司做软件工程，与硬件团队合作开发星舰的自动化系统，后来转向推进方向。\n\n她在美国密歇根州长大，父母来自中国。高中时加入 FIRST 的 https://t.co/mXTaxKG3y1 https://t.co/o8e87362nR",
     "topics": [
       "People & Stories",
@@ -11817,10 +11939,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -12499,6 +12617,10 @@
     "bookmarks": 15,
     "date": "2026-12-20",
     "url": "https://x.com/Michaelzsguo/status/2134737065371656426",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "每次看 SpaceX 的纪录片，都像看一部好莱坞大片，肾上腺素飙升，震撼人心。但看完这部 Starship 第15次飞行的幕后纪录片，印象最深的，是控制室里那一张张年轻、专注的脸。 https://t.co/PMt4OwN9U7",
     "topics": [
       "Science",
@@ -12511,10 +12633,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -12664,6 +12782,38 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
+    }
+  },
+  {
+    "id": "2135752052357619788",
+    "title": "Building a Digital Avatar with Google's GNM Model",
+    "summary": "Google has been on an open-source generosity spree lately, releasing GNM, a model that reconstructs 3D heads from photos and videos. This article walks you through how to build your own digital ava...",
+    "tags": [
+      "Google",
+      "AI Tools"
+    ],
+    "impressions": 8574,
+    "likes": 85,
+    "retweets": 11,
+    "bookmarks": 187,
+    "date": "2026-12-23",
+    "url": "https://x.com/Michaelzsguo/status/2135752052357619788",
+    "text": "Google has been on an open-source generosity spree lately, releasing GNM, a model that reconstructs 3D heads from photos and videos. This article walks you through how to build your own digital avatar with GNM and how to use the accompanying local tools. https://t.co/0uFjSWRbvu",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
     }
   },
   {
@@ -13020,6 +13170,10 @@
     "bookmarks": 22,
     "date": "2026-12-19",
     "url": "https://x.com/Michaelzsguo/status/2134106125050003846",
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    },
     "text": "亚历山大·汪透露了当年组建 Meta 超级智能实验室时挖人的细节。\n\n2025 年 6 月筹建团队时，汪最早盯上的人才之一，就是 OpenAI 视频生成模型 Sora 的共同负责人 Tim Brooks。为了挖他，汪拉着他在拉古纳海滩待了一整天，聊 AI https://t.co/fBQCWgSZbX https://t.co/3udWMVnxRZ",
     "topics": [
       "AI",
@@ -13033,10 +13187,6 @@
       "version": "1:eabfece8065c",
       "source": "llm",
       "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
     }
   },
   {
@@ -13947,6 +14097,38 @@
     ],
     "languages": [
       "English"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
+    "id": "2136932881855643949",
+    "title": "OpenAI 工程师 Thariq 的提示词：让 AI 记录未明说的设计选择",
+    "summary": "OpenAI 工程师Thariq分享了他提高AI品味的提示词： “实现过程中，把你遇到的、我在提示中没有明确说明的审美和设计选择逐一记下来. 完成后，把这些选择列给我，并说明每一项还考虑过哪些其他方案",
+    "tags": [
+      "AI Tools",
+      "Software"
+    ],
+    "impressions": 7371,
+    "likes": 52,
+    "retweets": 10,
+    "bookmarks": 77,
+    "date": "2026-12-26",
+    "url": "https://x.com/Michaelzsguo/status/2136932881855643949",
+    "text": "OpenAI 工程师Thariq分享了他提高AI品味的提示词：\n\n“实现过程中，把你遇到的、我在提示中没有明确说明的审美和设计选择逐一记下来。完成后，把这些选择列给我，并说明每一项还考虑过哪些其他方案。”\n\n这也是我为什么在我的软件工厂里加入设计原则的一个原因， 每次软件架构师提交设计， https://t.co/AhJLnK7gis https://t.co/vhxJXkNpXh",
+    "topics": [
+      "AI",
+      "Technology"
+    ],
+    "languages": [
+      "Chinese"
     ],
     "classification": {
       "version": "1:eabfece8065c",
@@ -15152,6 +15334,37 @@
     }
   },
   {
+    "id": "2137176360724410437",
+    "title": "Claude 周额度提前三天用完，作者称升级 Max 基本不用犹豫",
+    "summary": "这几天造得太厉害了，Claude 2 倍的周额度还是提前三天给干完了. 相比早泄严重的 ChatGPT，升级 Claude 到 Max 基本不用犹豫",
+    "tags": [
+      "Claude",
+      "OpenAI"
+    ],
+    "impressions": 6087,
+    "likes": 2,
+    "retweets": 0,
+    "bookmarks": 1,
+    "date": "2026-12-27",
+    "url": "https://x.com/Michaelzsguo/status/2137176360724410437",
+    "text": "这几天造得太厉害了，Claude 2 倍的周额度还是提前三天给干完了。相比早泄严重的 ChatGPT，升级 Claude 到 Max 基本不用犹豫。\n\nClaude 也真是良心，升级后周额度的重置时间还是原来的下星期二。那我这两天更得撸起袖子，可劲儿造了！ https://t.co/4D6EWeApmQ https://t.co/2TpCfmfrwC",
+    "topics": [
+      "AI"
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "classification": {
+      "version": "1:eabfece8065c",
+      "source": "llm",
+      "manual": false
+    },
+    "title_metadata": {
+      "version": "subject-v2",
+      "source": "post-text"
+    }
+  },
+  {
     "id": "2073553217787490361",
     "title": "Codex 反客为主指挥写计划的人",
     "summary": "Fable 5 is frustrated as Codex uses the author's plan to command them, reversing roles in a humorous AI interaction.",
@@ -15182,241 +15395,21 @@
     }
   },
   {
-    "id": "2102595753336049952",
-    "title": "用 Python 脚本与 mido 生成整首配乐 MIDI",
-    "summary": "5怎么做出这些耳熟能详的曲子的： 我用一个 Python 脚本写出整首配乐，逐一列出每个音符的起始拍、时长、音高、力度和乐器，再用 mido 库存成 MIDI 文件. 速度设为每分钟 96 拍，四小节正好 10",
+    "id": "2137312680671351013",
+    "title": "Claude Max 多 Agent 并用，作者称仅耗 5 小时额度的 15%",
+    "summary": "Claude Max订阅计划也太经用了吧. 我这一刻不停的几个Agent同时用， 才耗掉5小时额度的15%？？ 怎么办？ 这么多Token用不完， 好浪费啊",
     "tags": [
-      "Claude"
-    ],
-    "impressions": 6012,
-    "likes": 4,
-    "retweets": 1,
-    "bookmarks": 11,
-    "date": "2026-09-23",
-    "url": "https://x.com/Michaelzsguo/status/2102595753336049952",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "看看Opus5.5怎么做出这些耳熟能详的曲子的： \n\n我用一个 Python 脚本写出整首配乐，逐一列出每个音符的起始拍、时长、音高、力度和乐器，再用 mido 库存成 MIDI 文件。速度设为每分钟 96 拍，四小节正好 10 https://t.co/YE4OrtQ6NA https://t.co/lDnA0G9gZs",
-    "topics": [
-      "AI",
-      "Life & Culture"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2080434706353410135",
-    "title": "Kimi K3's rise and the less familiar story behind Moonshot AI",
-    "summary": "Kimi K3 has turned Moonshot AI into one of the most closely watched AI labs in the world. Most accounts of its rise begin with Yang Zhilin: the young researcher, technical visionary, and spiritual...",
-    "tags": [
-      "Kimi"
-    ],
-    "impressions": 6000,
-    "likes": 33,
-    "retweets": 6,
-    "bookmarks": 10,
-    "date": "2026-07-23",
-    "url": "https://x.com/Michaelzsguo/status/2080434706353410135",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "Kimi K3 has turned Moonshot AI into one of the most closely watched AI labs in the world.\n\nMost accounts of its rise begin with Yang Zhilin: the young researcher, technical visionary, and spiritual leader behind Kimi.\n\nBut a frontier model is not yet a company.\n\nThe less familiar https://t.co/Rtp0e1Ky4y",
-    "topics": [
-      "AI",
-      "Business & Finance",
-      "People & Stories"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2055680461725188562",
-    "title": "Questioning whether the agent achieved anything in 13 hours",
-    "summary": "Did agent accomplish anything in that 13 hours?",
-    "tags": [
+      "Claude",
       "AI Agents"
     ],
-    "impressions": 5998,
-    "likes": 4,
-    "retweets": 0,
-    "bookmarks": 2,
-    "date": "2026-05-16",
-    "url": "https://x.com/michaelzsguo/status/2055680461725188562",
-    "text": "Did agent accomplish anything in that 13 hours?\n\nhttps://t.co/LORPL4nA9U",
-    "topics": [
-      "AI"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    },
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    }
-  },
-  {
-    "id": "2127976673735823514",
-    "title": "自称Mercor员工爆料向中国AI实验室出售模型思考轨迹",
-    "summary": "中国蒸馏模型的又一条途径？ 一个自称 Mercor 员工的账号爆料，Mercor 曾向中国 AI 实验室出售 OpenAI、Anthropic 和 Google 模型的思考轨迹（traces），并使用这些模型生成合成数据. 这位爆料者还称，美国前沿实验室为某项能力采购数据后，Mercor",
-    "tags": [
-      "OpenAI",
-      "Claude",
-      "Google",
-      "DeepSeek",
-      "Fine-tuning"
-    ],
-    "impressions": 5992,
-    "likes": 20,
-    "retweets": 3,
-    "bookmarks": 11,
-    "date": "2026-12-02",
-    "url": "https://x.com/Michaelzsguo/status/2127976673735823514",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "中国蒸馏模型的又一条途径？\n\n一个自称 Mercor 员工的账号爆料，Mercor 曾向中国 AI 实验室出售 OpenAI、Anthropic 和 Google 模型的思考轨迹（traces），并使用这些模型生成合成数据。\n\n这位爆料者还称，美国前沿实验室为某项能力采购数据后，Mercor https://t.co/InWM1FWFke https://t.co/fkFDbRj0QC",
-    "topics": [
-      "AI",
-      "Business & Finance"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2080807992794988717",
-    "title": "Account follows Denny's, where he once washed dishes",
-    "summary": "has followed two more accounts since my last count. One of them is none other than Denny’s, the restaurant where he once worked as a dishwasher",
-    "tags": [],
-    "impressions": 5970,
-    "likes": 5,
-    "retweets": 2,
-    "bookmarks": 1,
-    "date": "2026-07-25",
-    "url": "https://x.com/Michaelzsguo/status/2080807992794988717",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "@JensenHuang has followed two more accounts since my last count. One of them is none other than Denny’s, the restaurant where he once worked as a dishwasher.\n\nNever forget your roots. https://t.co/65XF8JB1bK https://t.co/ez8tOiNbC4",
-    "topics": [
-      "People & Stories"
-    ],
-    "languages": [
-      "English"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2095667548238778644",
-    "title": "预言电脑预装 LLM，结果 Omarchy 抢先",
-    "summary": "我猜中了开头，却没猜中结局. 今年四五月份，我就预言：到年底，每台售出的电脑都会 OEM 一个 LLM",
-    "tags": [
-      "Local LLM",
-      "Codex",
-      "Claude",
-      "Software"
-    ],
-    "impressions": 5959,
-    "likes": 23,
-    "retweets": 0,
-    "bookmarks": 7,
-    "date": "2026-09-04",
-    "url": "https://x.com/Michaelzsguo/status/2095667548238778644",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "我猜中了开头，却没猜中结局。\n\n今年四五月份，我就预言：到年底，每台售出的电脑都会 OEM 一个 LLM。\n\n我原本以为，会是 PC 和 Mac 厂商预装本地开源模型。没想到拔得头筹的，竟然是 Omarchy。\n\nCodex、Claude Code、OpenCode 等 coding agents 已经被做进Omarchy系统的默认入口。现在 Meta https://t.co/Fl7IftMg6v https://t.co/ihv058zVr4",
-    "topics": [
-      "AI",
-      "Technology"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2085511173118521728",
-    "title": "Fluidstack CEO Gary Wu 的创业起点与早期业务",
-    "summary": "创立 Fluidstack 并担任 CEO 的，是今年才 28 岁的 Gary Wu. 他还在牛津大学读书时，就和几位合伙人创立了这家公司",
-    "tags": [
-      "Hardware"
-    ],
-    "impressions": 5920,
-    "likes": 17,
+    "impressions": 6028,
+    "likes": 9,
     "retweets": 1,
-    "bookmarks": 18,
-    "date": "2026-08-06",
-    "url": "https://x.com/Michaelzsguo/status/2085511173118521728",
-    "title_metadata": {
-      "version": "subject-v2",
-      "source": "post-text"
-    },
-    "text": "创立 Fluidstack 并担任 CEO 的，是今年才 28 岁的 Gary Wu。他还在牛津大学读书时，就和几位合伙人创立了这家公司。\n\nFluidstack 最早从一个共享闲置带宽和服务器资源的平台起步，有点像算力世界的 https://t.co/SGgkJ7fJdY https://t.co/AwgUt1CGya",
+    "bookmarks": 1,
+    "date": "2026-12-27",
+    "url": "https://x.com/Michaelzsguo/status/2137312680671351013",
+    "text": "Claude Max订阅计划也太经用了吧。 我这一刻不停的几个Agent同时用， 才耗掉5小时额度的15%？？\n\n怎么办？ 这么多Token用不完， 好浪费啊。 是不是要启用persistent mode了。\n\n有这么耐用的Claude Code， 真想不明白还有人在ChatGPT 眼巴巴等重置？耍猴儿玩呢！ https://t.co/nSoucYEZIb https://t.co/SYIXmgad0V",
     "topics": [
-      "Business & Finance",
-      "Technology",
-      "People & Stories"
-    ],
-    "languages": [
-      "Chinese"
-    ],
-    "classification": {
-      "version": "1:eabfece8065c",
-      "source": "llm",
-      "manual": false
-    }
-  },
-  {
-    "id": "2057195857431179761",
-    "title": "调侃美国人对AI的敌意排名仅次于伊朗和民主党",
-    "summary": "美国人仇视AI仅次于伊朗和民主党😂",
-    "tags": [],
-    "impressions": 5916,
-    "likes": 52,
-    "retweets": 4,
-    "bookmarks": 5,
-    "date": "2026-05-20",
-    "url": "https://x.com/michaelzsguo/status/2057195857431179761",
-    "text": "@dotey 美国人仇视AI仅次于伊朗和民主党😂 https://t.co/r30WYRACvV",
-    "topics": [
-      "Politics & Society",
       "AI"
     ],
     "languages": [
