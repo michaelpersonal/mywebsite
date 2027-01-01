@@ -4,5 +4,12 @@
       "includeFiles": "xposts-embeddings.json",
       "maxDuration": 30
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/anna/:path*",
+      "destination": "https://anna.9songstudio.com/water/:path*",
+      "permanent": false
+    }
+  ]
 }
